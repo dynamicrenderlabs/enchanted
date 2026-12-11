@@ -21,3 +21,4 @@ Original snapshot SHA-256 values below make provenance auditable against the aut
 | [1.9.4](history/1.9.4.md) | 2026-12-03 | exterior/facade edit summary and selected-scope approval precede Extract; executable references use image numbers only; context scale remains relative to the fixed building and all additions fit within current framing. |
 | [2.0](history/2.0.md) | 2026-12-09 | dual final prompts: ARGON first for aggressive photographic reconstruction, V6 second for conservative environmental fidelity; model guidance attributed to author tests; same brief and references; separate complete, measured prompts. |
 | [2.0.1](history/2.0.1.md) | 2026-12-09 | retired the separate short Nano Banana Extract; deliver one complete model-neutral Extract. Final ARGON/V6 delivery and character-count rules unchanged. |
+| [2.0.2](history/2.0.2.md) | 2026-12-11 | Combined modular Skill, centralized example catalogue, ZIP and General distribution. |
