@@ -1,11 +1,11 @@
 # Installation and activation
 
-## One download, three ways to use it
+## Two editions, three ways to use them
 
-Download [Enchanted-2.0.4.zip](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.4/Enchanted-2.0.4.zip). There is one package containing both the modular Skill and the complete single-file edition.
+Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.4/Enchanted-2.0.4.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.4/Enchanted.md). The Skill ZIP contains only the four modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
-- **Per-chat usage — Follow The File:** extract the ZIP and attach only Enchanted.md with your render. The full workflow and Goodprompts library are embedded.
+- **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full workflow and Goodprompts library are embedded.
 - **Modular ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Workflow.md, Compiler.md and Goodprompts.md together.
 
 Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder is a browsable copy of the package contents, not a second download. Activate only one current version; do not combine it with Neon or a legacy rulebook.
@@ -27,7 +27,7 @@ Use the host's supported import mechanism. Where local Skills are supported, pla
 
 For a one-off conversation, no native Skill installation is needed:
 
-1. Extract the single release ZIP.
+1. Download the separate complete Enchanted.md from the release assets.
 2. Attach **Enchanted.md** and your original render to a fresh chat.
 3. Send **Follow The File.**
 4. The assistant should identify the current version, inspect the render and begin the relevant roadmap. It should not automatically generate an image.

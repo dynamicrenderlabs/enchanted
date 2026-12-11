@@ -44,4 +44,4 @@ Copyright (c) 2026 Dynamic Render Labs. Official use-only distribution. See the 
 
 ## Single-file alternative
 
-The bundle also includes Enchanted.md for per-chat Follow The File use. It is an assembled copy of this workflow and library, not an additional dependency. In Skill mode, read the routed modules above and do not load Enchanted.md as a second rulebook.
+Enchanted.md is available as a separate download for per-chat Follow The File use. It is not included in this Skill bundle and is not a dependency. In Skill mode, read the routed modules above. Use either the modular Skill or the complete single-file edition, never both.
