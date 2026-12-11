@@ -6,4 +6,4 @@ Use-only license: personal/commercial use of the unmodified system and customiza
 
 Archive tags identify imported milestone documentation, not executable historic releases. No automated cross-model benchmark or live host installation test is claimed.
 
-Download Enchanted-2.0.3.zip for a Skill host or Enchanted-General-2.0.3.zip for the same files to upload individually. See docs/INSTALLATION.md.
+Download **Enchanted-2.0.3.zip**. Import it directly into a ZIP-compatible agent, or extract it and attach the four Markdown files to a file-based chat. One download serves both workflows. See docs/INSTALLATION.md.

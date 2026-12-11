@@ -3,7 +3,7 @@
 ## 2.0.3 — Public distribution
 
 - English publication edition with Dynamic Render Labs attribution and use-only license.
-- ZIP and General packages share the same four instruction files; licensing notices travel with the ZIP.
+- One ZIP download serves both workflows: direct import for Skill hosts, or extraction and upload of the four Markdown files for ordinary chats. Licensing notices travel with the ZIP.
 - Installation guide, model/platform guide, interior tutorial, seven comparison sets and honest archive history.
 - No new claim of generation fidelity or model benchmarking.
 

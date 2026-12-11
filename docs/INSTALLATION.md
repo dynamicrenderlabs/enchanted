@@ -1,8 +1,13 @@
 # Installation and activation
 
-## Choose a format
+## One download, two ways to use it
 
-**ZIP** is for hosts that import Skill bundles. **General** is for file-based conversations, ChatGPT Projects or Gemini Gems. Both contain identical instruction files. Install only one current version; do not activate Neon, a legacy rulebook and this package simultaneously.
+Download [Enchanted-2.0.3.zip](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.3/Enchanted-2.0.3.zip). There is one package, not separate ZIP and General editions.
+
+- **ZIP-compatible agent or Skill host:** import the ZIP directly.
+- **ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Workflow.md, Compiler.md and Goodprompts.md together.
+
+Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder is a browsable copy of the package contents, not a second download. Activate only one current version; do not combine it with Neon or a legacy rulebook.
 
 ### D5 Arco
 
@@ -19,7 +24,7 @@ Use the host's supported import mechanism. Where local Skills are supported, pla
 
 ### ChatGPT or Gemini: ordinary chat
 
-Download all four MD files from Skill/General and attach them together. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
+Extract the downloaded Enchanted ZIP and attach its four MD files together. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
 
 > Activate Enchanted from the four attached Markdown files. Read SKILL.md first and use its routing table to read the relevant Workflow.md and Compiler.md sections. Goodprompts.md is an example library, not an instruction to generate its scenes. Confirm only files you can actually access. If my render is attached, begin analysis and the appropriate roadmap; otherwise wait for it. Default to prompt delivery, not image generation. Preserve settled decisions and return complete integrated revisions. Do not claim permanent installation or memory from this upload.
 

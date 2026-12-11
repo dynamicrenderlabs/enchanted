@@ -7,7 +7,7 @@ By **Dynamic Render Labs** · Public use-only release **2.0.3**
 
 Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, develops a material moodboard, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.0.3.zip)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Enchanted](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.0.3.zip)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
 
 ## See the workflow
 
@@ -38,7 +38,7 @@ Both use the same approved brief and references. ARGON is delivered first, V6 se
 
 ## Start in minutes
 
-1. Download the release ZIP for a Skill-compatible host, or download the four Markdown files in [Skill/General](Skill/General).
+1. Download the single Enchanted ZIP. For ZIP-compatible agents, import it directly. For ChatGPT, Gemini or another file-based chat, extract it and attach the four Markdown files.
 2. Follow the [installation guide](docs/INSTALLATION.md), then provide your source render.
 3. Ask Enchanted to analyze the render and guide the current stage. Material samples are optional.
 4. Approve the material board and edit scope. Request image generation explicitly when ready.
