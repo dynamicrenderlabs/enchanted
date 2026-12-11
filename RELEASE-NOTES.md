@@ -1,9 +1,11 @@
-# Enchanted 2.0.3
+# Enchanted 2.0.4
 
-First public distribution by Dynamic Render Labs. Includes the English four-file Skill, ZIP/General installation, model/platform guidance, an interior walkthrough, seven comparison sets, and imported development milestones.
+One download, three usage modes:
 
-Use-only license: personal/commercial use of the unmodified system and customization of project-specific output prompts are allowed. Modified editions, rebranding and redistribution require written permission. Media and brand rights remain reserved.
+1. Import the ZIP into a compatible Skill host.
+2. Extract and attach the four modular Markdown files.
+3. Extract and attach only Enchanted.md with your render, then say **Follow The File**.
 
-Archive tags identify imported milestone documentation, not executable historic releases. No automated cross-model benchmark or live host installation test is claimed.
+The new complete edition embeds the workflow, compiler and full Goodprompts library. Two labeled scaffolds cover ARGON and exterior Extract; the library retains its established material wording and historical templates without claiming missing execution logs.
 
-Download **Enchanted-2.0.3.zip**. Import it directly into a ZIP-compatible agent, or extract it and attach the four Markdown files to a file-based chat. One download serves both workflows. See docs/INSTALLATION.md.
+Do not activate the single-file and modular editions together. Use-only license and Dynamic Render Labs ownership are unchanged. See docs/INSTALLATION.md.

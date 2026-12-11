@@ -3,11 +3,11 @@
 # Enchanted
 
 **Architectural render enhancement, directed by your design.**  
-By **Dynamic Render Labs** · Public use-only release **2.0.3**
+By **Dynamic Render Labs** · Public use-only release **2.0.4**
 
 Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, develops a material moodboard, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download Enchanted](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.0.3.zip)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Enchanted](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.0.4.zip)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
 
 ## See the workflow
 
@@ -38,7 +38,7 @@ Both use the same approved brief and references. ARGON is delivered first, V6 se
 
 ## Start in minutes
 
-1. Download the single Enchanted ZIP. For ZIP-compatible agents, import it directly. For ChatGPT, Gemini or another file-based chat, extract it and attach the four Markdown files.
+1. Download the single Enchanted ZIP. For ZIP-compatible agents, import it directly. For per-chat use, extract it, attach **Enchanted.md** with your render and say **Follow The File**. Modular four-file activation remains available.
 2. Follow the [installation guide](docs/INSTALLATION.md), then provide your source render.
 3. Ask Enchanted to analyze the render and guide the current stage. Material samples are optional.
 4. Approve the material board and edit scope. Request image generation explicitly when ready.
@@ -46,8 +46,13 @@ Both use the same approved brief and references. ARGON is delivered first, V6 se
 
 All installation and tutorial documentation is English. The Skill can converse in the user's language. Uploading files into a normal chat activates a context-based workflow; it does not install persistent software or guarantee future file access.
 
+## Per-chat usage — Follow The File
+
+Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler and full Goodprompts library. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
+
 ## Contents
 
+- [Enchanted.md](Enchanted.md): complete single-file edition for per-chat use.
 - [SKILL.md](Skill/General/SKILL.md): short entrypoint and resource routing.
 - [Workflow.md](Skill/General/Workflow.md): stages, material/reference authority and continuity.
 - [Compiler.md](Skill/General/Compiler.md): ARGON/V6, geometry containment, full revisions and review.

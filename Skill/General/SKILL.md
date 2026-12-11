@@ -2,11 +2,11 @@
 name: enchanted
 description: "Direct architectural render enhancement through material moodboards, exterior expectation studies, Reality Integration and complete ARGON/V6 prompts. Use when Enchanted is requested or when the user requests this staged architectural enhancement workflow; prompt writing alone does not authorise image generation."
 metadata:
-  version: "2.0.3"
+  version: "2.0.4"
   source-version: "2.0.1"
 ---
 
-# Enchanted — Skill 2.0.3
+# Enchanted — Skill 2.0.4
 
 Architectural photographic enhancement with source fidelity. This release combines the compact Neon entrypoint with the standalone Skill's continuity and bounded-edit rules. Supporting files are part of the package, not optional downloads. The original source rulebook is not required.
 
@@ -40,3 +40,8 @@ Provide a short concrete next step after a stage delivery. Do not expose interna
 
 
 Copyright (c) 2026 Dynamic Render Labs. Official use-only distribution. See the accompanying LICENSE and NOTICE; modifying the Enchanted system requires written permission. Project-specific output prompts may be customized.
+
+
+## Single-file alternative
+
+The bundle also includes Enchanted.md for per-chat Follow The File use. It is an assembled copy of this workflow and library, not an additional dependency. In Skill mode, read the routed modules above and do not load Enchanted.md as a second rulebook.

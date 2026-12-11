@@ -9,7 +9,7 @@ Material-library inventory for Enchanted and MosaX Prime. This is a list of usab
 - **Existing Enchanted:** 15 material entries, retained unchanged from section 4 of the current source. Established as successful by the user; not regenerated in this review.
 - **New studies:** all 16 supplied PNGs were visually inspected. All are usable as material studies, with fidelity notes below. No automatic prompt rewrite is warranted from this batch.
 - These results do **not** validate geometry preservation, seamless tiling, overlap handling or material transfer inside a full MosaX scene. One successful sample is not a repeatability test.
-- The new descriptions below are catalogue summaries, not replacements for the original M01–M16 test prompts in the chat. The folder contains images and a ZIP, not the executed prompt logs; exact generation settings and whether references were attached are unverified.
+- The new descriptions below are catalogue summaries, not replacements for the original M01–M16 test prompts in the chat. The original study folder contained images and a ZIP, not the executed prompt logs; exact generation settings and whether references were attached are unverified.
 
 ## Existing in Enchanted — retain unchanged
 
@@ -69,7 +69,7 @@ For exact reference matching, revisit only M09 relief intensity, M10 vein scale,
 
 ## Evidence and selection index
 
-Package release 2.0.3. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
+Package release 2.0.4. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
 
 The following templates and local modules are copied verbatim from Enchanted 2.0.1 for provenance. They are NOT complete validated ARGON/V6 scene runs. Placeholder-bearing templates must be resolved, reconciled with current Compiler rules and measured before delivery. No hidden or invented successful prompt history is supplied.
 
@@ -271,3 +271,68 @@ Use this decomposition for alcoves, niches, doorways, balconies and inset cabine
 
 
 Copyright (c) 2026 Dynamic Render Labs. Official use-only distribution. See the accompanying LICENSE and NOTICE; modifying the Enchanted system requires written permission. Project-specific output prompts may be customized.
+
+
+## T07 — ARGON final-enhancement scaffold
+
+New editorial template in 2.0.4; not an executed or validated scene prompt. Resolve every bracket from the actual source and approved scope. This complements T02 rather than replacing its conservative V6 behavior.
+
+```text
+EDIT OBJECTIVE
+Transform Image 1 into a convincing architectural photograph of the SAME approved scene. Reconstruct the named defective CGI appearance while preserving protected architecture and camera.
+
+REFERENCE ROLES — STRICT AUTHORITY
+[Assign each actual image a specific role. Source controls camera and protected structure; approved boards control listed finishes; quality references control photographic response only.]
+
+ABSOLUTE CAMERA AND GEOMETRY LOCK
+Preserve source framing, aspect ratio, camera position/height/angle, focal perspective and projected anchor positions. Keep [actual roof/opening/room/ground anchors]. No reframing or enlargement of supporting geometry to accommodate edits.
+
+MATERIAL BOUNDARIES AND MAPPING LOCK
+Keep existing surface borders, courses, seams, panel divisions, grain direction and feature scale except [explicit approved mapping exception, if any].
+
+LOCAL MATERIALS
+[Map approved material descriptions to actual surfaces. Use the relevant Goodprompts material behavior without importing its sample palette or composition.]
+
+AUTHORISED LOCAL EDITS
+1. [Exact defective region]: eliminate [observed CGI defect] and reconstruct [concrete photographic replacement]. Preserve [local geometry, identity, placement and boundaries]; permit only [specific detail freedoms and dependent effects].
+[Add each actual approved edit in the same numbered format. Omit absent objects and unapproved proposals.]
+
+LIGHTING AND EXPOSURE LOCK
+[One coherent lighting authority: source by default, or the explicitly approved replacement.] Reconstruction of surface response does not authorise a new sun direction or unrequested light sources.
+
+PHOTOGRAPHIC AUTHENTICITY / ANTI-AI-SLOP
+Physically plausible material response, scaled fine detail, coherent reflections and credible contacts. Reconstruct named defects rather than sharpen them. No invented props, damage, dramatic grade, oversized microtexture or architecture changes.
+
+FINAL SOURCE-FIDELITY CHECK
+Verify [vulnerable source anchors], approved finish mapping and [key requested outcomes]. Confirm that reconstruction stayed within each authorised region and all additions fit the existing frame.
+```
+
+## T08 — Exterior expectation Extract scaffold
+
+New editorial template in 2.0.4; not a recovered successful execution log. Use after edit-summary approval. Generate the sample in a separate fresh chat with only the approved moodboard, or text only if the board was explicitly skipped. Do not attach the source render to that study chat. Describe observed architecture in words; this is a quality study, not a geometry-identical source edit.
+
+```text
+Create a documentary architectural photograph of [observed building and setting].
+
+BUILDING AND COMPOSITION
+[Describe visible massing, storeys, roof forms, facade rhythm, openings, relative placement, viewpoint and aspect ratio. Avoid unsupported dimensions.]
+
+MATERIAL AUTHORITY
+[If a board is attached: Image 1 is the approved material moodboard. Assign each material to its surface. If no board exists, provide explicit text descriptions without an absent-image reference.]
+
+ENVIRONMENT AND SCALE
+[Describe the approved context, ground relationships, neighbouring scale and visible streetscape. Include only selected content.]
+
+PLANTS AND GLAZING
+[Describe actual planting morphology, locations and density where present. Cover visible main-building and neighbour glazing with coherent reflections and plausible depth, retaining specified frame identities.]
+
+LIGHT AND PHOTOGRAPHIC RESPONSE
+[Describe the approved lighting and photographic aim using concrete material response, restrained optics and realistic contacts.]
+
+EXCLUSIONS
+[Scene-specific unwanted changes, reference leakage and CGI defects. Do not invent weather, cars, people or landscape content.]
+```
+
+## Full-scene prompt evidence
+
+The interior tutorial's recorded prompt text contains screenshot truncation markers. It is not a complete successful prompt and must not be reconstructed and labeled as one. This library includes 31 material entries, six retained historical templates, two new labeled scaffolds and two local-example sections. Add a full successful scene prompt only when the exact executed text and reference roles are available; record known model/settings and what was actually checked.

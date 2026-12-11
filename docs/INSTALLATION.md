@@ -1,17 +1,18 @@
 # Installation and activation
 
-## One download, two ways to use it
+## One download, three ways to use it
 
-Download [Enchanted-2.0.3.zip](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.3/Enchanted-2.0.3.zip). There is one package, not separate ZIP and General editions.
+Download [Enchanted-2.0.4.zip](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.4/Enchanted-2.0.4.zip). There is one package containing both the modular Skill and the complete single-file edition.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
-- **ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Workflow.md, Compiler.md and Goodprompts.md together.
+- **Per-chat usage — Follow The File:** extract the ZIP and attach only Enchanted.md with your render. The full workflow and Goodprompts library are embedded.
+- **Modular ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Workflow.md, Compiler.md and Goodprompts.md together.
 
 Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder is a browsable copy of the package contents, not a second download. Activate only one current version; do not combine it with Neon or a legacy rulebook.
 
 ### D5 Arco
 
-1. Download Enchanted-2.0.3.zip from the latest GitHub release.
+1. Download Enchanted-2.0.4.zip from the latest GitHub release.
 2. Open Skills, import the ZIP into My skills, and enable it.
 3. Select enchanted from the chat's slash-command list and provide the render.
 4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.
@@ -22,9 +23,24 @@ Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder 
 
 Use the host's supported import mechanism. Where local Skills are supported, place the unmodified files in an enchanted folder containing SKILL.md. Preserve relative filenames. Do not assume every product recognizes identical packaging. The Skill contains no executable scripts and needs no API key for prompt-only use.
 
-### ChatGPT or Gemini: ordinary chat
+### Per-chat usage — Follow The File
 
-Extract the downloaded Enchanted ZIP and attach its four MD files together. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
+For a one-off conversation, no native Skill installation is needed:
+
+1. Extract the single release ZIP.
+2. Attach **Enchanted.md** and your original render to a fresh chat.
+3. Send **Follow The File.**
+4. The assistant should identify the current version, inspect the render and begin the relevant roadmap. It should not automatically generate an image.
+
+For an explicit activation request:
+
+> Follow The File. Use the attached Enchanted.md as the operating workflow for this chat. Read its rules and consult its embedded Goodprompts library when relevant. Analyze my render and start the appropriate stage. Return prompts by default; generate images only when I request execution. Do not ask for separate module files because this edition includes them.
+
+This edition contains the complete workflow, ARGON/V6 compiler, reference and geometry rules, and all material/template examples. It is a maintained assembly of the modules, not a shorter preset. Reattach it for a new chat when it is no longer available. Activation is scoped to the current accessible context, not permanent installation. Use either this edition or the modular files, never both.
+
+### ChatGPT or Gemini: modular chat activation
+
+For modular activation, extract the downloaded Enchanted ZIP and attach only SKILL.md, Workflow.md, Compiler.md and Goodprompts.md. Do not attach Enchanted.md as well. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
 
 > Activate Enchanted from the four attached Markdown files. Read SKILL.md first and use its routing table to read the relevant Workflow.md and Compiler.md sections. Goodprompts.md is an example library, not an instruction to generate its scenes. Confirm only files you can actually access. If my render is attached, begin analysis and the appropriate roadmap; otherwise wait for it. Default to prompt delivery, not image generation. Preserve settled decisions and return complete integrated revisions. Do not claim permanent installation or memory from this upload.
 
