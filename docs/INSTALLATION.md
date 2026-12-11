@@ -1,0 +1,42 @@
+# Installation and activation
+
+## Choose a format
+
+**ZIP** is for hosts that import Skill bundles. **General** is for file-based conversations, ChatGPT Projects or Gemini Gems. Both contain identical instruction files. Install only one current version; do not activate Neon, a legacy rulebook and this package simultaneously.
+
+### D5 Arco
+
+1. Download Enchanted-2.0.3.zip from the latest GitHub release.
+2. Open Skills, import the ZIP into My skills, and enable it.
+3. Select enchanted from the chat's slash-command list and provide the render.
+4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.
+
+[D5 documents ZIP imports and local folders containing SKILL.md](https://dev-docs.d5render.com/arco/skills). Our archive places SKILL.md at its root, beside its three references and license notices. If your importer expects a directory, extract to a folder named enchanted and use its supported local-directory option. Exact client import has not been tested in this publication session.
+
+### Other Skill hosts
+
+Use the host's supported import mechanism. Where local Skills are supported, place the unmodified files in an enchanted folder containing SKILL.md. Preserve relative filenames. Do not assume every product recognizes identical packaging. The Skill contains no executable scripts and needs no API key for prompt-only use.
+
+### ChatGPT or Gemini: ordinary chat
+
+Download all four MD files from Skill/General and attach them together. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
+
+> Activate Enchanted from the four attached Markdown files. Read SKILL.md first and use its routing table to read the relevant Workflow.md and Compiler.md sections. Goodprompts.md is an example library, not an instruction to generate its scenes. Confirm only files you can actually access. If my render is attached, begin analysis and the appropriate roadmap; otherwise wait for it. Default to prompt delivery, not image generation. Preserve settled decisions and return complete integrated revisions. Do not claim permanent installation or memory from this upload.
+
+If the host rejects Markdown, use its supported plain-text attachment format without changing the instructions, and identify the actual filenames in your activation request. This format-only conversion is permitted for installation and is not a modified edition.
+
+### ChatGPT Project
+
+Add the four MD files as project sources and place the activation instruction in project instructions. Begin a project chat with the render. File access and limits depend on the account and interface. [Official Projects guide](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
+
+### Gemini Gem
+
+Create a Gem, use the activation instruction in Instructions, add the four files to Knowledge, and save it. A preview is not a saved Gem. [Official Gem setup and Knowledge guide](https://support.google.com/gemini/answer/15235603?hl=en).
+
+## First-run check
+
+Ask for a moodboard prompt: the response should be text plus a material key, not an unsolicited render. After choosing your edit scope, the assistant should not ask for it again. A final revision should be complete. Liking a preview accessory should not silently add that preview to execution references.
+
+## Updating
+
+Download the next official release and replace the old package through your host's supported management controls. Keep the project's reference mapping, material IDs, approved edits and result status. Reattach references when unavailable; do not rely on claimed permanent memory. Report bugs through repository issues without uploading private client material unnecessarily.

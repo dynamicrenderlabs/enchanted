@@ -1,0 +1,74 @@
+# Changelog
+
+## 2.0.3 — Public distribution
+
+- English publication edition with Dynamic Render Labs attribution and use-only license.
+- ZIP and General packages share the same four instruction files; licensing notices travel with the ZIP.
+- Installation guide, model/platform guide, interior tutorial, seven comparison sets and honest archive history.
+- No new claim of generation fidelity or model benchmarking.
+
+## 2.0.2 — 2026-12-11
+
+Combined Neon routing with detailed continuity and containment. Split workflow, compiler and examples into four files; centralized material wording and six historical templates in Goodprompts.
+
+Historical dates are author-recorded release dates, not reconstructed Git commit dates.
+
+## 1.1 — 2026-11-08
+
+mandatory rulebook/continuity contract; Work suggestion with qualified model guidance; owner-specific latest-copy convention; scene-readiness gate; high-impact proxy placement and people-first preparation; annotated placement briefs; real/synthetic context preparation; user-approved scale guide; Reality Integration compiler; coherent lighting/environment overrides; additional validation measures. Retains the service recommendation after every delivered prompt for Persian-speaking users.
+
+## 1.2 — 2026-11-10
+
+mandatory non-compressible source-edit core extracted from recurring example safeguards; complete camera/geometry, reference-role, mapping, lighting, authenticity and final-check blocks required in every enhancement/revision/repair prompt; scene-aware application and explicit integration exceptions; edit classification and contradiction checks; corrected owner mirror path to the author’s project directory.
+
+## 1.3 — 2026-11-10
+
+mandatory spatial edit contracts and eighth core section for containment/spillover; separate edit, protected and dependent-effect regions; geometry envelopes beyond footprint; deep-window decomposition; prohibit vague geometry-refinement permissions; capability-aware mask/composite/proxy routes, staged edits and boundary-based validation. General geometry locks remain mandatory but are not claimed as execution guarantees.
+
+## 1.4 — 2026-11-10
+
+saved the author's plump, rounded comfort-sofa example as a reusable local module; added dissatisfaction triggers, scene/palette adaptation and mandatory geometry-envelope integration.
+
+## 1.5 — 2026-11-14
+
+hard 4,990-character limit per delivered prompt; replaces verbose fixed-block requirement with compact semantic coverage; independent G0 camera, G1 structure, G2 object-instance and surface-response permissions; no propagation of local shape edits; measured length preflight and removal of duplicate compiler templates.
+
+## 1.6 — 2026-11-14
+
+adopt successful V6-style output structure and direct object language; keep G0/G1/G2 internal; require adjacent object-specific locks for every local edit; preserve approved decisions and working baseline phrasing during shortening; retain the 4,990-character ceiling and verify without claiming guaranteed image preservation.
+
+## 1.7 — 2026-11-18
+
+exterior-only expectation-study stage after palette/board resolution; full scene Extract plus short Nano Banana alternative; reviewed quality-reference authority; botanical continuity and plant-specific realism; all-visible-window coverage; retained compact final enhancement with protected plant/glass content and measured testing; optional deferred ceramic-texture composite.
+
+## 1.8 — 2026-11-18
+
+correct exterior Extract to text-driven generation with ONLY the moodboard attached; require explicit stage announcement and self-contained visual description; distinguish protected geometry from defective source shading; prevent dark source glazing being misclassified as opaque/privacy panels; record prompt-length comparisons as confounded tests, not a universal optimum.
+
+## 1.9 — 2026-12-02
+
+19,999-character maximum for all executable prompts, measured and reported after a mandatory V6-style revision; scenario-first roadmaps for interiors, exteriors and urban facades; plain-language stage guidance, final three-option edit-scope choice; separate-chat moodboard-only expectation generation; accepted board consolidates raw materials, with later user edits taking local precedence; starting-language platform routing.
+
+## 1.9.1 — 2026-12-03
+
+front-load deliverable routing and pre-tool target checks; distinguish material/edit inputs from image-execution requests; material replies produce the pending moodboard prompt, never an unsolicited source render; explicit board generation remains board-only; add regression cases and recovery from out-of-stage renders.
+
+## 1.9.2 — 2026-12-03
+
+prompt revisions deliver the full integrated prompt immediately, never manual replacement tasks; selected preview styling is extracted into concrete arrangement instructions without adding the preview as an execution reference; preserve V6 structure, reconcile changed counts/checks, and recount the complete prompt.
+
+## 1.9.3 — 2026-12-03
+
+post-preview edits preserve existing references unless the user deliberately introduces a new one; preserve numbered AUTHORISED LOCAL EDITS and integrate related final checks into the existing paragraph.
+
+## 1.9.4 — 2026-12-03
+
+exterior/facade edit summary and selected-scope approval precede Extract; executable references use image numbers only; context scale remains relative to the fixed building and all additions fit within current framing.
+
+## 2.0 — 2026-12-09
+
+dual final prompts: ARGON first for aggressive photographic reconstruction, V6 second for conservative environmental fidelity; model guidance attributed to author tests; same brief and references; separate complete, measured prompts.
+
+## 2.0.1 — 2026-12-09
+
+retired the separate short Nano Banana Extract; deliver one complete model-neutral Extract. Final ARGON/V6 delivery and character-count rules unchanged.

@@ -1,0 +1,63 @@
+<p align="center"><img src="assets/emblem.png" alt="Enchanted emblem — Dynamic Render Labs" width="180"></p>
+
+# Enchanted
+
+**Architectural render enhancement, directed by your design.**  
+By **Dynamic Render Labs** · Public use-only release **2.0.3**
+
+Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, develops a material moodboard, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
+
+**[Download the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.0.3.zip)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+
+## See the workflow
+
+| Source render | GPT Image / Sunburst route | Nano Banana 3 route |
+|---|---|---|
+| ![Raw interior](assets/comparisons/shot02-raw.jpg) | ![GPT interior](assets/comparisons/shot02-gpt.jpg) | ![Nano Banana 3 interior](assets/comparisons/shot02-nano-banana-3.jpg) |
+
+Seven author-supplied comparison sets are available in the gallery. These are portfolio examples, not controlled model benchmarks. Per-image seeds, exact model snapshots and complete execution logs are not available. Display copies are resized for the web.
+
+## What Enchanted does
+
+- Supports interiors, site exteriors and urban facades.
+- Builds tactile photographic material moodboards with stable material IDs.
+- Keeps camera, architecture, surface mapping and local edits separately defined.
+- Summarizes your edits and optional improvements before final compilation.
+- Returns full integrated prompt revisions, without manual insertion tasks.
+- Converts approved preview details into text instead of silently adding the preview as a reference.
+- Uses one exterior Extract study when needed, followed by review and final prompts.
+
+## Two final approaches
+
+| Variant | Direction | Author's recommended starting use |
+|---|---|---|
+| ARGON | Strong reconstruction of defective CGI appearance within named regions | Nano Banana 3; also worth testing with GPT Image |
+| V6 | More conservative refinement with tighter environmental boundaries | GPT Image Sunburst when source fidelity is the priority |
+
+Both use the same approved brief and references. ARGON is delivered first, V6 second, unless you request one. The recommendations reflect Dynamic Render Labs' development experience, not a universal ranking or geometry guarantee. Use **Sunburst** for the GPT route; use the full model name **Nano Banana 3** when selecting the Google route.
+
+## Start in minutes
+
+1. Download the release ZIP for a Skill-compatible host, or download the four Markdown files in [Skill/General](Skill/General).
+2. Follow the [installation guide](docs/INSTALLATION.md), then provide your source render.
+3. Ask Enchanted to analyze the render and guide the current stage. Material samples are optional.
+4. Approve the material board and edit scope. Request image generation explicitly when ready.
+5. Run the final prompt with the specified attachment order, review geometry first, and repair only observed defects.
+
+All installation and tutorial documentation is English. The Skill can converse in the user's language. Uploading files into a normal chat activates a context-based workflow; it does not install persistent software or guarantee future file access.
+
+## Contents
+
+- [SKILL.md](Skill/General/SKILL.md): short entrypoint and resource routing.
+- [Workflow.md](Skill/General/Workflow.md): stages, material/reference authority and continuity.
+- [Compiler.md](Skill/General/Compiler.md): ARGON/V6, geometry containment, full revisions and review.
+- [Goodprompts.md](Skill/General/Goodprompts.md): material library and clearly labeled templates/examples.
+- [Development history](docs/HISTORY.md) and [changelog](CHANGELOG.md): improvements from archived releases through publication.
+
+Executable prompts have an author-defined ceiling of 19,999 UTF-16 code units with CRLF line endings. This is a workflow rule, not a provider limit. The ceiling is not a target and does not guarantee better images.
+
+## Use and ownership
+
+Copyright (c) 2026 **Dynamic Render Labs**. You may use the official unmodified system for personal and commercial projects, and customize the prompts it produces for your projects. Modifying, rebranding or redistributing the Enchanted system requires written permission. Brand and demonstration media remain reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+This is **not an open-source license**. Suggest improvements through [issues](https://github.com/dynamicrenderlabs/enchanted/issues); official changes are maintained by Dynamic Render Labs. Third-party services and trademarks are not affiliated with or endorsed by this repository.
