@@ -6,3 +6,4 @@ Original snapshot SHA-256 values below make provenance auditable against the aut
 
 | Version | Recorded date | Improvement |
 |---|---|---|
+| [1.1](history/1.1.md) | 2026-11-08 | mandatory rulebook/continuity contract; Work suggestion with qualified model guidance; owner-specific latest-copy convention; scene-readiness gate; high-impact proxy placement and people-first preparation; annotated placement briefs; real/synthetic context preparation; user-approved scale guide; Reality Integration compiler; coherent lighting/environment overrides; additional validation measures. Retains the service recommendation after every delivered prompt for Persian-speaking users. |
