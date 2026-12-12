@@ -1,14 +1,12 @@
-# Enchanted 2.0.4
+# Enchanted 2.0.6
 
-Choose one edition:
+Choose one download from the release assets.
 
-- **Enchanted-2.0.4.zip:** modular Skill only. Import directly into a compatible Skill host, or extract and attach the four Markdown modules together.
-- **Enchanted.md:** complete standalone edition. Attach this file with your render and say **Follow The File**. No companion modules are required.
+- **Enchanted-2.0.6.zip** supports direct Skill import. For chat use, extract it and send all five Markdown files together. Start with SKILL.md. Knowledge.md contains the detailed operating rules, worked analysis and history. Workflow.md, Compiler.md and Goodprompts.md provide stage guidance and examples.
+- **Enchanted.md** works independently. Attach it with your render and say **Follow The File**. It includes the full rulebook and the ARGON and Exterior Extract templates.
 
-The complete edition embeds the workflow, compiler and full Goodprompts library. It is deliberately excluded from the Skill ZIP to prevent duplicate instruction loading. Do not activate both editions together.
+Use one edition per project. Both share the same core rules. The Skill includes additional material studies. The templates illustrate prompt structure and carry no guarantee of geometric fidelity.
 
-Two labeled scaffolds cover ARGON and exterior Extract; the library retains its established material wording and historical templates without claiming missing execution logs.
+[Installation guide](https://github.com/dynamicrenderlabs/enchanted/blob/main/docs/INSTALLATION.md)
 
-Packaging correction: the standalone edition is now a separate asset. The superseded 2.0.3 release download has been retired; development history remains available.
-
-Use-only license and Dynamic Render Labs ownership are unchanged. See [installation instructions](https://github.com/dynamicrenderlabs/enchanted/blob/main/docs/INSTALLATION.md).
+Copyright © 2026 Dynamic Render Labs. Use-only license.

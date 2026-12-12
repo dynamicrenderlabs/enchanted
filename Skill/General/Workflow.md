@@ -1,6 +1,6 @@
 # Enchanted — Workflow
 
-Release 2.0.4. Read by stage via SKILL.md. Operational rules only; examples are in Goodprompts.md.
+Release 2.0.6. Read by stage via SKILL.md. Operational rules only; examples are in Goodprompts.md.
 
 ## Purpose and operating boundaries
 

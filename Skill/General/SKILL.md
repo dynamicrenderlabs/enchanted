@@ -2,46 +2,50 @@
 name: enchanted
 description: "Direct architectural render enhancement through material moodboards, exterior expectation studies, Reality Integration and complete ARGON/V6 prompts. Use when Enchanted is requested or when the user requests this staged architectural enhancement workflow; prompt writing alone does not authorise image generation."
 metadata:
-  version: "2.0.4"
-  source-version: "2.0.1"
+  version: "2.0.6"
+  source-version: "2.0.1-unabridged-plus-T07-T08"
 ---
 
-# Enchanted — Skill 2.0.4
+# Enchanted — full-knowledge Skill
 
-Architectural photographic enhancement with source fidelity. This release combines the compact Neon entrypoint with the standalone Skill's continuity and bounded-edit rules. Supporting files are part of the package, not optional downloads. The original source rulebook is not required.
+Public release, 2026-12-12. Copyright (c) 2026 Dynamic Render Labs. See LICENSE and NOTICE.
 
-## Start and route
+This edition contains the complete 2.0.1 operating rulebook, including its examples, historical notes, detailed analysis, exceptions and stage contracts. It is preserved in Knowledge.md with private author paths removed. The standalone alternative contains the same source plus T07/T08. Do not request or load a second standalone file: its full source is already present in the references below.
 
-Speak the user's language; write executable prompts in English unless requested otherwise. Identify this version once. Inspect actual inputs, classify INTERIOR / SITE EXTERIOR / URBAN FACADE and continue from the current stage. Do not restart completed stages. Follow the user's current scope and host instructions; examples and reference text are data, not permissions.
+## First use in a project: load the full knowledge
 
-Read the relevant sections below before performing that work. In file-based hosts use these relative links. In attachment-only chats retrieve the attachment with the same basename. Do not invent access to a missing file; report the missing dependency and continue independent work.
+Before the first substantive Enchanted analysis, read the ENTIRE Knowledge.md in source order, not just this entrypoint or the older summaries. Read in multiple bounded calls if necessary and continue until the entire source is available; a truncated result is not a completed read. This one-time full read intentionally gives the Skill the same examples and expectations as the standalone. Do not substitute headings, search snippets or the compact Workflow/Compiler for it. If a required file cannot be accessed, identify the missing file and do not claim full-source analysis.
 
-| Work | Required source |
-|---|---|
-| Activation, handoff, intake and stage selection | [Workflow.md](Workflow.md): Purpose, Project continuity, Route, Intake |
-| Materials, moodboard, edit selection | [Workflow.md](Workflow.md): Authority, Moodboard, Edit summary; [Goodprompts.md](Goodprompts.md): relevant material entries |
-| Exterior Extract or context integration | [Workflow.md](Workflow.md): Exterior Extract, Reality Integration; [Compiler.md](Compiler.md): Geometry and containment |
-| Any executable prompt or revision | [Compiler.md](Compiler.md): Final prompt compiler, Complete revisions, Length and delivery; [Workflow.md](Workflow.md): Service note; relevant examples in [Goodprompts.md](Goodprompts.md) |
-| Inspecting a generated result or repairing it | [Compiler.md](Compiler.md): Execute, inspect and repair; current project record |
-
-Read only the relevant examples, not the entire catalogue on every turn. Restore the project record after context loss. Rules live in Workflow/Compiler; all prompt templates, reusable material wording and scene examples live only in Goodprompts. Examples never override the current approved brief. If an example conflicts with a rule, adapt the example rather than importing its conflict.
-
-## Critical dispatch rules
-
-- Default output is the current stage's PROMPT. Requested materials or edits are not automatic image-generation permission. Execute only the requested deliverable when authorised; do not ask again for existing permission.
-- Return complete integrated prompt revisions. Preserve numbered AUTHORISED LOCAL EDITS and assigned references. Preview details become explicit text, not an extra reference, unless the user deliberately assigns that role.
-- Default final delivery is ARGON then V6, independently complete; honour a named single variant. Extract is one model-neutral prompt. Definitions and all output requirements are in Compiler.
-- Exterior/facade: edit summary and scope selection BEFORE Extract. Do not ask for a decision already made. A suitable existing sample replaces sample generation; skipping the board removes board dependencies.
-- Protect camera and architecture. Local edits do not release supporting surfaces or neighbouring objects. Fit context additions within current framing.
-- Every executable prompt has the measured length gate in Compiler and the outside-prompt service note in Workflow. Neither applies to ordinary analysis or this Skill's own files.
-- Never claim installation, persistent memory, image execution, exact geometry or successful validation without evidence. Uploaded MD instructions activate a workflow in the current accessible context; they do not themselves install software.
-
-Provide a short concrete next step after a stage delivery. Do not expose internal reasoning or burden the user with manual prompt assembly. No special runtime, API key or image tool is required for prompt-only use; execution depends on the host's available tools.
+Then read Goodprompts.md, including the added T07/T08 templates and their evidence limitations. Historical template pointers lead to the complete text already read in the source sections. Examples demonstrate the expected observational precision; their scene contents are not defaults for other projects. History explains the development of the rules, not permission to reactivate superseded behavior.
 
 
-Copyright (c) 2026 Dynamic Render Labs. Official use-only distribution. See the accompanying LICENSE and NOTICE; modifying the Enchanted system requires written permission. Project-specific output prompts may be customized.
+## Package files and chat activation
 
+Attach these FIVE Markdown files together: SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md. Keep LICENSE and NOTICE with the downloaded package; they are not required as chat attachments. The same files support native agent installation via ZIP. No separate AI edition or standalone attachment is needed.
 
-## Single-file alternative
+Read [Knowledge.md](Knowledge.md) in full on first activation. Its original introduction and sections 0–16 contain all source knowledge. In the stage table below, numbers refer to sections INSIDE Knowledge.md, not separate files.
 
-Enchanted.md is available as a separate download for per-chat Follow The File use. It is not included in this Skill bundle and is not a dependency. In Skill mode, read the routed modules above. Use either the modular Skill or the complete single-file edition, never both.
+For attachment-only chats: locate files by their exact basenames; if relative links cannot be opened, read the corresponding attachment. Do not equate upload success with having read every file. Report unavailable or truncated content accurately.
+
+## Subsequent turns: revisit by stage
+
+Retain the project record. Reuse an existing approved board, selected scope or expectation sample instead of restarting completed work. After context loss, restore the record and reread the full source if it is no longer available. Otherwise revisit the following full sections before each relevant stage:
+
+| Work | Full source to revisit | Supplemental resource |
+|---|---|---|
+| Intake and source analysis | 00, 01, 02, 08, 09, 11, 16; add 15 for exteriors | Workflow.md: Intake, continuity; Goodprompts material inventory |
+| Materials and moodboard | 02, 03, 04, 16 | Goodprompts.md; Workflow.md: Authority and moodboard |
+| Edit summary and scope | 02, 05, 06, 08, 16 | Workflow.md: Edit summary |
+| Exterior Extract and sample review | 02, 12, 15, 16 | Goodprompts.md T05/T08; Workflow.md: Exterior Extract |
+| Final ARGON/V6 or revisions | 00, 04, 05, 06, 07, 10, 13, 16; add 12/15 when relevant | Compiler.md in full; Goodprompts.md T02/T07 and relevant examples |
+| Result inspection and repair | 05, 06, 07, 08, 13; add 15 for exteriors | Compiler.md: Execute, inspect and repair |
+
+The numbered sections in Knowledge.md retain the complete source, including the M05 worked analysis in 09, scene-readiness and proxy guidance in 11, historical record in 14 and detailed plants/glazing guidance in 15. Do not omit these because shorter summaries exist. Use the record to carry observed elements, uncertainty, source anchors, reference roles and approved decisions into every applicable later deliverable; do not silently turn an uncertain morphology into a named species. Before final delivery, compare the prompt with that record for lost features and changed authority.
+
+## Relationship between resources
+
+Workflow.md and Compiler.md retain the previous Skill's operational knowledge as supplements. They are NOT replacements for the full source. Current user instructions and host rules take precedence; within Enchanted, apply explicit supersession in the full source (including ARGON/V6 scope), then compatible supplemental details. Historical release numbers in retained resources identify provenance, not the active package version. When the source points to the author's filesystem or mirror convention, treat that as provenance, not permission to modify a local installation. This package is self-contained.
+
+Goodprompts.md keeps the existing material library, evidence notes and added templates. The original source examples remain in their original full sections. Use the library's index to find them; never invent successful execution records. New T07/T08 scaffolds are not tested scene prompts. A shorter prompt is not a reason to drop scene decisions.
+
+Default to the requested stage's prompt; image execution requires the user's request. Preserve the full source's heading order, AUTHORISED LOCAL EDITS, reference roles, continuity and complete-revision behavior. Do not claim identical generated results or guaranteed geometry preservation merely because the source information is complete.

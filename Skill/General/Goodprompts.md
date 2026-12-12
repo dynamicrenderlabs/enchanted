@@ -69,7 +69,7 @@ For exact reference matching, revisit only M09 relief intensity, M10 vein scale,
 
 ## Evidence and selection index
 
-Package release 2.0.4. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
+Package release 2.0.6. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
 
 The following templates and local modules are copied verbatim from Enchanted 2.0.1 for provenance. They are NOT complete validated ARGON/V6 scene runs. Placeholder-bearing templates must be resolved, reconciled with current Compiler rules and measured before delivery. No hidden or invented successful prompt history is supplied.
 
@@ -88,162 +88,27 @@ No complete successful-scene prompt is currently included. Add future tested pro
 
 ## T01 — Material board template
 
-```text
-Create a premium PHOTOGRAPHIC MATERIAL MOODBOARD for [project / room].
-It must look like real material samples carefully arranged and photographed,
-with tactile depth and restrained editorial styling.
-
-REFERENCE ROLES
-[Image numbers and their permitted roles; no filenames or paths.]
-The source room guides material relevance and palette only, not board layout.
-Original texture references govern their specified swatches.
-Do not copy reference text, objects or incorrect product claims.
-
-COMPOSITION
-[Aspect ratio, dominant samples, smaller secondary samples, legend position.]
-Give primary materials generous readable areas. Layer physical samples with
-believable thickness and contact shadows. Let textile pieces fold and drape
-naturally. Keep an unobscured representative area of every sample.
-[Optional restrained edge styling appropriate to the project.]
-
-MATERIALS — STABLE IDS
-[For every swatch: ID, application, extracted visual description, permitted
-colour authority, realistic scale and key exclusions.]
-Keep [specific similar materials] visibly distinct.
-
-PHOTOGRAPHY
-Soft directional illumination, neutral sample colour, gentle dimensional
-shadows and realistic material-specific reflections. Natural textile fibres
-and edge softness at plausible scale. No universal amber filter.
-
-LEGEND
-[Exact short title and short ID-to-application labels.]
-Readable typography, restrained hierarchy and concise descriptions.
-No invented text or specifications. If long copy cannot render reliably,
-use IDs and short labels only; the accompanying written key carries detail.
-
-AVOID
-Flat digital swatch collage, texture-pasted cards, generic drop shadows,
-uniform bevels, washed-out finishes, tiny dense text, giant empty header,
-plastic textiles, oversized loops, invented materials and excessive props.
-```
+Read the complete original template in [source section 03](Knowledge.md). Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
 
 ## T02 — Compact V6 template
 
-```text
-EDIT OBJECTIVE
-Retouch Image 1 like an existing photograph, not a rebuilt scene. Fidelity first.
-REFERENCE ROLES — STRICT AUTHORITY
-[Actual source and scoped reference roles; explicit colour exceptions.] Import no reference room, objects or light beyond assigned roles.
-ABSOLUTE CAMERA AND GEOMETRY LOCK
-Preserve camera position/height/angle, FOV, vanishing points, crop/aspect, cutoffs and proportions. No zoom, reframing, widening or auto-fit for object edits. Keep [observed structural anchors]. Lock all object identities, counts, dimensions, silhouettes and positions except each named local change; all other properties of edited objects remain locked.
-MATERIAL BOUNDARIES AND MAPPING LOCK
-Keep material borders, panel grain direction, seams, joints and texture scale. Finishes never change geometry; no remapping or global tint.
-LOCAL MATERIALS
-[Concise extracted descriptions mapped to actual surfaces and references, once each.]
-AUTHORISED LOCAL EDITS
-[Numbered entries: exact object and operation, followed immediately by its protected position/size/boundaries/neighbours; exact approved counts and attachments.]
-LIGHTING AND EXPOSURE LOCK
-Preserve exposure, white balance, daylight, fixture levels/positions and sun/shadow footprints. No new sun, relighting or brightening. Only necessary local contact/reflection updates within the named edits.
-PHOTOGRAPHIC AUTHENTICITY / ANTI-AI-SLOP
-Plausible roughness, scaled texture, contact shadows, coherent glass and optical softness. No HDR, cinematic grade, uniform sharpening, exaggerated bump, plastic fabrics, invented dirt, people/props or watermark. Preserve existing text unless expressly changed.
-FINAL SOURCE-FIDELITY CHECK
-[Brief checks of vulnerable structural anchors and key authorised outcomes; do not repeat the full material/edit inventory.]
-```
+Read the complete original template in [source section 05](Knowledge.md). Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
 
 ## T03 — Internal containment vocabulary
 
-```text
-LOCAL EDIT BOUNDARIES AND SPILLOVER CONTROL
-Only the listed target surfaces/regions may receive their named changes.
-No operation grants permission to refine unrelated objects or adjacent geometry.
-[E01: exact target; permitted attributes/region; protected edge/neighbours;
-fixed geometry anchors; allowed dependent effects; specific acceptance test.]
-[Repeat for each actual edit, or define material-only regions if no local edits.]
-Preserve occlusion order and all protected boundaries. Do not use texture,
-colour, new objects or softened shading to cover, fill or visually flatten an
-architectural recess. Keep the depth-defining edges and shading transitions.
-Any necessary contact-shadow/reflection change is confined to the named effect
-region under the original lighting; it is not permission to alter the scene.
-Outside these regions preserve source content. With a verified masking or
-compositing workflow, retain unedited pixels from the source outside the
-edit/effect masks; a text-only request cannot guarantee pixel identity.
-```
+Read the complete original template in [source section 05](Knowledge.md). Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
 
 ## T04 — Author-approved sofa direction
 
-```text
-Replace the weak sofa with ONE premium PLUMP, soft, rounded, inviting and comfortable L-shaped/chaise sofa.
-
-Ivory bouclé upholstery with thick, pillowy, softly compressed seats, believable seams and natural fabric texture.
-
-Selected cushions in deep muted Navy from the material board; remaining pillows in ivory.
-
-Preserve the original sofa footprint, L/chaise configuration, position and orientation. Maintain the existing passage clearance.
-```
+Read the complete original template in [source section 05](Knowledge.md). Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
 
 ## T05 — Synthetic street context template
 
-```text
-Create a believable documentary architectural STREET CONTEXT STUDY for
-[location/type of neighbourhood]. This is a synthetic environment reference.
-Use [frontal/oblique] perspective at [camera elevation], compatible with the
-provided target view, with [aspect ratio] framing and plausible street depth.
-Include a simple placeholder building of [total storeys including ground],
-[approximate frontage proportion and use]. Its facade design is secondary.
-Preserve these broad site relationships: [left neighbour, right neighbour,
-alley/setback where evidenced, ground line and street width relationship].
-Concentrate on convincing surrounding buildings, sidewalks, ground contact,
-ordinary context-appropriate vehicles/people, [selected infrastructure],
-distance-related detail and coherent [approved lighting/weather].
-Use natural optical rendering, believable scale and restrained irregularity.
-No elaborate hero-facade design, generic luxury district, HDR, artificial
-symmetry, watermark or diagram annotations. Do not imply this is a real site.
-```
+Read the complete original template in [source section 12](Knowledge.md). Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
 
 ## T06 — Reality Integration template
 
-```text
-Create a believable architectural street photograph using [image numbers and assigned roles].
-MODE: REALITY-INTEGRATION.
-
-BUILDING AND CAMERA — [master image number]
-Keep the target building's exact design, total floor count, width-to-height
-proportions, openings, balconies, recesses, projections, ground-floor layout,
-roofline and material boundaries. Preserve its camera, viewpoint, perspective,
-aspect ratio and subject framing. Do not enlarge, stretch, compress, redesign
-or switch to the context photograph's camera.
-
-CONTEXT AND SCALE — [plate and approved guide]
-Reconstruct ONLY [approved environment regions] with [specific street character].
-Use the approved guide ONLY to size neighbours, vehicles, sidewalk and trees
-relative to the fixed source building. Preserve source screen-space size,
-position and ground-contact anchors. Fit additions within the current framing;
-use natural edge crops, never move the target or camera to create room.
-Never copy the plate's original subject building or hybridise its facade with
-the target. Preserve [explicit retained site regions].
-[Allowed foreground occlusion, count/location constraints and proxy anchors.]
-Keep street-ground contact, entrance access and apparent storey scale credible.
-Scale markings are guides only: no coloured boxes, arrows or labels in output.
-
-MATERIALS
-[Source or named board/swatch authority, exact surfaces, mapping locks.]
-
-LIGHTING
-[One explicit authority: preserve source OR approved new coherent conditions.]
-Match illumination, contact shadows, glass reflections and exposure across
-building and context. Do not leave incompatible lighting on the inserted subject.
-
-PHOTOGRAPHIC FINISH
-Natural roughness, restrained texture, plausible reflections, optical softness
-and distance-dependent detail. No HDR, cinematic grading or uniform sharpening.
-Preserve architecture; do not add weathering/damage to the target unless approved.
-
-FINAL CHECK
-Same target design and camera; correct floor count and proportions; accepted
-relative scale and ground contact; plausible environment; no hybrid facade;
-no annotation residue; coherent lighting and physically plausible occlusion.
-```
+Read the complete original template in [source section 12](Knowledge.md). Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
 
 ## X01 — Recess and deep-window example
 
@@ -275,7 +140,7 @@ Copyright (c) 2026 Dynamic Render Labs. Official use-only distribution. See the 
 
 ## T07 — ARGON final-enhancement scaffold
 
-New editorial template in 2.0.4; not an executed or validated scene prompt. Resolve every bracket from the actual source and approved scope. This complements T02 rather than replacing its conservative V6 behavior.
+Editorial template; not an executed or validated scene prompt. Resolve every bracket from the actual source and approved scope. This complements T02 rather than replacing its conservative V6 behavior.
 
 ```text
 EDIT OBJECTIVE
@@ -309,7 +174,7 @@ Verify [vulnerable source anchors], approved finish mapping and [key requested o
 
 ## T08 — Exterior expectation Extract scaffold
 
-New editorial template in 2.0.4; not a recovered successful execution log. Use after edit-summary approval. Generate the sample in a separate fresh chat with only the approved moodboard, or text only if the board was explicitly skipped. Do not attach the source render to that study chat. Describe observed architecture in words; this is a quality study, not a geometry-identical source edit.
+Editorial template; not a recovered successful execution log. Use after edit-summary approval. Generate the sample in a separate fresh chat with only the approved moodboard, or text only if the board was explicitly skipped. Do not attach the source render to that study chat. Describe observed architecture in words; this is a quality study, not a geometry-identical source edit.
 
 ```text
 Create a documentary architectural photograph of [observed building and setting].

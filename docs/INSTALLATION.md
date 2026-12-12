@@ -2,17 +2,17 @@
 
 ## Two editions, three ways to use them
 
-Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.4/Enchanted-2.0.4.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.4/Enchanted.md). The Skill ZIP contains only the four modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
+Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.6/Enchanted-2.0.6.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.6/Enchanted.md). The Skill ZIP contains only the five modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
-- **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full workflow and Goodprompts library are embedded.
-- **Modular ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Workflow.md, Compiler.md and Goodprompts.md together.
+- **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full rulebook and two additional templates are embedded.
+- **Modular ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md together.
 
 Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder is a browsable copy of the package contents, not a second download. Activate only one current version; do not combine it with Neon or a legacy rulebook.
 
 ### D5 Arco
 
-1. Download Enchanted-2.0.4.zip from the latest GitHub release.
+1. Download Enchanted-2.0.6.zip from the latest GitHub release.
 2. Open Skills, import the ZIP into My skills, and enable it.
 3. Select enchanted from the chat's slash-command list and provide the render.
 4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.
@@ -34,25 +34,25 @@ For a one-off conversation, no native Skill installation is needed:
 
 For an explicit activation request:
 
-> Follow The File. Use the attached Enchanted.md as the operating workflow for this chat. Read its rules and consult its embedded Goodprompts library when relevant. Analyze my render and start the appropriate stage. Return prompts by default; generate images only when I request execution. Do not ask for separate module files because this edition includes them.
+> Follow The File. Use the attached Enchanted.md as the operating workflow for this chat. Read its rules and consult its embedded examples when relevant. Analyze my render and start the appropriate stage. Return prompts by default; generate images only when I request execution. Do not ask for separate module files because this edition is self-contained.
 
-This edition contains the complete workflow, ARGON/V6 compiler, reference and geometry rules, and all material/template examples. It is a maintained assembly of the modules, not a shorter preset. Reattach it for a new chat when it is no longer available. Activation is scoped to the current accessible context, not permanent installation. Use either this edition or the modular files, never both.
+This edition contains the complete workflow, ARGON/V6 compiler, reference and geometry rules, worked examples and the T07/T08 templates. The Skill also includes a supplemental material catalogue. Reattach it for a new chat when it is no longer available. Activation is scoped to the current accessible context, not permanent installation. Use either this edition or the modular files, never both.
 
 ### ChatGPT or Gemini: modular chat activation
 
-For modular activation, extract the downloaded Enchanted ZIP and attach only SKILL.md, Workflow.md, Compiler.md and Goodprompts.md. Do not attach Enchanted.md as well. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
+For modular activation, extract the downloaded Enchanted ZIP and attach only SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md. Do not attach Enchanted.md as well. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
 
-> Activate Enchanted from the four attached Markdown files. Read SKILL.md first and use its routing table to read the relevant Workflow.md and Compiler.md sections. Goodprompts.md is an example library, not an instruction to generate its scenes. Confirm only files you can actually access. If my render is attached, begin analysis and the appropriate roadmap; otherwise wait for it. Default to prompt delivery, not image generation. Preserve settled decisions and return complete integrated revisions. Do not claim permanent installation or memory from this upload.
+> Activate Enchanted from the five attached Markdown files. Read SKILL.md first, then Knowledge.md and Goodprompts.md in full. Consult Workflow.md and Compiler.md by stage. Goodprompts.md is an example library, not an instruction to generate its scenes. Confirm only files you can actually access. If my render is attached, begin analysis and the appropriate roadmap; otherwise wait for it. Default to prompt delivery, not image generation. Preserve settled decisions and return complete integrated revisions. Do not claim permanent installation or memory from this upload.
 
 If the host rejects Markdown, use its supported plain-text attachment format without changing the instructions, and identify the actual filenames in your activation request. This format-only conversion is permitted for installation and is not a modified edition.
 
 ### ChatGPT Project
 
-Add the four MD files as project sources and place the activation instruction in project instructions. Begin a project chat with the render. File access and limits depend on the account and interface. [Official Projects guide](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
+Add the five MD files as project sources and place the activation instruction in project instructions. Begin a project chat with the render. File access and limits depend on the account and interface. [Official Projects guide](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
 
 ### Gemini Gem
 
-Create a Gem, use the activation instruction in Instructions, add the four files to Knowledge, and save it. A preview is not a saved Gem. [Official Gem setup and Knowledge guide](https://support.google.com/gemini/answer/15235603?hl=en).
+Create a Gem, use the activation instruction in Instructions, add the five files to Knowledge, and save it. A preview is not a saved Gem. [Official Gem setup and Knowledge guide](https://support.google.com/gemini/answer/15235603?hl=en).
 
 ## First-run check
 

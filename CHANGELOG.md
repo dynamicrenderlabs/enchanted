@@ -1,12 +1,8 @@
 # Changelog
 
-## 2.0.4 — Complete per-chat edition
+## 2.0.6 — 2026-12-12
 
-- Added self-contained Enchanted.md with the full operational workflow, compiler and embedded Goodprompts library.
-- Added Per-chat usage / Follow The File installation alongside native ZIP and modular activation.
-- Expanded Goodprompts with labeled ARGON and exterior Extract scaffolds; retained the 31 material entries and historical examples.
-- Separated the Skill ZIP from the complete Enchanted.md download. The standalone file is assembled from the modules to avoid independently maintained copies. Retired the superseded 2.0.3 release download while preserving development history.
-- New scaffolds are not claimed as executed successful prompts.
+Restored the full operating rulebook, detailed examples and history in both editions. Consolidated 18 reference files into Knowledge.md for five-file chat activation. Added ARGON and Exterior Extract templates to the standalone edition.
 
 ## 2.0.3 — Public distribution
 

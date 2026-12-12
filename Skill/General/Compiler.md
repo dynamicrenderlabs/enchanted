@@ -1,6 +1,6 @@
 # Enchanted — Prompt compiler and review
 
-Release 2.0.4. Rules only. All illustrative prompt text lives in Goodprompts.md.
+Release 2.0.6. Rules only. All illustrative prompt text lives in Goodprompts.md.
 
 ## Geometry and local containment
 
