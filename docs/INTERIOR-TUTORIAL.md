@@ -34,7 +34,7 @@ The tutorial also requests artwork, a toaster/outlet, pendant canopy and accesso
 
 ## 5. Compile and execute
 
-Ask for the complete final prompt. The current release supplies ARGON and V6 unless one is requested; the older tutorial predates parts of that packaging. Use Sunburst for the GPT route. Historical settings described in the narration were a 3:4 image, a provider-labeled 4K output and maximum precision through Hooshran. Those labels do not establish native resolution or an exact API quality/complexity mapping.
+Ask for the complete final prompt. Choose one approach at the edit summary. ARGON reconstructs artificial appearance more strongly. V6 stays closer to the source. Use Sunburst for the GPT route. Historical settings described in the narration were a 3:4 image, a provider-labeled 4K output and maximum precision through Hooshran. Those labels do not establish native resolution or an exact API quality/complexity mapping.
 
 ![Tutorial final image](../assets/tutorial/final.jpg)
 

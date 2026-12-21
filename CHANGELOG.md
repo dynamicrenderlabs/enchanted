@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.0 — 2026-12-21
+
+- Analyse each target from stage one, including new views introduced later. Keep a separate stage and edit record per view.
+- Offer relevant aids with a reason and a skip path. Reuse an existing image for several bounded roles.
+- Add furniture, product, planter, garden composition, botanical identification, garden editorial and background studies with T09–T14 examples.
+- Choose one approach at the edit summary. Recommend user edits plus useful suggestions with ARGON. Scope remains the user's choice.
+- Keep prompt revisions local and preserve unrelated wording. Remove prompt measurement and length reporting.
+- Clarify opening state, sightlines, physical anchors, close-up continuity and error-specific repairs. Include the same example library in both editions.
+
 ## 2.0.6 — 2026-12-12
 
 Restored the full operating rulebook, detailed examples and history in both editions. Consolidated 18 reference files into Knowledge.md for five-file chat activation. Added ARGON and Exterior Extract templates to the standalone edition.

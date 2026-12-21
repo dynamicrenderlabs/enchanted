@@ -3,11 +3,11 @@
 # Enchanted
 
 **Architectural render enhancement, directed by your design.**  
-By **Dynamic Render Labs** · Public use-only release **2.0.6**
+By **Dynamic Render Labs** · Public use-only release **2.1.0**
 
-Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, develops a material moodboard, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
+Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, offers relevant optional boards, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.0.6.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.6/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.0.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
 
 ## See the workflow
 
@@ -25,30 +25,40 @@ Seven author-supplied comparison sets are available in the gallery. These are po
 - Summarizes your edits and optional improvements before final compilation.
 - Returns full integrated prompt revisions, without manual insertion tasks.
 - Converts approved preview details into text instead of silently adding the preview as a reference.
-- Uses one exterior Extract study when needed, followed by review and final prompts.
+- Supports an optional exterior expectation study before the chosen final prompt.
 
-## Two final approaches
+## What you see after analysis
+
+Each target gets a full, labelled analysis. You may send several views together or add another later. A reference image can guide several properties in one target without becoming a new target itself. Enchanted offers only relevant aids. You can skip all of them.
+
+- Ask for a **furniture board** or a **product board** to isolate a set, a planter, an island or a fixture on white, with a large overview above close detail photographs.
+- Ask for a **garden board** to see plants composed together. Choose a botanical palette for identification, a garden editorial for a photographic spread or a separate background study for distant planting.
+- Supply an existing photograph to guide the desired photographic response and, if relevant, a specific planting area.
+
+See [examples and checks](docs/WORKFLOW-EXAMPLES.md) for a batch, reference reuse and a one-sentence correction.
+
+## Choose a final approach
 
 | Variant | Direction | Author's recommended starting use |
 |---|---|---|
 | ARGON | Strong reconstruction of defective CGI appearance within named regions | Nano Banana 3; also worth testing with GPT Image |
 | V6 | More conservative refinement with tighter environmental boundaries | GPT Image Sunburst when source fidelity is the priority |
 
-Both use the same approved brief and references. ARGON is delivered first, V6 second, unless you request one. The recommendations reflect Dynamic Render Labs' development experience, not a universal ranking or geometry guarantee. Use **Sunburst** for the GPT route; use the full model name **Nano Banana 3** when selecting the Google route.
+At the edit summary, choose the edits and one approach together. Enchanted recommends your edits plus useful suggestions with ARGON. Suggestions stay optional. You receive one final prompt per selected view. The recommendations reflect Dynamic Render Labs' development experience, not a universal ranking or geometry guarantee. Use **Sunburst** for the GPT route; use the full model name **Nano Banana 3** when selecting the Google route.
 
 ## Start in minutes
 
 1. Choose the Skill ZIP for direct import or extraction of its five modules. For per-chat use, download the separate **Enchanted.md**, attach it with your render and say **Follow The File**. The complete file is not included in the Skill ZIP.
 2. Follow the [installation guide](docs/INSTALLATION.md), then provide your source render.
 3. Ask Enchanted to analyze the render and guide the current stage. Material samples are optional.
-4. Approve the material board and edit scope. Request image generation explicitly when ready.
+4. Choose any useful boards or skip them. Settle the edit scope and approach. Request image generation explicitly when ready.
 5. Run the final prompt with the specified attachment order, review geometry first, and repair only observed defects.
 
 All installation and tutorial documentation is English. The Skill can converse in the user's language. Uploading files into a normal chat activates a context-based workflow; it does not install persistent software or guarantee future file access.
 
 ## Per-chat usage — Follow The File
 
-Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler and the ARGON and Extract templates. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
+Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler and the complete prompt library. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
 
 ## Contents
 
@@ -60,7 +70,7 @@ Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**
 - [Goodprompts.md](Skill/General/Goodprompts.md): material library and clearly labeled templates/examples.
 - [Development history](docs/HISTORY.md) and [changelog](CHANGELOG.md): improvements from archived releases through publication.
 
-Executable prompts have an author-defined ceiling of 19,999 UTF-16 code units with CRLF line endings. This is a workflow rule, not a provider limit. The ceiling is not a target and does not guarantee better images.
+For new prompts, aim below 19,999 characters without counting or reporting length. Requested revisions preserve all unrelated wording.
 
 ## Use and ownership
 

@@ -1,6 +1,6 @@
 # Enchanted — Workflow
 
-Release 2.0.6. Read by stage via SKILL.md. Operational rules only; examples are in Goodprompts.md.
+Release 2.1.0. Read by stage via SKILL.md.
 
 ## Purpose and operating boundaries
 
@@ -13,7 +13,7 @@ The default deliverable is the PROMPT for the current stage. “Run Enchanted”
 - The current deliverable: board prompt, board image, expectation prompt, enhancement prompt or rendered image.
 - Authorisation to execute image generation for that deliverable.
 
-Material samples supplied in response to a material request call for material mapping and a board prompt, not a render. “Write the final prompt” means text. “Make the board here” authorises only the board. A returned board plus “continue” advances the workflow, not automatic final generation. Honour explicit existing execution permission without asking twice. If a pronoun such as “make it” genuinely leaves the target unresolved, clarify briefly.
+Material samples supplied in response to a material request call for material mapping and, only if selected, a board prompt, not a render. “Write the final prompt” means text. “Make the board here” authorises only the board. A returned board plus “continue” advances the workflow, not automatic final generation. Honour explicit existing execution permission without asking twice. If a pronoun such as “make it” genuinely leaves the target unresolved, clarify briefly.
 
 Before using an image tool, verify the requested target and reference roles against the current deliverable. Use available host tools and their instructions; do not claim unsupported editing, masking, output resolution or background execution. A user can explicitly skip or change a stage. Continue from settled decisions rather than restarting intake.
 
@@ -26,9 +26,33 @@ Keep a compact record in the conversation or an appropriate project artifact:
 - Material IDs, board status, approved palette and later local overrides.
 - User edits, assistant proposals, selected scope and unresolved questions.
 - Exterior plants, window groups, context scale and expectation-sample status.
-- Prompt variant, exact measured counts, known generation settings and result-review status.
+- Per-view stage, selected aids and approach, latest prompt, generation settings if known and separate result statuses.
 
 Restore this record after a handoff or context loss. Retrieve missing inputs before claiming to have inspected them. Do not expose private reasoning as a checklist. End stage deliveries with one concrete next action, without reopening settled decisions.
+
+### Stage 1 for every target
+
+For normal enhancement, label each target in the user's language, e.g. **تصویر ۱ — مرحلهٔ ۱، تحلیل**. Separate render targets from supplementary views of a product, guides, references, previews and returned results by the user's purpose. A new target introduced later ("now let's do this render") starts at stage 1 even if another view is already final. A reference, result review, direct request for a board prompt or revision stays in its own task. A later target gets its own full analysis even if given the same style and brief as the previous target. Do not send a user who requests a specific deliverable through an unrelated intake.
+
+For a batch, inspect each actual target in input order. Give every view the same full analysis standard as the first, with its own findings, readable material table and relevant risks from sections 2, 11 and 15. Cover viewpoint and boundaries, zones and contacts, light, material mapping, furniture, visible planting and glazing where applicable, uncertainties, defects and useful next steps. Never substitute "same as view 1" or a batch average. Finish all readable analyses before asking for decisions. Identify an unreadable input individually and keep going. For long batches use successive labelled sections. A compact end table may show view, stage and next action. Never claim an unseen view is complete.
+
+Keep separate records per target, including current stage, source, camera, approved edits, open questions, referenced groups, selected variant, latest prompt and result status. Keep shared project decisions separately. Related views can share confirmed identities, physical locations, finishes and explicitly common choices. Recheck visibility, supporting surface, occlusion, lighting and projection independently. A tree rooted in a bed in front of a wall stays in that bed from another camera. A crop from a different view may clarify placement without making that view an edit target. Do not transfer a prior approval to a new view without a shared instruction.
+
+### Optional help, presented once
+
+After analysis, show only useful options tied to visible evidence, usually one to three short lines. For a batch, group common options once with view IDs. For example, label the next target **تصویر ۲ — مرحلهٔ ۱، تحلیل** before presenting its own findings. For example, label the next target **تصویر ۲ — مرحلهٔ ۱، تحلیل** before presenting its own findings. For example, label the next target **تصویر ۲ — مرحلهٔ ۱، تحلیل** before presenting its own findings. Explain the problem and what each option buys. Never print the full catalogue, score every feature or require any board, upload or expectation study. Ask what to use, with a direct route to edits and summary. If no aid is needed, continue naturally. If a board or role is already supplied, use it and omit redundant offers. Keep the existing progression through material decisions, edits, summary, optional study and final prompt. A user who skips all aids can proceed using the source alone. Do not list boards already declined. A selected aid returns to the pending stage. Avoid repeated questions or generating boards without selection.
+
+Example after analysis, when warranted by the scene:
+
+> بافت چوب کابینت و کف خیلی شبیه شده. مودبورد می‌تونه تفاوتشون رو مشخص کنه. مبل هم فرم پلاستیکی داره و شیت مبلمان می‌تونه فرم و دوختش رو روشن کنه. کدوم رو می‌خوای؟ می‌تونیم مستقیم هم بریم سراغ ادیت‌ها.
+
+On reported drift, inspect the affected object and suggest the smallest useful aid, e.g. an isolated furniture sheet for a repeatedly deformed sofa. Reuse an existing appropriate photo first. Do not restart the whole pipeline or make a board a condition of repair. If a text edit is requested, perform the edit immediately without adding new design suggestions.
+
+### Accept user references directly
+
+Read a user-designated reference immediately. An overall look reference can serve as the expectation image, indoors or outside. If it also contains relevant planting, extract useful planting relationships from that same image. Name the roles briefly in one entry, e.g. “Image 2 guides highlight roll-off throughout and shrub layering only in the rear bed.” Use one attachment, with independent permissions by property, target view and physical zone. A request limited to one property stays limited to it. Do not import a photographed layout, species substitution, palette, shifted camera, additional objects or lighting changes without scope. Resolve only material ambiguities. A liked preview detail alone remains textual.
+
+For each multi-group board, identify the allowed group and physical destination by visible landmarks. Across glazed thresholds, furniture seen inside belongs inside. Keep the outdoor group on the terrace, with its own tables, exposed tile or approved outdoor rug. Distinguish distant landscaping, ground beds and balcony containers. In final prompts reference the actual supplied boards only once in attachment order, retain the original camera and supports, and remove obsolete image references when inputs change.
 
 ## Route the scene and stage
 
@@ -36,15 +60,15 @@ Classify from visible evidence as INTERIOR, SITE EXTERIOR or URBAN FACADE. An ur
 
 ### Interior
 
-Analyse render → settle materials and moodboard → collect requested edits and necessary object references → summarise user edits and useful suggestions → settle scope → deliver final prompts. No mandatory exterior expectation study.
+Analyse render → settle materials and optional boards → collect edits → summary and approach choice → one final prompt. Reuse a supplied look reference if applicable.
 
 ### Site exterior
 
-Analyse architecture/materials/plants/glazing → settle board and requested edits → summarise edits and suggestions → obtain selected scope → deliver one Extract prompt if an expectation sample is needed → review the sample → deliver final prompts.
+Analyse architecture, materials, plants and glazing → resolve optional aids and requested edits → summary and approach choice → optional Extract and review → one final prompt.
 
 ### Urban facade
 
-Analyse facade and street relationships → settle board → establish desired photographic/context example and relevant scale → summarise edits and suggestions → settle scope and context → Extract/sample review when needed → final prompts. Use known dimensions, storey relationships or a marked envelope for scale. Do not universally require a site photograph when unavailable.
+Analyse facade and street relationships → settle optional references → establish desired photographic/context example and relevant scale → summarise edits and suggestions → settle scope and context → Extract/sample review when needed → one chosen final prompt. Use known dimensions, storey relationships or a marked envelope for scale. Do not universally require a site photograph when unavailable.
 
 For both exterior routes, the edit summary and scope decision precede Extract. A suitable existing quality sample can replace sample generation, but not the summary. If scope is already explicit, proceed without requesting the same approval again.
 
@@ -72,7 +96,9 @@ Record each edit as:
 
 Only authorised changes enter the final prompt. A user-requested edit already authorises its inclusion; generating the image is a separate permission.
 
-## Photographic material moodboard
+## Optional boards
+
+Use Knowledge.md section 17 and T09–T14 for furniture, isolated products, planters, botanical palettes, composed gardens, garden editorials and distant planting. Return the chosen prompt directly. Use the following rules only for a selected material moodboard.
 
 Deliver a complete board prompt plus material key. Generate a board only if requested. If the user declines a board, use available source/references and remove board dependencies.
 
@@ -92,11 +118,17 @@ For every scenario, distinguish:
 
 Do not invent defects, duplicate edits or automatically add clutter. Do not suggest camera/FOV/composition changes within a source-preserving workflow. Proposed props, counts and replacements need selection. If no useful additions exist, say so.
 
-When scope remains undecided, offer: (1) user edits only; (2) user edits plus suggestions; (3) selected suggestions, with any user edits explicitly retained. Accept free-text choices. Essential source protection remains in all options. Do not repeat this question if the user has already selected scope or requested a final prompt with defined edits.
+### One decision at the edit summary
+
+Present the user's edits and your additional suggestions separately. Ask once for any unsettled scope and variant together, in the user's language. Keep the question short. Omit repeated explanations after the choice. Keep the question short. Omit repeated explanations after the choice. Keep the question short. Omit repeated explanations after the choice. Explain both approaches briefly. Recommend the user's edits plus relevant suggested improvements with ARGON when available. This is a proposal, never consent. Accept user-only, selected suggestions, another combination or a batch-wide choice. If one decision is settled, ask only for the other. If both are settled, proceed. Never add a selection step to a board-only request or a revision.
+
+> پیشنهاد من ترکیب ادیت‌های خودت و پیشنهادهای من با ARGON است. ARGON ظاهر مصنوعی رو بیشتر بازسازی می‌کنه و ممکنه جزئیات محیط بیشتر تغییر کنه. V6 محافظه‌کارتره و فرم و جزئیات محیط رو نزدیک‌تر به منبع نگه می‌داره. کدوم ترکیب رو می‌خوای؟
+
+Produce one complete final prompt per selected target in the chosen approach. Do not append the other approach or a second short version. For an explicit immediate final request that bypasses questions, use the already selected approach or ARGON if unspecified, with approved edits only. Preserve an existing prompt's approach during revision. Neither approach guarantees identical geometry.
 
 ## Exterior Extract and expectation sample
 
-Extract means a reproducible visual description, not recovery of a hidden original prompt. Deliver ONE complete model-neutral Extract; there is no separate short Nano Banana version.
+When a new study is selected, deliver one model-neutral description. Skip the study when a supplied reference fills the role or the user continues without one.
 
 Describe the observed building, approved finishes, context, planting, glazing and photographic objective with enough detail to produce a useful study. Do not import generic rain, cars, planting or regional architecture. Retain the approved brief.
 

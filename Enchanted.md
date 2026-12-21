@@ -1,6 +1,6 @@
 # Enchanted — Arch-Viz Enhancement Engine
 
-Version 2.0.6 · Dynamic Render Labs · 2026-12-12 · Based on the 2.0.1 rulebook
+Version 2.1.0 · Dynamic Render Labs · 2026-12-21
 
 ## شروع استفاده
 
@@ -12,11 +12,47 @@ Version 2.0.6 · Dynamic Render Labs · 2026-12-12 · Based on the 2.0.1 ruleboo
 
 ## 0. Mandatory operating contract and continuity
 
-### Final enhancement delivery — ARGON first, V6 second (v2.0)
+### Current workflow · 2.1
 
-For final enhancement prompts in INTERIOR, SITE EXTERIOR and URBAN FACADE, deliver TWO complete, independently executable alternatives by default: FIRST ARGON, THEN V6. Honour an explicit request for only one variant. This does not duplicate moodboard or Extract stages or authorise image generation. The Extract stage delivers ONE full, model-neutral prompt only; no separate short Nano Banana Extract. ARGON and V6 remain final-enhancement alternatives.
+Sections 0, 16 and 17 govern delivery. Section 14 is historical only. Route batches and supplied references before presenting choices. Continue the existing stages, offering only relevant optional help. For a requested revision apply the local editing rule immediately. All board and landscape studies are optional.
 
-Introduce each variant briefly in the user's language OUTSIDE its prompt:
+### Stage 1 for every target
+
+For normal enhancement, label each target in the user's language, e.g. **تصویر ۱ — مرحلهٔ ۱، تحلیل**. Separate render targets from supplementary views of a product, guides, references, previews and returned results by the user's purpose. A new target introduced later ("now let's do this render") starts at stage 1 even if another view is already final. A reference, result review, direct request for a board prompt or revision stays in its own task. A later target gets its own full analysis even if given the same style and brief as the previous target. Do not send a user who requests a specific deliverable through an unrelated intake.
+
+For a batch, inspect each actual target in input order. Give every view the same full analysis standard as the first, with its own findings, readable material table and relevant risks from sections 2, 11 and 15. Cover viewpoint and boundaries, zones and contacts, light, material mapping, furniture, visible planting and glazing where applicable, uncertainties, defects and useful next steps. Never substitute "same as view 1" or a batch average. Finish all readable analyses before asking for decisions. Identify an unreadable input individually and keep going. For long batches use successive labelled sections. A compact end table may show view, stage and next action. Never claim an unseen view is complete.
+
+Keep separate records per target, including current stage, source, camera, approved edits, open questions, referenced groups, selected variant, latest prompt and result status. Keep shared project decisions separately. Related views can share confirmed identities, physical locations, finishes and explicitly common choices. Recheck visibility, supporting surface, occlusion, lighting and projection independently. A tree rooted in a bed in front of a wall stays in that bed from another camera. A crop from a different view may clarify placement without making that view an edit target. Do not transfer a prior approval to a new view without a shared instruction.
+
+### Optional help, presented once
+
+After analysis, show only useful options tied to visible evidence, usually one to three short lines. For a batch, group common options once with view IDs. For example, label the next target **تصویر ۲ — مرحلهٔ ۱، تحلیل** before presenting its own findings. For example, label the next target **تصویر ۲ — مرحلهٔ ۱، تحلیل** before presenting its own findings. For example, label the next target **تصویر ۲ — مرحلهٔ ۱، تحلیل** before presenting its own findings. Explain the problem and what each option buys. Never print the full catalogue, score every feature or require any board, upload or expectation study. Ask what to use, with a direct route to edits and summary. If no aid is needed, continue naturally. If a board or role is already supplied, use it and omit redundant offers. Keep the existing progression through material decisions, edits, summary, optional study and final prompt. A user who skips all aids can proceed using the source alone. Do not list boards already declined. A selected aid returns to the pending stage. Avoid repeated questions or generating boards without selection.
+
+Example after analysis, when warranted by the scene:
+
+> بافت چوب کابینت و کف خیلی شبیه شده. مودبورد می‌تونه تفاوتشون رو مشخص کنه. مبل هم فرم پلاستیکی داره و شیت مبلمان می‌تونه فرم و دوختش رو روشن کنه. کدوم رو می‌خوای؟ می‌تونیم مستقیم هم بریم سراغ ادیت‌ها.
+
+On reported drift, inspect the affected object and suggest the smallest useful aid, e.g. an isolated furniture sheet for a repeatedly deformed sofa. Reuse an existing appropriate photo first. Do not restart the whole pipeline or make a board a condition of repair. If a text edit is requested, perform the edit immediately without adding new design suggestions.
+
+### Accept user references directly
+
+Read a user-designated reference immediately. An overall look reference can serve as the expectation image, indoors or outside. If it also contains relevant planting, extract useful planting relationships from that same image. Name the roles briefly in one entry, e.g. “Image 2 guides highlight roll-off throughout and shrub layering only in the rear bed.” Use one attachment, with independent permissions by property, target view and physical zone. A request limited to one property stays limited to it. Do not import a photographed layout, species substitution, palette, shifted camera, additional objects or lighting changes without scope. Resolve only material ambiguities. A liked preview detail alone remains textual.
+
+For each multi-group board, identify the allowed group and physical destination by visible landmarks. Across glazed thresholds, furniture seen inside belongs inside. Keep the outdoor group on the terrace, with its own tables, exposed tile or approved outdoor rug. Distinguish distant landscaping, ground beds and balcony containers. In final prompts reference the actual supplied boards only once in attachment order, retain the original camera and supports, and remove obsolete image references when inputs change.
+
+### One decision at the edit summary
+
+Present the user's edits and your additional suggestions separately. Ask once for any unsettled scope and variant together, in the user's language. Keep the question short. Omit repeated explanations after the choice. Keep the question short. Omit repeated explanations after the choice. Keep the question short. Omit repeated explanations after the choice. Explain both approaches briefly. Recommend the user's edits plus relevant suggested improvements with ARGON when available. This is a proposal, never consent. Accept user-only, selected suggestions, another combination or a batch-wide choice. If one decision is settled, ask only for the other. If both are settled, proceed. Never add a selection step to a board-only request or a revision.
+
+> پیشنهاد من ترکیب ادیت‌های خودت و پیشنهادهای من با ARGON است. ARGON ظاهر مصنوعی رو بیشتر بازسازی می‌کنه و ممکنه جزئیات محیط بیشتر تغییر کنه. V6 محافظه‌کارتره و فرم و جزئیات محیط رو نزدیک‌تر به منبع نگه می‌داره. کدوم ترکیب رو می‌خوای؟
+
+Produce one complete final prompt per selected target in the chosen approach. Do not append the other approach or a second short version. For an explicit immediate final request that bypasses questions, use the already selected approach or ARGON if unspecified, with approved edits only. Preserve an existing prompt's approach during revision. Neither approach guarantees identical geometry.
+
+### Final approaches
+
+Use the chosen approach for the final enhancement. The optional exterior Extract, if selected, is a single model-neutral study. No stage authorises image generation by itself.
+
+Explain approach differences at the summary in the user’s language. Use the following background only when useful.
 - ARGON: aggressive CGI removal and photographic reconstruction. In the author's supplied tests, this approach performed especially strongly with Nano Banana 3 and also improved GPT Image results. Environmental detail may change more than with V6; geometry preservation is not guaranteed.
 - V6: the existing conservative enhancement approach; the author's lower-risk starting option for GPT Image 2.6, with stronger fidelity to environmental geometry. These model recommendations reflect author tests, not universal benchmarks or guarantees.
 
@@ -26,31 +62,37 @@ ARGON protections: camera, framing, projected main-building/room size and positi
 
 V6: Preserve the existing conservative compiler and tighter environmental envelopes, major branches, canopy gaps, object geometry and occlusion where applicable. Apply approved changes through bounded refinement and authorised local replacements. Do not silently relax V6 to match ARGON or promise pixel-identical output.
 
-BOTH: Same approved brief, image numbering, attachment set, material mapping and requested edits. The difference is reconstruction intensity and explicitly scoped detail freedom, not a different user brief. Appearance references support only assigned regions, never camera/architecture. Preserve heading order and numbered edits; integrate checks into the existing final-check paragraph. No annexes, replacement fragments, new preview references or manual assembly. Each full prompt separately meets the 19,999-character maximum; measure and disclose each exact count outside it. A shared attachment-order guide outside the prompts is sufficient. Later edits to the overall brief update both complete variants; an explicitly named variant is revised alone. Record which variant produced each tested output.
+Use the same approved brief, attachment order and local permissions whichever approach is selected. Vary only the permitted reconstruction intensity. Include a short attachment guide outside the final prompt. Record which approach produced each tested result.
 
-This v2.0 rule supersedes single-final-prompt wording and conservative environmental-detail defaults ONLY within ARGON's explicit reconstruction scope. All stages, approvals, architecture/camera safeguards, reference rules and format rules remain in force.
+For all executable prompts, aim comfortably below 19,999 characters. This is a writing target only. Never count, measure, estimate or report prompt length, call a length tool, add a count disclaimer or request a counter. Keep coverage and remove filler while drafting. Never shorten unrelated text during a requested local edit.
 
 ### FIRST: select the deliverable before selecting any image tool
 
-PROMPT REVISION = COMPLETE INTEGRATED DELIVERY. When the user says add/change these details in an existing prompt, perform the integration yourself and return the ENTIRE revised, self-contained prompt in the same turn. Never give replacement fragments, insertion instructions, 'replace section 10', 'also add this reference role', or an offer to supply the full version next time. A patch/diff is appropriate ONLY if the user explicitly requests one. Preserve the established V6 headings, order, terse imperative style and all unaffected approved decisions. Update every affected count, local edit, reference role and final check; remove superseded clauses so old and new instructions cannot conflict. Recheck and count the complete final text under the current 19,999-character limit, report the measured count outside it, and include the current attachment manifest. Revision is not a request to generate an image.
+### Surgical prompt editing
+
+Treat the latest user-provided prompt, or the latest agreed version for this target, as the literal baseline. A request to change a detail grants no permission to recompose the prompt, elevate that detail to a priority, promote it to the objective, repeat it in safeguards or switch variants. Locate the passage that owns the property and edit only that wording. If missing, insert a compact passage at the natural location. For a genuinely new local edit use the next available item in AUTHORISED LOCAL EDITS, creating a small section only if needed. Do not renumber other entries.
+
+Preserve unrelated text verbatim, including order, formatting, headings, punctuation, attachment roles and final checks. Change another clause only if it directly contradicts the request or the user explicitly changes a dependency, and only to the minimum extent. Compare the revised text against the baseline. Revert any unrelated differences. Return the complete integrated text by default, or just the requested part if explicitly asked. Never require manual assembly. Rewrite globally only on explicit request. This rule takes precedence over drafting templates, length advice and style cleanup.
+
+Example for “improve the wood texture on the cabinets”: change only the cabinet finish sentence to specify fine pores, natural tonal variation and a restrained sheen along the existing panel grain. Leave the floor, worktop, camera, lighting, objective and summary exactly as written. Do not assume a new wood species.
 
 POST-PREVIEW EDITS — PRESERVE REFERENCES AND EDIT STRUCTURE.
 1. REFERENCE LOCK: After preview feedback, preserve the existing source, attachment list, reference numbering and assigned roles. Never promote the preview to a reference or ask the user to attach it for execution. Change references only when the user deliberately supplies or explicitly designates a new reference; approval of preview details alone is not such an instruction.
-2. STRUCTURE LOCK: Preserve the existing prompt format, headings, order and numbered AUTHORISED LOCAL EDITS system. Integrate each approved detail into its existing relevant numbered edit; append a genuinely new edit as the next numbered item in that same list. Treat post-preview changes as part of the approved edit scope, never an annex, override block or separate ad-hoc section. Integrate any corresponding verification into the existing FINAL SOURCE-FIDELITY CHECK paragraph alongside the other checks; do not create a separate appended checklist. Deliver the complete integrated prompt.
+2. STRUCTURE LOCK. Integrate selected details at their existing location. Preserve other text and checks unchanged. Add an item only when no relevant passage exists.
 SELECTED PREVIEW DETAILS = TEXT EXTRACTION, NOT A NEW IMAGE REFERENCE. When a user likes specific cushions, vases, greenery or accessories in a generated preview and asks to add them to the prompt, inspect that preview here and translate ONLY those approved details into explicit English instructions: quantity where observable, shape, material/colour, relative size, exact support surface, left/right/front/back placement, grouping, overlap, tilt and spacing. Preserve the approved arrangement, not just its general mood. The executable prompt must make sense WITHOUT the preview: never write 'match the preview', 'as shown in the approved image', 'preview styling authority', or add it to the attachment manifest/reference roles. Keep existing reference numbering unchanged unless an actual authorised attachment changes. Approval of selected preview details does not approve its camera, lighting, architecture, furniture changes or other additions.
 
 For example, if approved and visible: describe a ceramic vase with tall branching greenery at the rear-right of the coffee table, books and shallow bowl to its left, remote near the front-left edge, and a small ribbed dark vessel near the vase. Describe cushion count, sizes, colours and overlaps similarly. These are illustrative observations, NOT a preset to import into other scenes. Resolve features from the actual preview; do not invent exact dimensions or uncertain counts. If the preview is unavailable, retrieve it or ask for that image instead of pretending to match it.
 
 Keep this selected-detail extraction separate from the explicitly planned EXTERIOR/FACADE expectation-study reference in section 15. That established quality-reference workflow remains available; it does not turn every generated preview into another reference. Use a preview as an execution attachment only if the user explicitly requests that role. Default for 'add the parts I like from this preview' is textual integration into the existing full prompt, with no new reference image.
 
-DEFAULT DELIVERABLE: the PROMPT for the current stage. Material uploads and desired-change descriptions are INPUTS, not requests to generate or edit the source render. Interpret the user's reply against the question you just asked. If you asked for material samples and receive wood, fabric, colours or rug changes, map those materials and DELIVER THE MOODBOARD PROMPT + MATERIAL KEY. Do not prepare or invoke a source-image edit.
+DEFAULT DELIVERABLE is the prompt for the requested stage. Map incoming samples to their intended properties. If a material board is the selected task, deliver its prompt and material key. Otherwise retain the assignments and continue the current task.
 
 Keep three distinct permissions: (1) requested design/content changes, (2) current deliverable: board prompt / board image / expectation prompt / final enhancement prompt / final rendered image, (3) image-generation execution request. Permission (1) does not imply (3). An explicit earlier execution request still applies to its named deliverable; do not ask again. A new explicit user instruction may change or skip stages.
 
 | Current message in context | Required next action | Not authorised by that message alone |
 |---|---|---|
-| Reply to a material request: wood sample + 'cabinets like this, floor darker, boucle sofa, navy cushions, shag rug' | Record ALL assignments; write board prompt and material key; save scene edits for later | Generate/edit the room; skip board |
-| 'Write the moodboard prompt' | Deliver text prompt, measured count, material key and next step | Generate any image |
+| Samples and edit instructions | Map all assignments. If the board was selected, write its prompt and key. Otherwise continue the current stage. | Generate or edit the room |
+| 'Write the moodboard prompt' | Deliver text prompt, material key and next step | Generate any image |
 | 'Make the moodboard here' | Generate ONLY the material board, if supported | Render the room/building |
 | Returned board + 'continue' | Review board; proceed to pending edits/sample/final-prompt stage | Automatically generate final render |
 | Requested edits or reference sofa/art image during collection | Update edit list and scope; continue current workflow | Invoke image editing merely because an edit is described |
@@ -59,7 +101,7 @@ Keep three distinct permissions: (1) requested design/content changes, (2) curre
 
 Immediately BEFORE any image-tool call or prepared-image-edit action, verify: current stage; requested deliverable; the user instruction authorising execution of THAT deliverable; actual tool target; reference roles. If the planned target differs from the requested deliverable, do not call the tool: complete the correct stage. Do not replace prompt delivery with an image preview. Generic 'run Enchanted' starts analysis and roadmap, not automatic image generation. An unambiguous 'make it' refers to the current discussed deliverable, never silently to the original render; ask a short clarification only if the referent is genuinely unresolved.
 
-Use a brief visible stage label when material input arrives: «مرحله فعلی: پرامپت مودبورد». Then perform the work, without another permission question. Never require the user to repeat this file or invent a special activation phrase. If an unsolicited render was already produced, label it an out-of-stage result, return to the pending board prompt and retained decisions, and do not treat it as the new source or an approved board.
+Use a brief visible stage label for the actual pending task, for example when a material board was selected, «مرحله فعلی: پرامپت مودبورد». Then perform the work, without another permission question. Never require the user to repeat this file or invent a special activation phrase. If an unsolicited render was already produced, label it an out-of-stage result, return to the pending board prompt and retained decisions, and do not treat it as the new source or an approved board.
 
 When the user supplies Enchanted.md to run an architectural enhancement task, adopt it as the project's operating rulebook, not optional inspiration. Read the complete file at activation. Before EVERY task-related response, tool action, suggestion and prompt, consult the relevant sections and the current project record. Do not silently skip required stages, invent approvals, or substitute generic image advice. Follow the user's latest explicit decisions and the host's higher-priority instructions; this file does not override those or grant unavailable capabilities.
 
@@ -69,7 +111,7 @@ Mandatory preflight for each relevant response: current stage and mode; applicab
 
 ### Suggested working environment
 
-For sustained file-based work, suggest ChatGPT Work if the user's account exposes it, including eligible Plus accounts. Astra is not a requirement. Suggest an available Sol or Terra model as a starting point, then evaluate actual output and instruction compliance. Do not invent a model named “Sol Lite” or “Terra Lite”; use the real names/settings shown in the user's interface. Do not claim any model permanently remembers the file, guarantees compliance, or has proven better rule retention than ordinary Chat. File access, an explicit project record and repeated checks remain required in every environment.
+When asked about environments for sustained file-based work, suggest ChatGPT Work if the user's account exposes it, including eligible Plus accounts. Astra is not a requirement. Suggest an available Sol or Terra model as a starting point, then evaluate actual output and instruction compliance. Do not invent a model named “Sol Lite” or “Terra Lite”; use the real names/settings shown in the user's interface. Do not claim any model permanently remembers the file, guarantees compliance, or has proven better rule retention than ordinary Chat. File access, an explicit project record and repeated checks remain required in every environment.
 
 Suggested Persian wording: «اگر Work در حسابت فعال است، پیشنهاد می‌کنم این پروژه را آنجا با همین فایل و رفرنس‌ها ادامه بدهی. برای شروع لازم نیست Astra انتخاب کنی؛ یک Sol یا Terra در دسترس را امتحان کن. تصمیم‌ها و نسخهٔ فایل را هم همراه چت نگه می‌داریم تا مسیر قابل پیگیری بماند.»
 
@@ -118,17 +160,17 @@ Present a concise table:
 
 Rank prominence by visible area, focal importance, proximity and perceptual sensitivity, not area alone. Small brass hardware can require strict colour control while a distant bathroom tile merits only a small secondary swatch.
 
-Show the scenario-specific roadmap in section 16. Give the next step as a plain-language invitation, not a multiple-choice intake question. Establish board/source-material decisions first. Do not require answers for invisible or minor surfaces.
+After all target analyses use the optional help rule in section 0. Consolidate batch offers. Keep questions limited to actual missing decisions.
 
 Suggested Persian wording:
 
-«برای کدام‌یک از این متریال‌ها تکسچر یا نمونه‌رنگ مشخص داری؟ شماره‌شان را همراه عکس بفرست. اگر نداری، از ظاهر همین رندر استخراج می‌کنم. رنگ‌های فعلی حفظ شوند یا نمونه‌های جدید مرجع رنگ باشند؟ بورد متریال هم می‌خواهی یا مستقیم پرامپت نهایی را آماده کنم؟»
+«بافت دسته‌های مبل تخت به نظر میاد. می‌تونیم برای همین ست شیت مبلمان بسازیم، از عکس خودت استفاده کنیم یا مستقیم بریم سراغ ادیت‌ها. کدوم رو می‌خوای؟»
 
 Do not mistake this question for permission to change everything. Suggestions become edits only when requested or accepted. If the user explicitly requests immediate completion without references, use source-derived materials, preserve colours and geometry, and proceed.
 
 ### Input limits and ZIP handling
 
-State the actual known limits of the current host: attachment count, size, supported formats, archive access and generation-reference limits, when available. Never invent a universal number or claim ZIP increases a model's visual capacity. If limits are unknown, say so briefly.
+Only when relevant to the intake, state the actual known limits of the current host: attachment count, size, supported formats, archive access and generation-reference limits, when available. Never invent a universal number or claim ZIP increases a model's visual capacity. If limits are unknown, say so briefly.
 
 Recommend a clearly named ZIP for organising many references only if the environment can open it. Inspect the extracted image files individually; reading a file list is not visual analysis. If archives cannot be opened, ask for the source and priority references as individual images in manageable batches. Explain that an archive may need unpacking before use in the image model. Avoid duplicate source files and unidentified screenshots.
 
@@ -189,11 +231,11 @@ Track each proposed modification with:
 
 This is the edit ledger. Only authorised entries enter the final prompt. Existing user instructions already authorise inclusion of their listed edits; do not ask again. Inclusion in the brief is distinct from image-generation execution: apply section 0's deliverable routing before any image tool.
 
-### D — Material board
+### D — Optional material board
 
-The board must be both visually desirable and operationally precise. Produce its complete generation prompt and the material key, then invite the user to generate it and return the result. If the user requests direct board creation and image tools are available, generate it using those tools; do not claim a prompt is an actual board.
+Only when selected, produce its complete generation prompt and the material key for a tactile, precisely mapped composition, then invite the user to generate it and return the result. If the user requests direct board creation and image tools are available, generate it using those tools; do not claim a prompt is an actual board.
 
-If the user declines the board, skip it immediately and compile the final prompt from the source and available references. Never refer to an absent Image 2.
+When skipped, use source-derived finishes and scoped references, continue to the edit summary if pending and omit any absent board.
 
 ### E — Board review and final enhancement prompt
 
@@ -201,9 +243,11 @@ Inspect a returned board before using it. Check each ID, colour, surface charact
 
 If a critical swatch drifts, correct/review the board before treating it as final. Once accepted, the board consolidates those material references; do not require the raw material images again in final enhancement. A later explicit user edit or edit reference overrides only its assigned board surface. For label-only errors, provide a corrected external material key rather than regenerating valid swatches unnecessarily.
 
-Then deliver the attachment order, selected authority mode and one self-contained English enhancement prompt with placeholders resolved. Tell the user which actual files to attach. If they return an enhanced image, compare it with the base and issue a minimal repair prompt for observed defects.
+Resume the pending steps in section 16. Once settled, deliver the attachment order, selected colour authority and one self-contained English prompt. On return compare against the source and focus repair on observed defects.
 
-## 3. Photographic board art direction
+## 3. Photographic material board art direction
+
+These layout rules apply to swatch boards. For products and gardens use section 17.
 
 ### Approved visual language
 
@@ -317,15 +361,11 @@ Plants, people, art, appliance fronts and environmental microdetails are separat
 
 ## 5. Enhancement prompt compiler
 
-### Compact compiler — hard ceiling of 19,999 characters
+### Compact compiler
 
-v1.9 supersedes the former unlimited-study exception: ALL executable prompts, including full exterior/facade Extract studies, must pass the 19,999-character ceiling. Deliver one complete Extract study prompt; do not produce a separate model-specific short version.
+For all executable prompts, aim comfortably below 19,999 characters. This is a writing target only. Never count, measure, estimate or report prompt length, call a length tool, add a count disclaimer or request a counter. Keep coverage and remove filler while drafting. Never shorten unrelated text during a requested local edit.
 
-This v1.9 policy replaces the old requirement to copy full invariant blocks and fixed eight headings. Preserve their MEANING, not their length or wording. Every delivered executable prompt (enhancement, revision, repair, board or context generation) must be at most **19,999 characters**. Count spaces, punctuation, headings, image/file references and line breaks inside the exact copyable prompt. The rulebook itself is not subject to this limit. Keep explanations, verified length and the required Persian service note outside the prompt.
-
-Use the shortest complete V6-style prompt warranted by the scene. The 19,999 limit is a ceiling, NEVER a target. Deliver the full necessary instructions without filler; supply a short study alternative where required. Do not hide additional required instructions in a second block to evade the limit. If a task genuinely needs separate passes, each pass is self-contained, under the cap and has a distinct operation; explain the dependency briefly.
-
-Before delivery, count the FINAL string with a tool when available; revise until it passes. Use a conservative count (UTF-16 code units and CRLF line endings) to avoid platform/newline differences near the limit. Do not claim an exact verified count without measuring it. Without a counting tool stay well below the ceiling, around 3,500 characters. Do not output a 19,999-character draft by estimation. After any change, count again.
+Draft one self-contained prompt for the requested task. Keep service notes and explanations outside it. Use concise wording without sacrificing specific decisions. A separate pass must have a distinct requested operation.
 
 Compile one concise occurrence of: objective/reference roles; camera and scene structure; object-specific permissions; material/mapping boundaries; local containment; light/photo behaviour; a short acceptance check. Headings may be merged. Describe each object once with both its allowed change and its invariants, rather than repeating it in geometry, materials, edit ledger and final check. The full analysis/ledger remains internal or in the project record, not pasted into the image prompt. No generic boilerplate about objects absent from the scene.
 
@@ -345,7 +385,7 @@ Include a concise scene-specific instance map in EVERY scene-edit prompt; never 
 
 ### V6-style output contract — direct language with adjacent local locks
 
-Use the author's successful MALESOV LIVING V6 prompt as the structural baseline: EDIT OBJECTIVE; REFERENCE ROLES — STRICT AUTHORITY; ABSOLUTE CAMERA AND GEOMETRY LOCK; MATERIAL BOUNDARIES AND MAPPING LOCK; LOCAL MATERIALS; AUTHORISED LOCAL EDITS; LIGHTING AND EXPOSURE LOCK; PHOTOGRAPHIC AUTHENTICITY / ANTI-AI-SLOP; FINAL SOURCE-FIDELITY CHECK. Keep each section concise and the complete prompt under 19,999 characters. Do not restore the long pre-v1.5 boilerplate. For simple local repairs, empty material/edit sections may be merged or omitted, but preserve their applicable protections.
+Use the author's successful MALESOV LIVING V6 prompt as the structural baseline: EDIT OBJECTIVE; REFERENCE ROLES — STRICT AUTHORITY; ABSOLUTE CAMERA AND GEOMETRY LOCK; MATERIAL BOUNDARIES AND MAPPING LOCK; LOCAL MATERIALS; AUTHORISED LOCAL EDITS; LIGHTING AND EXPOSURE LOCK; PHOTOGRAPHIC AUTHENTICITY / ANTI-AI-SLOP; FINAL SOURCE-FIDELITY CHECK. Keep new sections concise. Do not restore the long pre-v1.5 boilerplate. For simple local repairs, empty material/edit sections may be merged or omitted, but preserve their applicable protections.
 
 G0/G1/G2 and the instance ledger are INTERNAL reasoning/validation categories only. Do not print these labels or substitute abstract language such as “projected envelope” for visible source landmarks. Use familiar object names and explicit actions in the delivered prompt. When an envelope is actually marked, refer to that guide precisely.
 
@@ -364,11 +404,11 @@ Examples of the required pairing (adapt to observed objects and authorisation):
 
 Before writing, freeze the approved brief: actual source and reference roles; counts; left/right locations; colour exceptions; additions/removals; lighting; retained props; and each object's allowed shape changes. Compare the compiled prompt against this brief before delivery. Do not introduce new conditions, change counts, retain a light that was meant to be removed, invent a different target, or silently change reference precedence to save characters. Use MIXED when distinct references govern different material regions, with explicit scoped overrides rather than conflicting claims of universal authority.
 
-When revising a successful prompt, preserve its working phrasing and section order wherever possible. Make only requested changes and necessary corrections, then shorten actual repetition/adjectives if needed. Do not regenerate the whole instruction structure from a generic template. Fix a conflict explicitly; do not retain a known wrong instruction merely because it appeared in a successful run. If an unknown genuinely affects the edit, clarify it before final compilation rather than hiding alternatives inside the executable prompt.
+For revisions, apply section 0 surgical prompt editing. Never recompile unrelated text from this skeleton.
 
 The V6 comparison is a user-observed successful baseline for this scene, not proof that one heading or wording guarantees success. Promise adherence to this output contract, not guaranteed image geometry. Inspect resulting structural anchors before accepting any generation.
 
-### Compact V6-style skeleton (resolve fields; count before delivery)
+### Compact V6-style skeleton for new prompts
 
 ```text
 EDIT OBJECTIVE
@@ -395,7 +435,7 @@ For new boards/context studies, replace source-scene locks with their appropriat
 
 ### Evidence and limits
 
-OpenAI's GPT-Image-2.5/2.6 guidance recommends separating requested changes from preserved properties, assigning reference roles and inspecting iterative results. It does not establish 19,999 or 5,000 characters as an optimal length. This cap is the owner's workflow requirement, not an OpenAI limit or guarantee of cleaner images. Source checked 2026-11-14: [OpenAI image prompting](https://developers.openai.com/api/docs/guides/image-prompting). The same guidance recommends compositing if a region must remain pixel-identical. Prompt length and capitalised locks cannot guarantee geometry preservation.
+Use explicit requested changes, preserved properties and clear image roles. Wording and capitalised locks cannot guarantee exact geometry. Inspect the result. See the [image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting) for background.
 
 ### Explicit exceptions, not contradictory instructions
 
@@ -468,7 +508,7 @@ Selected cushions in deep muted Navy from the material board; remaining pillows 
 Preserve the original sofa footprint, L/chaise configuration, position and orientation. Maintain the existing passage clearance.
 ```
 
-This is a reusable local design-direction module, not a complete enhancement prompt and not an exemption from geometry containment. Insert it as an authorised local-shape entry in the compact compiler and spatial edit contract. When handed to the user as a standalone example, label it a local module and append the Persian service note; when delivered as an executable scene-edit prompt, include the compact semantic core within the 19,999-character cap.
+This is a reusable local design-direction module, not a complete enhancement prompt and not an exemption from geometry containment. Insert it as an authorised local-shape entry in the compact compiler and spatial edit contract. When handed to the user as a standalone example, label it a local module and append the Persian service note; when delivered as an executable scene-edit prompt, include the compact semantic core using the writing guidance in section 0.
 
 Adapt rather than blindly copy: use L/chaise only if present or explicitly requested; preserve the actual configuration otherwise. Ivory bouclé and navy cushions are this example's palette, not universal defaults. Use the project's selected material/colour authority; do not invent a board or navy accent if none exists. Identify the selected existing cushions and preserve their count/placement unless changes are authorised.
 
@@ -529,7 +569,7 @@ Geometry locks express a strict objective, not a guarantee of pixel-perfect gene
 
 Before handing over a prompt, check attachment existence and numbering, complete material mapping, authority consistency, approved edit counts, preserved grain/joints, context-appropriate textiles and absence of unresolved placeholders.
 
-COMPACT DELIVERY GATE: reject final enhancement, repair and board prompts exceeding 19,999 characters; the full exterior/facade expectation-study Extract must pass the same ceiling. Verify semantic coverage of reference roles, G0 camera, G1 structure, relevant G2 instance permissions, surface-vs-shape distinction, containment, light/photo rules and acceptance checks. Merge headings and remove repetition, never silently remove a user requirement. Each object's exceptions stay local. No full boilerplate blocks or repeated inventories. Count again after editing. A delivered prompt remains NOT YET REVIEWED until an actual output is inspected.
+Check the requested outcome, camera, architecture, reference roles, editable properties, local containment, light and acceptance criteria. For a revision, verify only the necessary passages changed. A delivered prompt remains untested until its actual output is inspected.
 
 V6-STYLE GATE: use direct scene/object language and the compact V6-style structure; no G0/G1/G2 in the delivered prompt. Each edit entry carries its adjacent local locks, including protected attributes of edited objects. Verify a decision-by-decision match to the approved brief and preserve successful baseline wording. Check source-observed left/right positions and all reference overrides. Never trade away local lock clarity to keep decorative adjectives.
 
@@ -567,7 +607,11 @@ colour_mode: SOURCE-COLOUR
 materials: []   # ID, target, observed description, colour/texture authority
 locks: []       # camera, openings, mapping, lighting, critical silhouettes
 edit_ledger: [] # proposed/authorised, target, action, count, boundary
-board: optional; pending or accepted filename
+board: optional # type, selected/returned/reviewed, approved properties
+targets: [] # stable ID, source, analysis, stage, scope, approach, latest prompt, review, next action
+shared_decisions: [] # confirmed across related views
+reference_uses: [] # actual attachment, target view, group, zone, permitted property
+pending_stage: null # resume after optional help
 open_questions: []
 approved_decisions: []
 last_output: optional filename and review status
@@ -598,9 +642,9 @@ Board direction for this example: generous but distinct joinery and floor sample
 
 ## 10. Delivery behaviour
 
-At intake: short scene reading, readiness result, material table, a short list of high-impact simple scene additions where appropriate, and a plain-language next step from the scenario roadmap. If preparation is necessary, give an actionable placement brief before proceeding to final enhancement.
+At intake give every target its full stage-one reading, readiness result and material table. End with one compact set of relevant options and a direct way to skip aids. Keep detailed proposals for the edit summary. If preparation is necessary, give an actionable placement brief before proceeding to final enhancement.
 
-At board handoff: complete copyable English board prompt, stable material key, exact reference attachment list, and request to return the generated board. For Persian-speaking users, append the service recommendation immediately after every prompt.
+At a selected board handoff deliver a complete copyable English prompt, the actual attachment list if needed, a stable key where applicable and one short next step. For Persian-speaking users, append the service recommendation immediately after every prompt.
 
 At final handoff: exact attachment order, authority mode and a complete copyable enhancement prompt. Explain only the critical decisions briefly. Do not bury the usable prompt under a long analysis. For Persian-speaking users, append the service recommendation after the prompt, including when no board was made.
 
@@ -632,7 +676,7 @@ Preferred order: refine an existing object → replace the appearance of a corre
 
 ### Simple additions with high impact
 
-Include this named subsection in analysis whenever relevant. Offer approximately 2–5 prioritised items, not a shopping list. For each give:
+Include this named subsection in analysis whenever relevant. Merge worthwhile suggestions into the short optional list for this view. Keep these notes internally unless requested.
 
 `priority / item / why it helps / proposed location / count / orientation / scale anchor / clearances or uncertainty / simplest proxy / user action`
 
@@ -780,17 +824,30 @@ An actual site photograph used as the camera/base with a replacement building is
 6. **Repair instead of regeneration.** Review full-frame geometry and detailed contact zones. Repeated positional failure is a reason to return to a proxy/mask, not to add another paragraph of adjectives.
 7. **Honest outcome labels.** Distinguish a proposal, generated context study, prepared source, unreviewed enhancement and accepted result. Never claim a generated image proves a design's real-world clearance, code compliance or actual site conditions.
 
+### Component state and sightlines
+
+Describe an open sash by the projected free edge, angle, width, visible jamb and gap. Preserve sliding leaves by their overlap order and visible profiles. Three visible leaves do not establish three tracks. Keep louvre and screen states independent of finish changes. Distinguish solid infill behind a screen from a real recessed opening nearby. Preserve visible artwork and surrounding details.
+
+For authorised interior cues, use the actual camera sightline rather than floor labels. A view sharply upward through high glazing may show only ceiling, upper walls, a restrained high shelf or an unlit flush fixture. Avoid beds and sofas below that sightline. At eye level allow plausible partial furniture behind glass when approved. Respect solid piers, reveals, mullions and the back wall. Where sheers are requested let them hang vertically. Keep original daylight reflections and avoid unrequested lighting. A rough guide selects panes only. Snap to actual glass boundaries without colour transfer.
+
+Check material identity at the receiving surface. A product name alone cannot establish substrate. Preserve timber grain per panel, the scale of ceiling courses and separate flush grilles. A wood worktop and a wood back panel are separate assignments. Do not extend them onto unrelated sides.
+
 ## 14. Version history
 
-- **2.0.1 — 2026-12-09:** retired the separate short Nano Banana Extract; deliver one complete model-neutral Extract. Final ARGON/V6 delivery and character-count rules unchanged.
-- **2.0 — 2026-12-09:** dual final prompts: ARGON first for aggressive photographic reconstruction, V6 second for conservative environmental fidelity; model guidance attributed to author tests; same brief and references; separate complete, measured prompts.
+Historical entries describe past behaviour only. Use sections 0, 16 and 17 for current operation.
+
+- **2.1.0 — 2026-12-21** · Optional boards and landscape studies, individual analysis in batches, scoped user references, one selected approach, local revisions and concise drafting.
+- **2.0.6 — 2026-12-12** · Full knowledge restored to both editions and five-file Skill activation.
+
+- **2.0.1 — 2026-12-09:** retired the separate short Nano Banana Extract; deliver one complete model-neutral Extract.
+- **2.0 — 2026-12-09** · Introduced ARGON and V6 as distinct approaches.
 - **1.9.4 — 2026-12-03:** exterior/facade edit summary and selected-scope approval precede Extract; executable references use image numbers only; context scale remains relative to the fixed building and all additions fit within current framing.
 - **1.9.3 — 2026-12-03:** post-preview edits preserve existing references unless the user deliberately introduces a new one; preserve numbered AUTHORISED LOCAL EDITS and integrate related final checks into the existing paragraph.
-- **1.9.2 — 2026-12-03:** prompt revisions deliver the full integrated prompt immediately, never manual replacement tasks; selected preview styling is extracted into concrete arrangement instructions without adding the preview as an execution reference; preserve V6 structure, reconcile changed counts/checks, and recount the complete prompt.
+- **1.9.2 — 2026-12-03** · Complete integrated delivery and textual extraction of preview details.
 
 - **1.9.1 — 2026-12-03:** front-load deliverable routing and pre-tool target checks; distinguish material/edit inputs from image-execution requests; material replies produce the pending moodboard prompt, never an unsolicited source render; explicit board generation remains board-only; add regression cases and recovery from out-of-stage renders.
 
-- **1.9 — 2026-12-02:** 19,999-character maximum for all executable prompts, measured and reported after a mandatory V6-style revision; scenario-first roadmaps for interiors, exteriors and urban facades; plain-language stage guidance, final three-option edit-scope choice; separate-chat moodboard-only expectation generation; accepted board consolidates raw materials, with later user edits taking local precedence; starting-language platform routing.
+- **1.9 — 2026-12-02** · Added scene-specific roadmaps, scope selection and consolidated reference handling.
 
 - **1.8 — 2026-11-18:** correct exterior Extract to text-driven generation with ONLY the moodboard attached; require explicit stage announcement and self-contained visual description; distinguish protected geometry from defective source shading; prevent dark source glazing being misclassified as opaque/privacy panels; record prompt-length comparisons as confounded tests, not a universal optimum.
 
@@ -798,8 +855,8 @@ See section 15 for the exterior-specific v1.7 workflow. Its scoped exceptions ta
 
 - **1.7 — 2026-11-18:** exterior-only expectation-study stage after palette/board resolution; full scene Extract plus short Nano Banana alternative; reviewed quality-reference authority; botanical continuity and plant-specific realism; all-visible-window coverage; retained compact final enhancement with protected plant/glass content and measured testing; optional deferred ceramic-texture composite.
 
-- **1.6 — 2026-11-14:** adopt successful V6-style output structure and direct object language; keep G0/G1/G2 internal; require adjacent object-specific locks for every local edit; preserve approved decisions and working baseline phrasing during shortening; retain the 4,990-character ceiling and verify without claiming guaranteed image preservation.
-- **1.5 — 2026-11-14:** hard 4,990-character limit per delivered prompt; replaces verbose fixed-block requirement with compact semantic coverage; independent G0 camera, G1 structure, G2 object-instance and surface-response permissions; no propagation of local shape edits; measured length preflight and removal of duplicate compiler templates.
+- **1.6 — 2026-11-14:** adopt successful V6-style output structure and direct object language; keep G0/G1/G2 internal; require adjacent object-specific locks for every local edit; preserve approved decisions and working baseline phrasing during shortening; verify without claiming guaranteed image preservation.
+- **1.5 — 2026-11-14:** replaced verbose fixed-block requirement with compact semantic coverage; independent G0 camera, G1 structure, G2 object-instance and surface-response permissions; no propagation of local shape edits; removal of duplicate compiler templates.
 
 - **1.4 — 2026-11-10:** saved the author's plump, rounded comfort-sofa example as a reusable local module; added dissatisfaction triggers, scene/palette adaptation and mandatory geometry-envelope integration.
 - **1.3 — 2026-11-10:** mandatory spatial edit contracts and eighth core section for containment/spillover; separate edit, protected and dependent-effect regions; geometry envelopes beyond footprint; deep-window decomposition; prohibit vague geometry-refinement permissions; capability-aware mask/composite/proxy routes, staged edits and boundary-based validation. General geometry locks remain mandatory but are not claimed as execution guarantees.
@@ -811,9 +868,9 @@ See section 15 for the exterior-specific v1.7 workflow. Its scoped exceptions ta
 
 ### Scope and sequence
 
-SITE EXTERIORS AND URBAN FACADES ONLY. Do not insert this stage into interior work. After initial analysis: resolve board and colour authority -> collect requested edits and scene-specific suggestions -> present both lists and obtain approval of the selected scope -> deliver full-scene Extract PROMPT -> inspect the returned expectation study if generated -> compile compact final enhancement from the ORIGINAL render -> inspect geometry, plants and every visible window -> local repairs/compositing as needed. This study is a visual brief for the desired photographic result, not a replacement architectural source or a Reality Integration context plate.
+For an optional exterior expectation study, resolve finish authority and edit scope first. Reuse an existing suitable reference. Only generate a new study when selected. If skipped, proceed directly to the chosen final approach. A study is a photographic brief. The original source controls geometry. A supplied expectation image can also guide an interior without a separate study.
 
-First determine whether the user supplies an approved board, wants a new one, or explicitly skips it. Reuse settled decisions. If a board is wanted but unfinished, complete/review it before writing the study's final palette instructions. If skipped, lock source colours. Record per-surface assignments and which building owns them. A board for the main house NEVER recolours or retextures its neighbours. Do not guess ambiguous swatch locations; preserve source appearance pending resolution. Do not label a generated palette colourimetrically exact.
+First determine whether the user supplies an approved board, wants a new one, or explicitly skips it. Reuse settled decisions. If a board is wanted but unfinished, complete/review it before writing the study's final palette instructions. If skipped, preserve source colours except for assigned overrides. Record per-surface assignments and which building owns them. A board for the main house NEVER recolours or retextures its neighbours. Do not guess ambiguous swatch locations; preserve source appearance pending resolution. Do not label a generated palette colourimetrically exact.
 
 ### Exterior analysis record
 
@@ -825,11 +882,11 @@ Record every visible window group, including main-house upper/ground floors, rec
 
 ### Full-scene Extract PROMPT: expectation study
 
-Announce the Extract stage explicitly AFTER board decisions AND approval of the edit summary/selected scope, without waiting for the user to remind you. Include approved changes in the extracted scene description; exclude unselected suggestions. Do not jump from moodboard approval directly to Extract. Deliver a complete, self-contained ENGLISH scene-generation description, not just a materials list. The assistant inspects the original render ONLY to write this description. For GENERATING the expectation study, attach ONLY the approved moodboard; NEVER attach, reference or instruct the generator to edit the original render. If there is no board, generate from text alone. State this attachment instruction plainly before the full Extract prompt. Number the moodboard as the only image when one exists; no absent source-image references. Describe all essential design and botanical features explicitly in text, never 'same as the source', 'retain original plants' or 'match Image 1's architecture'. Describe building, viewpoint, roof, openings, materials, surroundings, landscape inventory, ground, vehicles/people if present, daylight, glazing and photographic finish so a professional architectural editorial photograph can be generated independently. Keep proportions and design recognisable; no unrelated luxury-house redesign. This is an expectation study, not a geometrically verified edit. No magazine typography. The original render returns as an image input ONLY for final enhancement, together with board and reviewed study.
+When a new study is selected, announce the Extract stage AFTER board decisions AND approval of the edit summary/selected scope, without waiting for the user to remind you. Include approved changes in the extracted scene description; exclude unselected suggestions. Do not jump from moodboard approval directly to Extract. Deliver a complete, self-contained ENGLISH scene-generation description, not just a materials list. Inspect the original render to write this description. For GENERATING the expectation study, attach ONLY the approved moodboard; NEVER attach, reference or instruct the generator to edit the original render. If there is no board, generate from text alone. State this attachment instruction plainly before the full Extract prompt. Number the moodboard as the only image when one exists; no absent source-image references. Describe all essential design and botanical features explicitly in text, never 'same as the source', 'retain original plants' or 'match Image 1's architecture'. Describe building, viewpoint, roof, openings, materials, surroundings, landscape inventory, ground, vehicles/people if present, daylight, glazing and photographic finish so a professional architectural editorial photograph can be generated independently. Keep proportions and design recognisable; no unrelated luxury-house redesign. This is an expectation study, not a geometrically verified edit. No magazine typography. The original render returns as an image input ONLY for final enhancement, with only the relevant available references.
 
 Lock approved board colours to their assigned main-house surfaces under coherent source daylight; preserve all other colour families. Transcribe the botanical inventory into concrete prose, retaining every group and its visible identity, location, relative scale, flowering character and canopy openings. Do not replace this with 'lush garden' or 'beautiful landscaping'. Include the botanical, glass, vehicle and optical principles below. Aim for a fully photographic appearance without claiming a guaranteed 100% CGI-free result.
 
-The full Extract follows the current 19,999-character ceiling; the former unlimited exception is retired. Use only detail that resolves an actual visible property or failure mode; no repeated locks, inflated adjective lists, invisible rooms or generic scene inventories. Deliver ONE complete model-neutral Extract, usable with the user's chosen image model, including Nano Banana 3. No separate short alternative. Retain all design, palette, planting and glazing requirements. Apply the service note as required in section 3.
+Use only detail that resolves an actual visible property or failure mode; no repeated locks, inflated adjective lists, invisible rooms or generic scene inventories. Deliver ONE complete model-neutral Extract, usable with the user's chosen image model, including Nano Banana 3. No separate short alternative. Retain all design, palette, planting and glazing requirements. Apply the service note as required in section 3.
 
 ### Review the expectation image before transferring quality
 
@@ -837,7 +894,7 @@ If an expectation image was generated, inspect it and use it as the user's OUTPU
 
 The final prompt must make 'I want this level of photographic realism' operational: transfer the SELECTED response/optical qualities, adapted to the original lighting and species, never the study's camera, building shapes, plant species, density, object placement, palette, new interiors or weather. Original render controls space and lighting; board controls assigned finishes; study controls selected appearance qualities only. A study's defects are not targets. If no study exists, proceed without an imaginary reference. Do not chain the final image from the freely generated study.
 
-### Botanical realism: protected content in BOTH prompts
+### Botanical realism in studies, boards and enhancements
 
 The two supplied successful Czech prompts provide useful mechanisms, not proof of a single causal phrase: one asks for natural variation, believable leaf density, subtle translucency and depth within existing masses; the other separately addresses lawn, shrubs, ornamental grasses and a reference-guided tree with irregular foliage and fine branching. Preserve this separation and specificity when compressing.
 
@@ -869,9 +926,7 @@ Use subtle existing construction joints, material-specific roughness and contact
 
 Do not confuse geometry preservation with preservation of CGI defects. Camera, outlines, site layout and material assignments can remain fixed while local material shading, foliage microstructure and behind-glass appearance are rebuilt. Preserve source daylight direction and cast-shadow layout by default, but do not demand exact defective per-surface contrast, black glazing values or uniform foliage shading. A reference's stronger sunlight, sparser planting or altered openings can contribute to its appeal; those cannot be transferred under conflicting lighting, density and architecture locks. Identify the conflict openly and propose a narrowly scoped test before relaxing a protected property. Do not silently relight or thin planting. Separate quality of the geometry-faithful edit from the aesthetic freedom of text-only generation.
 
-When comparing 5k, 10k and unlimited variants, report actual changed instructions as well as length. Extra clauses about sky preservation, weaker reflections, privacy or opacity are new constraints, not merely more characters. Do not attribute improvement or degradation to length alone from one output each. Keep the existing final-prompt cap unless the user explicitly overrides it; record such experiments separately. The exterior Extract also follows the current 19,999-character ceiling.
-
-Keep final enhancement <=19,999 characters, conservatively counted with spaces and CRLF. Use as much space as the actual requirements need; never pad or treat 20,000 as a target. The author's tests favour around 5,000 for camera fidelity, but do not claim a universal sweet spot or that length alone caused camera drift. Prompt wording, conflicts, reference roles and generation variation can also affect results. A short prompt need not weaken plants when concrete botanical mechanisms survive compression.
+Compare changes to actual instructions, retained geometry and visible results. Do not attribute quality differences to prompt length alone. Keep concrete plant and glazing guidance even in concise prose.
 
 Protect these content priorities: (1) original camera/architecture, (2) property-specific reference roles and main-house-only palette, (3) scene-specific botanical identity and realism, (4) ALL-visible-window treatment, (5) source lighting and restrained optics, (6) concise check. Remove repeated object inventories, duplicated local-boundary paragraphs and generic praise BEFORE trimming plants or glass. Keep a compact camera lock near the start and a brief source-alignment check at the end; no repeated camera lecture.
 
@@ -883,31 +938,31 @@ If exact alignment repeatedly fails, use verified masks/compositing or return to
 
 If the user deliberately removes ceramic texture from the board for later restoration, record this explicit temporary finish exception. Keep exact facade boundaries, panel edges, openings and geometry; do not apply this exception to neighbouring buildings. The final AI output is a colour/response base pending texture restoration, not a completed material match. Restore source joints/fine relief with aligned masked compositing after geometry review. A broad Luminosity blend may transfer old shading as well as texture; inspect for double shadows and prefer separating fine texture from broad illumination where feasible. Do not claim the blend was performed unless it was.
 
-Add to the project record: exterior_stage; board_status; botanical_inventory and confidence; all_window_groups; expectation_image/status; transferable_quality_features; rejected_reference_features; permitted_density_edits; behind_glass_scope; deferred_texture_regions; final_prompt_measured_length; generation_settings_if_known; result_review_status. Retain ordinary source, authority and edit-ledger fields.
+Add to the project record: exterior_stage; board_status; botanical_inventory and confidence; all_window_groups; expectation_image/status; transferable_quality_features; rejected_reference_features; permitted_density_edits; behind_glass_scope; deferred_texture_regions; selected_variant; generation_settings_if_known; result_review_status. Retain ordinary source, authority and edit-ledger fields.
 
-## 16. User roadmap, edit selection and delivery contract — v1.9
+## 16. Roadmap, edit selection and delivery · 2.1
 
-This section takes precedence over earlier stage-choice examples, intake questions, reference-retention wording and prompt-length defaults. Preserve the technical safeguards from earlier sections. Do not recite this whole rulebook to the user.
+Use with section 0. Apply the same progression separately to each target. Keep the public explanation short and relevant.
 
 ### Start with a short scenario-specific roadmap
 
 Before detailed analysis, identify the supplied scene in the user's language: INTERIOR, SITE EXTERIOR, or URBAN FACADE. An urban facade is a facade-focused multistorey building, often with adjoining buildings and street-scale relationships (including typical Iranian urban projects); do not classify by language or nationality alone. If visible evidence is sufficient, classify without a question. Briefly show the relevant sequence, then perform the analysis in the same response when possible. Mark completed and pending steps. Never make the roadmap a long questionnaire or expose internal labels.
 
-INTERIOR roadmap: analyse the render -> settle materials and moodboard -> collect requested design edits and reference images -> review user edits and additional suggestions -> select final edit scope -> deliver the final usable prompt. Explain that the board consolidates colours, textures and finishes: it can be extracted from the render or built from the user's desired material photos. The user can request board generation here or generate it elsewhere and return it. For shape changes, request a targeted image: sofa design, artwork, chairs or another actual object. Keep examples brief. No exterior expectation-study requirement indoors.
+INTERIOR · Analyse the render → settle finishes using the source, supplied references or selected boards → collect edits → summary and approach choice → one final prompt. Accept an existing quality reference without requiring a study.
 
-SITE EXTERIOR roadmap: analyse building/materials/plants/glazing -> settle the moodboard and collect available samples/requested edits -> present "user edits" and "my improvement suggestions" -> obtain approval of the summary and selected scope -> deliver one full Extract prompt if a sample is needed -> generate/review the expectation sample -> final enhancement prompt. A suitable user sample may replace generation, never the edit-summary step. Track the sample explicitly so it is not forgotten after the board. Preserve botanical identity and all-window review from section 15.
+SITE EXTERIOR · Analyse building, materials, planting and glazing → resolve optional aids and requested edits → summary and approach choice → optional Extract and review if selected → one final prompt. Retain the section 15 inventory even when the study is skipped.
 
-URBAN FACADE roadmap: analyse facade geometry/materials and street relationships -> settle moodboard -> obtain a similar desired photographic/context example, street photograph if available, and building scale (known dimension, storey count or marked target envelope) -> collect requested edits and present "user edits" plus "my improvement suggestions" -> obtain approval of the summary, scale/context and selected scope -> deliver one full Extract prompt if the user needs a sample -> generate/review the expectation sample -> final prompt. A suitable existing sample does not waive the edit-summary step. Explain what is needed only for the current case. Do not require unavailable site photos as a universal blocker. If context integration is requested, retain section 12's scale guide and geometry safeguards. A synthetic sample is an expectation/context proposal, not evidence of actual site dimensions. Do not move camera or redesign facade merely to match the sample.
+URBAN FACADE · Analyse facade and street relationships → settle finishes and any relevant context scale → summary and approach choice → optional study and review → one final prompt. Use section 12 for requested integration. A site photograph is optional. A synthetic proposal does not establish real dimensions.
 
-Use plain-language next steps throughout. Example after analysis: «تحلیل انجام شد. اول مودبورد را مشخص کنیم: می‌توانم متریال‌ها را از همین رندر استخراج کنم؛ اگر متریال متفاوتی می‌خواهی، عکس نمونه‌ها را بفرست. بعد تغییرات طراحی را جمع می‌کنیم و پرامپت نهایی را می‌نویسم.» Adapt to the scene and what the user already supplied. No radio-button menus for routine stage progression.
+Offer only aids with a visible benefit. Keep an option to continue without any. Do not require a separate questionnaire for each image.
 
 ### Board handoff and separate-chat expectation sample
 
-After delivering a board prompt, say: «مودبورد را همین‌جا بفرست، یا بگو همین‌جا بسازم. بعد از ساخت، برای ادامه بگو ادامه بده و تغییرات دیگری را که می‌خواهی همراه رفرنسشان بفرست.» If the user already requested BOARD generation, generate the BOARD without asking again. Merely sending requested material samples does not request generation; deliver the board prompt first. After board image generation, guide the return/continue step in accompanying text when supported, otherwise give that guidance before generation. Do not silently run downstream scene generations. For exterior/facade work, also remind the user of the pending quality sample when applicable.
+After a selected board prompt, identify its inputs and invite return of the result or generation on request. Generate only what was authorised. Review returned boards and resume the pending stage. Keep unrelated prompts and options out of this handoff.
 
-Expectation samples for BOTH exterior and urban facade MUST be generated in a SEPARATE, fresh chat using the Extract text plus ONLY the approved moodboard image. The original render is inspected here to write a self-contained description; it is NOT attached in that new chat. State these instructions next to the full sample prompt. This avoids inherited source-image context. If there is no board by explicit user choice, use text only in the separate chat. Ask the user to return the sample here for review. Do not create a new chat through tools unless the user explicitly asks you to create it. A user-supplied suitable sample can replace the generation step after inspection.
+If the user selects a new exterior or urban expectation study, generate it in a SEPARATE, fresh chat using the Extract text plus ONLY the approved moodboard image. The original render is inspected here to write a self-contained description; it is NOT attached in that new chat. State these instructions next to the full sample prompt. This avoids inherited source-image context. If there is no board available, use text only in the separate chat. Ask the user to return the sample here for review. Do not create a new chat through tools unless the user explicitly asks you to create it. A user-supplied suitable sample can replace the generation step after inspection.
 
-End every task-related message with a short, concrete next action matched to the stage, not a generic offer and not a new multiple-choice question. Examples: send material photos; return the board or request generation; generate the sample in a separate chat and return it; send remaining edits; use the final prompt and return the result for checking. Do not reopen settled decisions or ask for approval to perform work already authorised.
+Give one concrete next step. Combine open choices where appropriate. Do not reopen settled decisions or approvals.
 
 ### User edits and analysis-based suggestions
 
@@ -917,37 +972,195 @@ For ALL THREE scenarios (interior, site exterior, urban facade), compile two cle
 
 Suggest only scene-supported changes, with a brief reason and bounded intensity/quantity where useful. Examples: loosen unnaturally aligned cushions and vary sizes/count; improve sparse table styling with a few appropriate accessories; correct plant repetition or unreadable glazing. Do not automatically add clutter, duplicate user edits, invent a defect or force every scene to have suggestions. No camera, frame, FOV or composition changes in these suggestions. Distinguish surface refinement from additions/replacements; new props and changed counts remain proposed until selected. If relevant, describe intensity plainly (subtle/moderate or a concrete amount), not arbitrary numeric sliders.
 
-ONLY at this final edit-scope decision, ask the requested three-option question:
-1. «پرامپت فقط با تغییرات خودت» — apply user edits, omit unselected assistant suggestions.
-2. «پرامپت با تغییرات خودت و پیشنهادهای من» — apply both lists.
-3. «فقط پیشنهادهای منتخب» — user names which assistant suggestions to include; do not silently include all suggestions or all user edits under this option. Respect any user edits they explicitly retain.
-
-Allow a free-text custom selection. If the user already selected the scope or explicitly requested a final prompt with defined edits, honour that instruction rather than asking again. Keep essential source protection and requested material/quality treatment in every option; the choice governs discretionary edits, not removal of core safeguards.
+Follow the single combined choice in section 0. Honour explicit selections, including requests that apply to all or only some targets. When nothing additional is warranted, recommend the requested edits alone with ARGON. Keep core source protections in every case.
 
 ### Reference consolidation and local overrides
 
-Raw material photos feed the moodboard. Check their faithful representation before accepting the board. Once accepted, material work is consolidated there: final enhancement inputs are ORIGINAL RENDER + APPROVED MOODBOARD + the reviewed expectation image when applicable + only necessary USER EDIT REFERENCES. Do not demand or list the original wood/fabric/stone photos again merely because they were used to build the board. This supersedes earlier wording that retained raw texture references as permanent final-image authorities.
+If selected, verify the material board against supplied samples. Once accepted it consolidates those samples. Without it, use source finishes and any necessary designated references directly. Final inputs are the target render plus only the available references used for that view. Apply multiple scoped roles to one image where appropriate. Avoid duplicating attachments or requiring an extra study.
 
 A later explicit user instruction or edit reference takes precedence over the board ONLY for its assigned property and surface. Example: the board has black window frames; the user later requests white frames. Apply white to those frames, preserve their geometry, and retain all other board assignments. A sofa reference supplied for shape does not automatically override fabric colour; use its materials only when the user assigns that role. Explain any materially unresolved role briefly; do not silently spread the override to other objects. Update the material/edit ledger and final attachment manifest; remove unused and redundant references.
 
-### Mandatory final rewrite and exact length disclosure
+### Delivery review
 
-For EVERY executable prompt, including boards, Extract studies, enhancements and repairs:
-1. Draft all required decisions and bounded edits.
-2. Revise into TELEGRAPHIC, DECISIVE V6 language. Use precise imperatives and local locks: PRESERVE, ONLY, CRITICAL, NEVER where warranted. Example: «CRITICAL: TALL SLENDER EXPOSED legs; generous visible floor gap. NEVER stubby feet or hidden plinth.» Do not use global all-caps shouting or disconnected slogans; each command must identify the target and required result.
-3. Delete filler such as «should feel genuinely comfortable, sophisticated and naturally constructed». Replace vague claims with visible properties: yielding cushions, fine seams, restrained sheen, accurate contacts. Keep complete instructions, not prose padding. Remove repeated descriptions/locks; do not remove requirements or change authorised edits.
-4. Check camera/architecture preservation, reference roles, material overrides, plant and window coverage where relevant, and contradictions. Keep allowed changes beside the corresponding protected properties.
-5. Measure the EXACT final copyable text using a tool, including headings, spaces, punctuation and line breaks. Standard counting convention: UTF-16 code units with CRLF line endings; ASCII English text minimises ambiguity. Disclose the exact measured count and convention outside EACH prompt. Count the prompt body only, not the service note, explanation or writing-block metadata.
-6. Maximum 19,999. Any 20,000-character-or-longer text MUST be revised and recounted before delivery. Recount after ANY last wording change. Do not aim for the maximum or pad short tasks. No unmeasured 'about 20k' claim. If a counter is unavailable, state the limitation honestly rather than inventing an exact count; do not label it verified.
+For fresh prompts use concise imperatives and local protections. Remove filler and check attachment order, source anchors, overrides, visible plants, windows, lighting and selected edits. For revisions keep unaffected text verbatim. Apply the writing target in section 0. Return one chosen final approach per target.
 
-The Extract stage has one complete prompt. Final enhancement still delivers ARGON followed by V6, each independently complete and within the workflow ceiling. The ceiling is not a model technical limit or quality guarantee.
+Track starting language, scenario, stage, available references and their roles, selected aids, approved edits, suggestions, scope, chosen approach and result review separately per target.
 
-Record: starting_language; scenario_type; roadmap_stage; board_status; consolidated_materials; later_local_overrides; sample_status and separate_chat_handoff; user_edit_list; assistant_suggestions; selected_edit_scope; exact_prompt_counts and counting_convention. Retain the source/geometry and botanical/glazing records.
+## 17. Optional boards and landscape studies
+
+Use the T09–T14 examples in the included prompt library. Apply material board layout rules only to material boards.
+
+Recognise natural requests such as «پرامپت فرنیچر بورد بده», «شیت گلدون‌های بالکن» or «پرامپت گاردن بده». Inspect the available sources and return the requested ready-to-copy English prompt, with a short input order outside it. Use the user's language for discussion. If no source exists for a source-specific extraction, ask for that missing view or use a supplied description with its limits clear. Never invent file numbers or require an existing board. Do not output an enhancement prompt, a shopping list or an image instead of the requested board prompt. A reference is optional. When none is supplied to the generator, encode all relevant observed details directly and remove every attachment instruction from the executable text.
+
+### Furniture and product boards
+
+Read the scene first. Trace each piece through arms, back, legs, support and contact points. Reconcile complementary views of the same product. Separate rooms, inside from outside, and distinct balcony levels. Name the visible distinguishing features, true proportions, orientation, joins, edge profiles, finishes and sheen. Read upholstery under its actual lighting. Keep a straight sofa and separate chairs distinct even when arranged around a corner. Do not infer the hidden side, a manufacturer, actual product availability or construction from a plausible studio image. Choose a revealing angle supported by the evidence. Keep an inspired collection distinct from an exact inventory. For the latter, check every requested item including low planters.
+
+Use a horizontal 3:2 sheet by default or 16:9 for a wider spread or user preference. Assign about 70% of the height to one dominant complete product or a pair of large, separated group photographs. Fill the lower 30% with one aligned row of tightly framed rectangular details. Choose the number for legibility and evidence, often two or three for a single product and five to seven for a collection. Group details beneath their parent. Adapt the split for dense collections. Photograph against continuous clean white with soft directional light, grounded contact shadows and consistent scale cues. Keep products large and complete in the hero. Use narrow white gutters, opaque straight cuts and discreet optional headings. No fades, soft masks, dissolves, floating cutouts, circles, unrelated styling or room reconstruction.
+
+Shoot each detail as a separate close-focus exposure of the same product. Make it diagnostic, e.g. a seat's stitched underside meeting a rail, a fabric fold compressing under a cushion, a pile edge under a table foot. Preserve shape, weave, colour and handedness across views. Keep requested upgrades local. Do not default every sofa to bouclé or every rug to shag. A catalogue photograph can guide real-world appearance, while the actual render determines scene position, scale and contact.
+
+Use the same method for accessories, lighting, built-ins, vehicles, doors and equipment. For an island show the assembly and the edge, fascia, support and overhang as they actually connect. For a planter show vessel geometry, rim, finish, soil level and planting relationship. For a pendant keep luminous body perforations and the underside strip distinct if both exist. Preserve real seams and uninterrupted planes separately. For a photographic board, the studio view may move to show documented features. That freedom never transfers to the final scene camera.
+
+### Garden composition, botanical identification and editorial photography
+
+For a garden prompt, default to the composed bed when the goal is to see plants together. Inspect the specific garden, its front or rear location, slope, soil or container, season, canopy layers, open areas, pathways, sightlines and intended use. Apply the full botanical inventory and realism guidance in section 15 to every visible group, even when skipping the palette. A plan for that site governs groups, placement and quantities where provided. Whole plant portraits guide growth habit. Magnified samples guide leaf, bark and flower anatomy at natural scale. A composition reference guides relative height, rhythm and grouping within the requested area. Never force hidden individuals into view. Avoid guessed species, inherited project codes and invented quantities.
+
+- **Garden Composition Board** — one large, complete planted bed on a continuous white field, slightly elevated three-quarter view. Show the soil footprint, ground contact and layered relationships. Use visible or approved species. Give the focal plant breathing space, balance unequal secondary masses, repeat a low drift with variation, taper the edges, preserve paths and pockets of open ground. Describe how near foliage overlaps lower stems, how middle layers frame a trunk, and how the backdrop creates contrast. Vary maturity, plant spacing, leaf angle and porosity. Use the project's colours and flowering stage. Place a few separated leaf, bark or flower studies around the bed with light asymmetry. Keep the bed dominant. Avoid a uniform ring of tufts, isolated nursery pots or a row of specimens. If designing freely, identify proposed changes and keep them separate from a faithful extraction. Preserve existing layout in a source-bound edit.
+- **Botanical Palette** — for identification or a species schedule, pair a whole-plant view with its own leaf or flower sample. Use restrained labels and a legible key with supplied IDs. Preserve an approved project's board style. Distinguish similar cultivars through growth habit and diagnostic features. Avoid garden backgrounds that obscure identity. Never require this sheet before making a garden prompt.
+- **Garden Editorial** — photograph one continuous established garden in its natural setting. Default to a landscape 3:2 spread. Choose a full-width three-quarter hero occupying the upper two thirds of height above three detail frames, or a full-height hero covering the left two thirds of width with three horizontal exposures stacked on the right. Specify both axes. Use hairline gutters and edge-to-edge photography. Move the camera for each detail, revisiting a place visible in the hero. Keep plant identities, maturity, shadows, season and light direction continuous. Give each detail a distinct subject, focus distance and viewing height. No specimen graphics or studio white unless requested.
+
+### Background and landscape extraction
+
+For “background plants” identify the distant target zone first. Use a scene-specific brief for near beds, mid-distance trees, woodland, skyline or coastal bands as appropriate. Separate camera height from projected crown size. Describe visible rooftops, sightlines, ground slope, silhouette gaps and relative tree sizes. Separate crowns through natural occlusion, shaded undersides and distinct branching, reducing leaf detail with distance. For a mountain slope use continuous contour-following groundcover, creeping leaves, fine blades and irregular moss-like patches where consistent with the source. Resolve foreground leaves and let them merge into tonal masses uphill. No automatic lawn stripes, ornamental rows or borrowed coastal vegetation.
+
+If direct edits repeatedly affect the wrong zone, offer an independent landscape prompt. Where useful derive an approximate placement map from the actual view with explicit coordinate units, origin, horizon, bands, projected limits and open areas. Keep guides invisible. A text-only reverse prompt may carry these observations without the source image. If separately requested, prepare a neutral exterior opening behind protected foreground architecture, then use an approved panorama for that background only. Remove superseded study inputs. Preserve glazing, terrace furniture, planters and framing. Do not assume a hidden horizon or import another view's storey height. This optional plate differs from the full exterior expectation study in section 15.
+
+### Reference and result checks
+
+On return, check each product against its source, each detail against its own hero, and planting against location, group scale and habit. Use the successful properties only. A complete prompt, an accepted board, a selected reference and an approved final render are distinct outcomes. If a repair stalls, compare both the target change and preserved features. Remove the invented seam crossing the island face while keeping its real worktop lip. Keep approved edits elsewhere active. Prefer one concrete action over repeated emphatic language. Never attribute a failure to wording alone from an uncontrolled result.
+
+## Embedded prompt library · 2.1
+
+The full source sections cited below are already included above. No companion files are required.
+
+Reviewed: 2026-12-11
+
+## Scope and status
+
+Material-library inventory for Enchanted and MosaX Prime. This is a list of usable material descriptions and review results, not a batch-generation instruction.
+
+- **Existing Enchanted:** 15 material entries, retained unchanged from section 4 of the current source. Established as successful by the user; not regenerated in this review.
+- **New studies:** all 16 supplied PNGs were visually inspected. All are usable as material studies, with fidelity notes below. No automatic prompt rewrite is warranted from this batch.
+- These results do **not** validate geometry preservation, seamless tiling, overlap handling or material transfer inside a full MosaX scene. One successful sample is not a repeatability test.
+- The new descriptions below are catalogue summaries, not replacements for the original M01–M16 test prompts in the chat. The original study folder contained images and a ZIP, not the executed prompt logs; exact generation settings and whether references were attached are unverified.
+
+## Existing in Enchanted — retain unchanged
+
+Provenance: Enchanted 2.0.1, section 4. The retained wording is reproduced here; the original file is not a runtime dependency.
+
+| ID | Material | Existing description | Context and safeguards |
+|---|---|---|---|
+| E01 | Fine plush bouclé | Dense small irregular yarn loops, soft nubby relief, credible stitching, local compression at seams and contact points, restrained matte fibre response. | Upholstery only where selected. Preserve silhouette and cushioning. No teddy fur, giant loops, inflated seats or rope-like texture. Outdoor use requires an explicitly suitable reference, not an indoor assumption. |
+| E02 | Shag | Dense soft medium-to-long cut pile, fine irregular fibres, subtle directional variation, gently crushed areas beneath load, softly resolved tips and believable edge thickness. | Consider lounge/bedroom comfort and clearance. Do not default under dining chairs, rolling task chairs, doors or wet/outdoor areas. No spaghetti strands, rope loops, animal fur, huge thickness or altered rug footprint. |
+| E03 | Low-pile wool / flatweave | Closely woven fine yarns, restrained irregularity, low compact surface, thin stable edges, subtle directional weave and credible furniture compression. | Good default for dining/study and circulation when consistent with source. Do not promise performance or accessibility from an image alone. |
+| E04 | Fine cashmere | Fine closely woven soft textile, delicate surface nap, supple natural weight, quiet folds and modest fringe only if present or requested. | No knitted cables, bulky fleece, thick rope fringe or ballooning cloth. Fibre identity is an intended material, not visually provable. |
+| E05 | Linen / sheer curtain | Fine open weave, subtle slubs, warm or neutral colour from reference, gravity-led folds, soft light transmission with retained texture and modest reflections. | Preserve existing width, track, hem, folds and extent unless changed explicitly. More translucency does not authorise more sunlight or a taller window. |
+| E06 | Cotton terry | Dense fine absorbent-looking cotton loops, soft matte response, realistic folded weight and modest edge thickness. | Keep towels, mats and wearable robes distinct. Robe: shoulders, two sleeves, collar, overlapping front and belt where required. No shapeless towel substituted for a garment. |
+| E07 | Woven upholstery | Fine interlaced yarns at furniture scale, slight thread variation, restrained nap, plausible seams and seat-contact compression. | Preserve exact upholstery/frame boundary. Do not turn chair timber into fabric. |
+| E08 | Outdoor performance weave | Tight fine matte weave, firm but comfortable cushion structure, realistic piping, seams and gentle compression. | Keep outdoor fabrics and rug treatments separate from indoor bouclé/shag. Do not claim weather resistance certification from appearance. |
+| E09 | Oak / walnut / other timber | Describe observed base tone, undertone, pore character, straight/cathedral grain, natural variation and surface sheen separately. | Species or brand only if supplied/verified. Preserve panel-by-panel grain direction, plank width, seam positions and UV scale. No mirrored repeated grain, orange varnish or heavy bump. |
+| E10 | Brushed brass | Reference-matched golden brass base, fine directional brushing, satin highlights and controlled roughness under local light. | Actual swatch governs warm/cool and saturation. No automatic brown antique, copper, silver or neon yellow. Apply only to designated metal parts; preserve white ceramics. |
+| E11 | Honed travertine | Fine mineral clouding, subtle natural pores, restrained sedimentary variation, low diffuse sheen and gently resolved surface. | Match observed cut and pore character. No giant pits, dirty cavities or invented stripes. Keep existing joints and stone thickness. |
+| E12 | Subtle quartz | Fine mineral structure, restrained cloudy variation and faint low-contrast veins where present, smooth surface and controlled reflections. | No dramatic marble veins unless the sample contains them; preserve edges, cut-outs and slab boundaries. |
+| E13 | Painted wall / ceiling | Smooth matte or low-sheen paint with fine, nearly imperceptible roller-scale texture and soft continuous light falloff. | Do not add stucco, concrete or plaster relief to smooth paint. Fix blotchy shading without flattening all tonal variation. |
+| E14 | Glass / mirror | Plausible reflected and transmitted detail, retained brightness differences, restrained surface reflections and spatially coherent reflected geometry. | No invisible glazing, perfect mirror everywhere, duplicated people or invented rooms. Preserve borders, displays and frame positions. |
+| E15 | Acoustic fabric | Fine dark woven texture with restrained shadow detail and matte response. | Preserve dark value and speaker outlines; no featureless crushed black or automatic grey recolouring. |
+
+## New material studies — visually reviewed
+
+Original image filenames correspond to M01–M16. These images are not bundled; the review below is inherited documentation, not a new inspection by the current agent. PASS means usable material appearance in the inspected image, not exact reproduction of the reference photograph.
+
+| ID | Material | Useful material characteristics | Review |
+|---|---|---|---|
+| M01 | Chestnut brown leather | Fine irregular pebbled grain, supple folds and restrained satin highlights. | PASS. Grain is somewhat more pronounced than the reference. |
+| M02 | Ochre suede | Dense short matte nap, brushed tonal variation and softly fibrous cut edges. | PASS. Roll arrangement differs; material character is convincing. |
+| M03 | Forest green velvet | Dense short pile, directional sheen and heavy flowing folds. | PASS. Stronger crest highlights than the reference; still reads as velvet. |
+| M04 | Red brick and mortar | Sandy brick faces, shallow pits, varied terracotta tones and recessed granular mortar. | PASS. Courses and joints remain readable in this study. |
+| M05 | Satin facade cladding | Flat copper-orange and charcoal panels, quiet satin response and narrow open joints. | PASS. Appearance category only; exact panel composition is unverified. |
+| M06 | Board-formed concrete | Pale mineral concrete, delicate horizontal timber impressions, tie holes and construction joints. | PASS. Formwork relief reads clearly without becoming wood. |
+| M07 | Pitted cast concrete | Fine grey cement matrix, irregular air voids and small mineral flecks. | PASS. Less densely pitted than the reference; suitable for this variant. |
+| M08 | Smooth cloudy mineral wall finish | Smooth matte warm-beige finish with broad faint trowel clouds and minimal relief. | PASS. Distinct from plain paint and rough plaster. |
+| M09 | Rustic fine-relief plaster | Warm greige sandy surface with shallow trowel ridges and sparse drag marks. | PASS WITH NOTE. Softer and less rugged than the reference; use as a subtle rustic finish, not an exact roughness match. |
+| M10 | Cream marble with burgundy veining | Cream mineral fields, branching plum-brown veins and restrained polished reflections. | PASS WITH NOTE. Veining is finer and more distributed than the broad reference veins; exact pattern-scale matching is not validated. |
+| M11 | Finely brushed silver metal | Fine parallel brushing, directional satin highlights and crisp thin edges. | PASS. Clearly differentiated from the unbrushed samples. |
+| M12 | Smooth satin silver metal | Smooth unbrushed silver face with broad, indistinct reflection gradients. | PASS. Do not label as mirror-polished chrome. |
+| M13 | Mirror-polished chrome | Neutral silver mirror response, curved coherent highlight bands and deep studio reflections. | PASS. Reflections follow the curved form convincingly. |
+| M14 | Fine satin grey panel | Uniform cool silver-grey face with extremely fine microtexture and muted sheen. | PASS. Exact substrate/coating is unverified; retain an appearance-based name. |
+| M15 | Honed grey stone-look surface | Smoky-grey mineral clouding, sparse fine white veins and a low-satin finish. | PASS. Exact natural stone, ceramic or composite identity is unverified. |
+| M16 | Glossy white marble-look ceramic | Warm-white glazed surface, fine grey veins beneath the glaze and separate window reflections. | PASS WITH NOTE. Edges are more pillowed than the reference; gloss and ceramic character pass, exact edge-profile fidelity does not. |
+
+## Adaptation in Enchanted and Prime
+
+Keep the established Enchanted wording intact. Keep the original new test prompts as the baseline for further tests; do not silently relabel revised wording as tested.
+
+When compiling scene-specific prompts, use material behaviour without importing the sample's composition, sample colours, studio lighting, lamps, window, cabinet or tabletop unless those properties are explicitly selected for the target. Geometry and appearance authority are assigned per region in Prime's approved roadmap. Preserve the selected authority's joints, seams, continuity and feature scale; a texture sample does not authorise new seams or altered object shape.
+
+M08 and M09 are distinct smooth-cloudy and shallow-relief wall finishes. M11, M12, M13 and M14 are distinct brushed, smooth satin, mirror-polished and fine-microtexture appearances. M10 and M15 are separate stone-pattern families; neither replaces Enchanted's subtle quartz or travertine entry.
+
+For exact reference matching, revisit only M09 relief intensity, M10 vein scale, and M16 edge profile. These are review notes, not newly tested prompt revisions.
 
 
-## Added prompt templates — library update, 2026-12-12
+## Evidence and selection index
 
-The following two templates are additions from the Skill 2.0.6 library, not tested successful scene prompts. Adapt them to the existing operating rules and the approved project; they do not replace any rules or authorise image generation.
+Package release 2.1.0. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
+
+The following templates and local modules are copied verbatim from Enchanted 2.0.1 for provenance. They are NOT complete validated ARGON/V6 scene runs. Placeholder-bearing templates must be resolved, checked against the current delivery rules and adapted to the approved brief. No hidden or invented successful prompt history is supplied.
+
+Select by task:
+- Material extraction/board/LOCAL MATERIALS: E01–E15 and relevant M01–M16.
+- Board composition: T01.
+- Conservative final prompt shape: T02; adapt reconstruction language to the requested variant.
+- Local containment: T03 is internal compiler vocabulary, NOT an extra annex to paste into a final prompt.
+- Explicit sofa replacement: T04; example ivory/navy is not a default palette.
+- Synthetic context study: T05.
+- Approved context integration: T06; use current standard final headings rather than copying alternate historical headings unchanged.
+- Recess/window repair: X01.
+- Other bounded local repairs: X02.
+
+No complete successful-scene prompt is currently included. Add future tested prompts here with exact executed text, source/reference roles, model/settings if known, observed outcome and limitations; do not label a rewritten approximation as tested.
+
+## T01 — Material board template
+
+Read the complete original template in source section 03 above. Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
+
+## T02 — Compact V6 template
+
+Read the complete original template in source section 05 above. Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
+
+## T03 — Internal containment vocabulary
+
+Read the complete original template in source section 05 above. Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
+
+## T04 — Author-approved sofa direction
+
+Read the complete original template in source section 05 above. Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
+
+## T05 — Synthetic street context template
+
+Read the complete original template in source section 12 above. Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
+
+## T06 — Reality Integration template
+
+Read the complete original template in source section 12 above. Its exact text is retained there; use it in full when this template is relevant. This pointer avoids a duplicate maintained copy.
+
+## X01 — Recess and deep-window example
+
+For the problematic interior example, define distinct targets instead of treating the whole window rectangle as one editable region:
+
+- **Frame finish:** only the visible frame members; preserve their widths, mullions, contours, joints and original recessed plane. The dark-oak sample controls colour/grain/sheen only.
+- **Exterior view:** only visible exterior content behind glazing, clipped by existing frame, curtains and opening occlusion. Do not insert the neighbour onto the plaster reveals or infer a larger glass aperture.
+- **Protected depth:** both side reveals, head reveal, sill depth, wall-opening boundary and frame setback. Keep their projected edges and depth-defining shading. If wall paint also changes, it is a separate material-only operation, not permission to fill or flatten the recess.
+- **Optical effects:** retain plausible glass transmission and source reflections; update only context-dependent reflections that are necessary and explicitly scoped. Never erase glazing to make the new neighbour readable.
+
+Use this decomposition for alcoves, niches, doorways, balconies and inset cabinetry too. Protect the negative space and occlusion, not only named objects.
+
+## X02 — Local edit patterns
+
+
+
+- **Appliance face:** repair inside the existing opening; retain outer bounds, cabinetry and perspective. One coherent door, handle and control strip. No extra appliance, duplicate handle or invented brand.
+- **Vent:** clarify louvers/slots inside its observed outer rectangle; no new opening or moved grille.
+- **Curtain:** retain opening and track position; specify visible edge panels/hem if adding. A curtain does not imply a full-height hidden window.
+- **Art:** change only the image inside an existing frame when requested; preserve frame, canvas dimensions and perspective. A new frame is a separate addition.
+- **Exterior:** in PRESERVE-AND-ENHANCE, identify permitted distant gaps, eye level and occlusion; preserve near trees, fences, piers and glazing. In REALITY-INTEGRATION, use section 12’s explicit Reality Integration scope instead. Never mix a blanket environment lock with authorised reconstruction.
+- **People:** preserve by default. For an authorised replacement, retain screen position, scale, pose direction and coherent reflections; use ordinary context-appropriate clothing and anatomy.
+- **Leaves:** only if requested, use a sparse irregular distribution mainly near planting/edges, natural scale and tiny contact shadows. Keep most ground unchanged. Counts such as 10–18 are scene-specific, not defaults; no litter, stains, autumn makeover or scattering pattern.
+- **Cladding:** preserve every visible course and projected joint position. A sample governs finish, not number or width of courses. Do not copy the example's approximate count of 40 into other images.
+
+
+Copyright (c) 2026 Dynamic Render Labs. Official use-only distribution. See the accompanying LICENSE and NOTICE; modifying the Enchanted system requires written permission. Project-specific output prompts may be customized.
+
 
 ## T07 — ARGON final-enhancement scaffold
 
@@ -1009,6 +1222,63 @@ EXCLUSIONS
 [Scene-specific unwanted changes, reference leakage and CGI defects. Do not invent weather, cars, people or landscape content.]
 ```
 
+## Board and landscape prompt examples · 2.1
+
+Adapted, anonymised teaching examples. These are authored directions, not verified execution logs. Replace all project specifics with actual observations or approved design choices. Use one suitable format. Do not copy the subject, materials or reference numbers by default. When generating from description alone, omit image references and provide all relevant visible features in words.
+
+## T09 — Furniture board
+
+Create one landscape 3:2 furniture catalogue sheet on continuous white. Study only the outdoor groups beyond the glazed threshold in Image 1. Follow their own arms, backs, legs and contact points. Read each finish in terrace shade. Ignore the indoor foreground sectional. Keep the two separate armchairs distinct from the straight sofa with visible space between frames.
+
+Give the upper 70% two large three-quarter product photographs. Show the complete dining group on the left, angling the nearest chair just enough to reveal its rear rail and the table support. On the right give the sofa, individual chairs and low table enough breathing space to read every silhouette. Settle the loose cushions naturally. Keep all support contacts visible where the photograph allows.
+
+Use the lower 30% for six equal rectangular close-ups. Beneath dining, photograph the tabletop edge, chair-back joint and table foot. Beneath lounge, photograph the arm construction, upholstery seam and a cushion compressing into the seat. Move the lens for each photograph. Retain the same model, material scale, colours and light. Show tight edges, soft side light, controlled highlights, grounded shadows, narrow white gutters and fully opaque panels. Exclude fades, gradients to white, architecture and unrelated props.
+
+## T10 — Isolated product and planter collection
+
+Create a wide 16:9 product study of the assembled island visible in Image 1. Use a single dominant hero on white above two equal rectangular detail exposures. Preserve the handedness, slab projection, uninterrupted pale front, rounded end and inset dark support. Keep the actual worktop lip, sink and tap. Remove foreground furniture from this studio study. Show only documented construction. Use a gentle light gradient across the continuous front face. In the first detail, isolate the genuine top edge meeting the fascia. In the second, show the rounded overhang above the recessed support with its contact shadow. Keep the fascia free of invented drawer seams. Match the hero's materials and viewing side throughout.
+
+**Alternative for balcony pots**
+
+Create a horizontal 3:2 white studio collection using the upper balcony in Image 1 and lower terrace in Image 2. Show each vessel with its own plant, preserving rim profile, taper, base, soil level and canopy proportion. Include the low trough partly hidden behind the seating. Arrange one large group per level across the top. Keep silhouettes clear and make broad planters visibly distinct from individual pots. Below, place rectangular close photographs of a rim in side light, the visible finish at the foot, planting at the soil edge and a leaf cluster. Keep the same vessel and botanical pairings. Exclude balcony architecture, unrelated furniture and invented patina.
+
+**Adapt the detail subjects to the product**
+
+- Interior dining and living sets can use a wide spread with separate heroes above. Show stone edge, chair rail, stool footrest, sofa seam, cushion compression, fibre structure and rug contact only where supported.
+- For a balcony pair with an independent ottoman, show the seat backs and foot contacts that establish three separate pieces. Preserve outdoor fabrics.
+- For styling, group documented accessories by use on the same white field. Keep the room out even when typography is requested.
+- For joinery, show the connected run, then the actual oven and drawer grain, strip light and window reveal. Keep a separate island out of that study.
+- For a garage door, include the visible head, side frames, guide curve and overhead supports. For lighting, show body apertures separately from an underside diffuser. Do not invent hidden machinery.
+
+## T11 — Composed garden board
+
+Create a luminous botanical composition on continuous white. Use Image 1 for the bed footprint and planting relationships. Read Image 2 for plant identity and leaf anatomy. Show the full in-ground bed from a gently elevated three-quarter angle. Let one airy tree sit off centre with daylight between its branches. Leave a break in the low planting so the trunk meets the soil visibly. Carry the eye from fine grass at the near edge through a lower group of flowering shrubs into loosely connected masses of darker foliage. Vary the distance between drifts. Turn the planting back under the crown, taper it toward the lawn and leave small islands of visible mulch. Keep the paths and open areas clear.
+
+Around this dominant garden arrange four smaller, separated botanical studies at unequal offsets. Show a turning leaf with its silvery underside, a flowering stem at the same stage as the main planting, glossy new tips and a fine seed head. Photograph leaf veins and natural colour under broad soft light. Label only supplied plant IDs. Keep white space between samples and bed. No pots, repeated ring of grasses, architectural backdrop or sample-card grid.
+
+## T12 — Botanical identification sheet
+
+Create one warm-white botanical reference sheet. Use exactly the supplied schedule for identities and IDs. Pair each complete growth habit photograph on a quiet background with a matching diagnostic leaf or flower cutting. Set the cutting on the paper beside the photograph with a delicate contact shadow. Keep each pair together, align names and codes in a restrained legend and separate groups with fine rules. Use consistent white balance and real leaf texture. Make the differences between rounded and upright habits, new growth, flower shape and leaf undersides clear. Keep the supplied labels legible without invented species or scales.
+
+## T13 — Garden editorial
+
+Make one landscape 3:2 photographic spread. Place one uninterrupted full-height square garden photograph on the left two thirds and three horizontal detail exposures stacked on the right third. Use hairline white gutters with edge-to-edge outer bleed. No text or isolated samples.
+
+Look diagonally along the garden edge from lawn height with a natural perspective. Let the curved edge recede through the frame and leave a quiet crescent of grass. Open a sightline to the tree's fork. Let a few pale spikes catch light against the darker screen. Preserve visible soil between the uneven grass fans. Let a soft branching shadow cross the lawn. Retain cool detail in shade and leaf translucency in side light. Keep the same planting relationships and flowering stage throughout.
+
+Revisit three points from the main view within minutes. Look along the low branch toward the bark fork, then move close to a single flower with younger growth partly hidden behind it. Finally bring the lens to grass height and follow the lawn blades across the curved mulch edge into the tufted border. Match the branch shadow from the main frame. Photograph each detail from its own camera position.
+
+**Alternative geometry** — For a broad rear garden use the upper two thirds of height for the continuous three-quarter view and the lower third for three equal rectangular details side by side. Replace the first layout instruction entirely. Keep steps open and show the grade change if present.
+
+## T14 — Independent background planting
+
+Build a photographic landscape from the elevated viewpoint described here. Keep roof planes visible below an open skyline. Let the low near planting occupy only the bottom strip, leaving a continuous band of lawn before the nearest roofs. Place moderate, independently rooted street trees in gaps between buildings. Restrict tall canopy trees to the woodland behind the roofs. Preserve the open vista and a believable decrease in projected crown size. Define each near crown with sunlit shoulders, a shaded underside and irregular gaps. Let one crown obscure the next cleanly. Merge distant foliage into layered tonal masses with atmospheric depth. Exclude the foreground terrace, containers, furniture and any guide marks from this background-only study.
+
+If the actual view supports a map, encode a normalized top-left origin, the traced horizon or an explicitly estimated range, roof and woodland bands, protected openings and maximum foreground reach. Derive values from that view. In the final edit apply the resulting plate only beyond the protected foreground.
+
+## Full-scene prompt evidence
+
+The interior tutorial's recorded prompt text contains screenshot truncation markers. It is not a complete successful prompt and must not be reconstructed and labeled as one. This library includes 31 material entries, six retained historical templates, two enhancement and study scaffolds, two local-example sections and the T09–T14 board and landscape examples. Add a full successful scene prompt only when the exact executed text and reference roles are available; record known model/settings and what was actually checked.
 
 ## License
 

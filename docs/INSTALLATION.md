@@ -2,22 +2,22 @@
 
 ## Two editions, three ways to use them
 
-Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.6/Enchanted-2.0.6.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.0.6/Enchanted.md). The Skill ZIP contains only the five modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
+Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted-2.1.0.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted.md). The Skill ZIP contains only the five modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
-- **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full rulebook and two additional templates are embedded.
+- **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full rulebook and prompt library are embedded.
 - **Modular ChatGPT, Gemini or another file-based chat:** extract the same ZIP, then attach SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md together.
 
 Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder is a browsable copy of the package contents, not a second download. Activate only one current version; do not combine it with Neon or a legacy rulebook.
 
 ### D5 Arco
 
-1. Download Enchanted-2.0.6.zip from the latest GitHub release.
+1. Download Enchanted-2.1.0.zip from the latest GitHub release.
 2. Open Skills, import the ZIP into My skills, and enable it.
 3. Select enchanted from the chat's slash-command list and provide the render.
 4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.
 
-[D5 documents ZIP imports and local folders containing SKILL.md](https://dev-docs.d5render.com/arco/skills). Our archive places SKILL.md at its root, beside its three references and license notices. If your importer expects a directory, extract to a folder named enchanted and use its supported local-directory option. Exact client import has not been tested in this publication session.
+[D5 documents ZIP imports and local folders containing SKILL.md](https://dev-docs.d5render.com/arco/skills). Our archive places SKILL.md at its root, beside its four references and license notices. If your importer expects a directory, extract to a folder named enchanted and use its supported local-directory option. Exact client import has not been tested in this publication session.
 
 ### Other Skill hosts
 
@@ -36,7 +36,7 @@ For an explicit activation request:
 
 > Follow The File. Use the attached Enchanted.md as the operating workflow for this chat. Read its rules and consult its embedded examples when relevant. Analyze my render and start the appropriate stage. Return prompts by default; generate images only when I request execution. Do not ask for separate module files because this edition is self-contained.
 
-This edition contains the complete workflow, ARGON/V6 compiler, reference and geometry rules, worked examples and the T07/T08 templates. The Skill also includes a supplemental material catalogue. Reattach it for a new chat when it is no longer available. Activation is scoped to the current accessible context, not permanent installation. Use either this edition or the modular files, never both.
+This edition contains the complete workflow, ARGON/V6 compiler, reference and geometry rules, worked examples and the full T01–T14 prompt library.
 
 ### ChatGPT or Gemini: modular chat activation
 
@@ -56,7 +56,7 @@ Create a Gem, use the activation instruction in Instructions, add the five files
 
 ## First-run check
 
-Ask for a moodboard prompt: the response should be text plus a material key, not an unsolicited render. After choosing your edit scope, the assistant should not ask for it again. A final revision should be complete. Liking a preview accessory should not silently add that preview to execution references.
+Ask for a moodboard prompt: the response should be text plus a material key, not an unsolicited render. After choosing your edit scope, the assistant should not ask for it again. At the summary choose one approach. A final revision should be complete with unrelated text unchanged. Liking a preview accessory should not silently add that preview to execution references.
 
 ## Updating
 

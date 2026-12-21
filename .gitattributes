@@ -3,3 +3,5 @@
 *.png binary
 *.jpg binary
 *.zip binary
+Skill/General/LICENSE text eol=lf
+Skill/General/NOTICE text eol=lf

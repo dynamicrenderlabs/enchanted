@@ -1,12 +1,10 @@
-# Enchanted 2.0.6
+# Enchanted 2.1.0
 
-Choose one download from the release assets.
+Start with one render or a batch. Each view gets a full analysis. Use your own reference photo, request a furniture, product or garden board, or skip boards entirely. Choose one final approach at the edit summary. Revisions preserve the surrounding prompt. Prompt length is no longer measured or reported.
 
-- **Enchanted-2.0.6.zip** supports direct Skill import. For chat use, extract it and send all five Markdown files together. Start with SKILL.md. Knowledge.md contains the detailed operating rules, worked analysis and history. Workflow.md, Compiler.md and Goodprompts.md provide stage guidance and examples.
-- **Enchanted.md** works independently. Attach it with your render and say **Follow The File**. It includes the full rulebook and the ARGON and Exterior Extract templates.
+- **Enchanted-2.1.0.zip** imports as a Skill or unpacks into five Markdown files plus license notices.
+- **Enchanted.md** is the complete standalone edition, including the example library. Attach it with your render and say **Follow The File**.
 
-Use one edition per project. Both share the same core rules. The Skill includes additional material studies. The templates illustrate prompt structure and carry no guarantee of geometric fidelity.
-
-[Installation guide](https://github.com/dynamicrenderlabs/enchanted/blob/main/docs/INSTALLATION.md)
+Choose one edition. [Installation](https://github.com/dynamicrenderlabs/enchanted/blob/v2.1.0/docs/INSTALLATION.md) · [Workflow examples](https://github.com/dynamicrenderlabs/enchanted/blob/v2.1.0/docs/WORKFLOW-EXAMPLES.md)
 
 Copyright © 2026 Dynamic Render Labs. Use-only license.
