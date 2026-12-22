@@ -1,5 +1,65 @@
 # Changelog
 
+## 2.1.13
+
+- Studio is optional in chat. Start with /studio /fa for a Persian report and English image prompts. Local installed agents with direct project access open Studio automatically. Export an interactive archive, stages and boards, results only or before/after for one or all views. Reports work offline without polling.
+
+## 2.1.12
+
+- Language commands control the conversation and Studio interface. Executable prompts default to English independently of the interface.
+
+## 2.1.11
+
+- Google Sans Flex Latin and Latin Extended are embedded under the SIL OFL in Studio. Persian UI uses Yekan Bakh. Prompt previews and expanded text use local Courier New for Persian and Consolas for Latin, with system fallbacks. Font selection never changes copied text.
+
+## 2.1.10
+
+- Studio pairs numbered timeline markers with the selected event icon, aligns desktop panels and uses local Yekan Bakh. Optional --font 400=regular.woff2 --font 700=bold.woff2 embeds approved fonts in that report and its exports. Only embed fonts the user has authorised for distribution. Otherwise use local fonts and system fallbacks.
+
+## 2.1.9
+
+- Show the output aspect ratio above each prompt in Studio and chat. Copy and TXT preserve the executable text.
+
+## 2.1.8
+
+- Studio adds view-specific image libraries, character totals, required recommendations and summary before enhancement, automatic result comparisons and latest-entry opening. Use /rebuild for a bounded finish replacement. Keep reports in the source project.
+
+## 2.1.7
+
+- Set the active project chat title from its project and view on supported hosts.
+
+## 2.1.6
+
+- Set a language before analysis with /fa, /fr or /en. English is the default. Other two-letter codes support translated label dictionaries.
+- Start from the best original. Use /simplify for a source correction and /clay for a selective proxy when the original scene is difficult to change.
+
+## 2.1.5 — 2026-12-22
+
+- Follow each reference to the prompts that used it and open a verified board from its prompt. Supplied boards and feedback remain separate events.
+- Keep the working page small with full-quality project assets in a companion folder. Export a standalone HTML with original files or choose a JPEG size and quality. Compact reports use those smaller images for their own ZIPs.
+
+## 2.1.4 — 2026-12-22
+
+- New prompts include a descriptive title and an objective explaining the purpose of that revision. Studio keeps the technical label available for lookup.
+- Add objectives to an existing report without editing the saved prompts, inputs or history. Copy and TXT still contain only the executable text.
+
+## 2.1.3 — 2026-12-22
+
+- Choose a view from its thumbnail and inspect each event beside a persistent timeline. Vertical progress indicators link to recorded stages.
+- Use `@enchanted /lite` for concise replies and `/normal` to return to standard replies. Both modes retain full analysis, complete prompts and project history.
+- Continue a project built with the original 2.1.2 template on its next update. Custom templates remain protected.
+
+## 2.1.2 — 2026-12-22
+
+- Start in Analysis with selectable points on the source image. Track each view across prompts, boards, chat results and reviews.
+- Switch between Persian and English. Copy full prompts or export numbered JPEG inputs.
+- Reuse the bundled Studio template and update project records with the offline helper. Send results in chat. The HTML has no automatic access to conversations.
+- Use direct chat delivery when interactive support is unavailable or uncertain.
+
+## 2.1.1 — 2026-12-22
+
+Added HTML Project Brief, revision notes, ordered image downloads, command shortcuts, photographic matching and optional expectation status. Updated the Persian footer.
+
 ## 2.1.0 — 2026-12-21
 
 - Analyse each target from stage one, including new views introduced later. Keep a separate stage and edit record per view.

@@ -3,11 +3,15 @@
 # Enchanted
 
 **Architectural render enhancement, directed by your design.**  
-By **Dynamic Render Labs** · Public use-only release **2.1.0**
+By **Dynamic Render Labs** · Public use-only release **2.1.13**
 
 Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, offers relevant optional boards, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.0.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Skill ZIP](Skill/ZIP/Enchanted-2.1.13.zip)** · **[Download complete Enchanted.md](Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+
+## Studio
+
+Studio is optional in chat. Start with /studio /fa for a Persian report and English image prompts. Local installed agents with direct project access open Studio automatically. Export an interactive archive, stages and boards, results only or before/after for one or all views. Reports work offline without polling.
 
 ## See the workflow
 
@@ -48,7 +52,7 @@ At the edit summary, choose the edits and one approach together. Enchanted recom
 
 ## Start in minutes
 
-1. Choose the Skill ZIP for direct import or extraction of its five modules. For per-chat use, download the separate **Enchanted.md**, attach it with your render and say **Follow The File**. The complete file is not included in the Skill ZIP.
+1. Choose the Skill ZIP for direct import with Studio or extraction of its five Markdown modules. For per-chat use, download the separate **Enchanted.md**, attach it with your render and say **Follow The File**. The complete file is not included in the Skill ZIP.
 2. Follow the [installation guide](docs/INSTALLATION.md), then provide your source render.
 3. Ask Enchanted to analyze the render and guide the current stage. Material samples are optional.
 4. Choose any useful boards or skip them. Settle the edit scope and approach. Request image generation explicitly when ready.
@@ -58,7 +62,7 @@ All installation and tutorial documentation is English. The Skill can converse i
 
 ## Per-chat usage — Follow The File
 
-Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler and the complete prompt library. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
+Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler, prompt library and reusable Studio resources. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
 
 ## Contents
 
@@ -77,3 +81,28 @@ For new prompts, aim below 19,999 characters without counting or reporting lengt
 Copyright (c) 2026 **Dynamic Render Labs**. You may use the official unmodified system for personal and commercial projects, and customize the prompts it produces for your projects. Modifying, rebranding or redistributing the Enchanted system requires written permission. Brand and demonstration media remain reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 This is **not an open-source license**. Suggest improvements through [issues](https://github.com/dynamicrenderlabs/enchanted/issues); official changes are maintained by Dynamic Render Labs. Third-party services and trademarks are not affiliated with or endorsed by this repository.
+
+## Project language and input preparation
+
+- Set a language before analysis with /fa, /fr or /en. English is the default. Other two-letter codes support translated label dictionaries.
+- Start from the best original. Use /simplify for a source correction and /clay for a selective proxy when the original scene is difficult to change.
+
+Set the active project chat title from its project and view on supported hosts. Example: Enchanted · NewCathie · Exterior Views.
+
+
+Studio adds view-specific image libraries, character totals, required recommendations and summary before enhancement, automatic result comparisons and latest-entry opening. Use /rebuild for a bounded finish replacement. Keep reports in the source project.
+
+
+Show the output aspect ratio above each prompt in Studio and chat. Copy and TXT preserve the executable text.
+
+
+Studio pairs numbered timeline markers with the selected event icon, aligns desktop panels and uses local Yekan Bakh. Optional --font 400=regular.woff2 --font 700=bold.woff2 embeds approved fonts in that report and its exports. Only embed fonts the user has authorised for distribution. Otherwise use local fonts and system fallbacks.
+
+
+Google Sans Flex Latin and Latin Extended are embedded under the SIL OFL in Studio. Persian UI uses Yekan Bakh. Prompt previews and expanded text use local Courier New for Persian and Consolas for Latin, with system fallbacks. Font selection never changes copied text.
+
+
+Language commands control the conversation and Studio interface. Executable prompts default to English independently of the interface.
+
+
+Studio is optional in chat. Start with /studio /fa for a Persian report and English image prompts. Local installed agents with direct project access open Studio automatically. Export an interactive archive, stages and boards, results only or before/after for one or all views. Reports work offline without polling.
