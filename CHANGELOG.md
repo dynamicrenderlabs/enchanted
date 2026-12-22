@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.3 — 2026-12-22
+
+- Choose a view from its thumbnail and inspect each event beside a persistent timeline. Vertical progress indicators link to recorded stages.
+- Use `@enchanted /lite` for concise replies and `/normal` to return to standard replies. Both modes retain full analysis, complete prompts and project history.
+- Continue a project built with the original 2.1.2 template on its next update. Custom templates remain protected.
+
 ## 2.1.2 — 2026-12-22
 
 - Start in Analysis with selectable points on the source image. Track each view across prompts, boards, chat results and reviews.

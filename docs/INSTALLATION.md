@@ -2,7 +2,7 @@
 
 ## Two editions, three ways to use them
 
-Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.2/Enchanted-2.1.2.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.2/Enchanted.md). The ZIP includes five Markdown modules, Studio.html, studio.py and license notices. Keep the full set together for local installation. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
+Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.3/Enchanted-2.1.3.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.3/Enchanted.md). The ZIP includes five Markdown modules, Studio.html, studio.py and license notices. Keep the full set together for local installation. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
 - **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full rulebook and prompt library are embedded.
@@ -12,7 +12,7 @@ Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder 
 
 ### D5 Arco
 
-1. Download Enchanted-2.1.2.zip from the latest GitHub release.
+1. Download Enchanted-2.1.3.zip from the latest GitHub release.
 2. Open Skills, import the ZIP into My skills, and enable it.
 3. Select enchanted from the chat's slash-command list and provide the render.
 4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.
@@ -55,6 +55,8 @@ Add the five MD files as project sources and place the activation instruction in
 Create a Gem, use the activation instruction in Instructions, add the five files to Knowledge, and save it. A preview is not a saved Gem. [Official Gem setup and Knowledge guide](https://support.google.com/gemini/answer/15235603?hl=en).
 
 ## Studio delivery
+
+The next update of an unmodified 2.1.2 Studio project uses the new timeline and retains project data. Custom templates are left untouched. Send `/lite` in chat for concise reports or `/normal` for standard replies. Both modes preserve full per-view analysis.
 
 The host needs file tools and an interactive preview or an HTML download path. A host that only sees text can still run the workflow. Enchanted checks the current session without probing or assuming capabilities from the product name.
 

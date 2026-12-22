@@ -3,17 +3,19 @@
 # Enchanted
 
 **Architectural render enhancement, directed by your design.**  
-By **Dynamic Render Labs** · Public use-only release **2.1.2**
+By **Dynamic Render Labs** · Public use-only release **2.1.3**
 
 Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, offers relevant optional boards, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.2.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.2/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.3.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.3/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
 
 ## Enchanted Studio
 
-Studio opens with a marked-up analysis of the original render. Switch between Analysis, Prompts and History in Persian or English. Send results in the project chat so the agent can review them, update the same view and preserve earlier revisions. A standalone HTML page cannot see your chat or attachments by itself.
+Studio opens with a marked-up analysis of the original render. Choose a view from its thumbnail. Select an event to see the analysis, board, prompt or result beside the timeline. Each view remembers your selection while Studio stays open. Send results in the project chat so the agent can review them, update the same view and preserve earlier revisions. A standalone HTML page cannot see your chat or attachments by itself.
 
 The Skill includes a fixed template and an optional offline Python helper. The agent supplies only the project changes. Each prompt keeps its own input order, copy button, TXT and numbered JPEG downloads. Where interactive delivery is unavailable or uncertain, Enchanted replies directly in chat. Ask for the full prompt in chat at any time.
+
+For shorter replies, send `@enchanted /lite` or `/lite` in the project conversation. Full per-view analysis, prompt detail and history are preserved. Send `/normal` to restore standard replies. These shortcuts affect only the current conversation.
 
 Use /prompts for the project brief, /help for shortcuts, /match for a controlled look transfer and /rephoto for a fresh photograph of the same location. An expectation sample is always optional.
 

@@ -133,13 +133,24 @@ def build(folder, change, images):
         original=page.read_bytes()
         left, body=original.split(OPEN.encode(),1)
         payload, right=body.split(END.encode(),1)
-        require(left==head and right==tail, 'Different template. Keep this page and use a separate project folder.')
+        if left != head or right != tail:
+            # Upgrade only the exact 2.1.2 release and its approved Timeline preview.
+            shell = left + (OPEN + 'DATA_JSON' + END).encode() + right
+            require(hashlib.sha256(shell).hexdigest() in {
+                'b3c28beab2dee5f691894b6d15ff4c32e303d79c1c6302161e04437ea0c451b4',
+                'fb0b8eb5661b7dcaa52c0a2e524543e4160ea044a419cf2298729e4762e7a7ae',
+            }, 'Different template. Keep this page and use a separate project folder.')
+        del original, body
         d=json.loads(payload)
+        del payload
     else:
         d=dict(assets={},shots=[],views=[],brief='')
     merge(d,change,images)
     d.pop('revision',None)
-    d['revision']=hashlib.sha256(json.dumps(d,sort_keys=True).encode()).hexdigest()[:12]
+    digest = hashlib.sha256()
+    for chunk in json.JSONEncoder(sort_keys=True).iterencode(d):
+        digest.update(chunk.encode())
+    d['revision'] = digest.hexdigest()[:12]
     encoded=json.dumps(d,ensure_ascii=False,allow_nan=False,separators=(',',':')).replace('<',r'\u003c').encode()
     write_atomic(page,head+OPEN.encode()+encoded+END.encode()+tail)
     n=int(d['revision'][:6],16)
