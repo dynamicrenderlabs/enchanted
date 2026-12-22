@@ -1,10 +1,5 @@
-# Enchanted 2.1.0
+# Enchanted 2.1.1
 
-Start with one render or a batch. Each view gets a full analysis. Use your own reference photo, request a furniture, product or garden board, or skip boards entirely. Choose one final approach at the edit summary. Revisions preserve the surrounding prompt. Prompt length is no longer measured or reported.
+Use /prompts to collect project progress, references and full prompts in a portable HTML file. Includes two-line previews, copy, TXT, browser word totals and numbered image ZIPs. Use /help to discover optional tools, including /match and /rephoto. Quality references remain optional.
 
-- **Enchanted-2.1.0.zip** imports as a Skill or unpacks into five Markdown files plus license notices.
-- **Enchanted.md** is the complete standalone edition, including the example library. Attach it with your render and say **Follow The File**.
-
-Choose one edition. [Installation](https://github.com/dynamicrenderlabs/enchanted/blob/v2.1.0/docs/INSTALLATION.md) · [Workflow examples](https://github.com/dynamicrenderlabs/enchanted/blob/v2.1.0/docs/WORKFLOW-EXAMPLES.md)
-
-Copyright © 2026 Dynamic Render Labs. Use-only license.
+Choose Enchanted.md for standalone use or Enchanted-2.1.1.zip for the five-file Skill.

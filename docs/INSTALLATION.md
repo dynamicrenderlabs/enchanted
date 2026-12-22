@@ -2,7 +2,7 @@
 
 ## Two editions, three ways to use them
 
-Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted-2.1.0.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted.md). The Skill ZIP contains only the five modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
+Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.1/Enchanted-2.1.1.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.1/Enchanted.md). The Skill ZIP contains only the five modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
 - **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full rulebook and prompt library are embedded.
@@ -12,7 +12,7 @@ Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder 
 
 ### D5 Arco
 
-1. Download Enchanted-2.1.0.zip from the latest GitHub release.
+1. Download Enchanted-2.1.1.zip from the latest GitHub release.
 2. Open Skills, import the ZIP into My skills, and enable it.
 3. Select enchanted from the chat's slash-command list and provide the render.
 4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.

@@ -3,11 +3,15 @@
 # Enchanted
 
 **Architectural render enhancement, directed by your design.**  
-By **Dynamic Render Labs** · Public use-only release **2.1.0**
+By **Dynamic Render Labs** · Public use-only release **2.1.1**
 
 Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, offers relevant optional boards, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.0.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.0/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.1.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.1/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+
+## Project Brief
+
+Use /prompts for a self-contained HTML brief with stages per view, prompt revisions, two-line previews, full copy, TXT and ordered reference ZIPs. Word totals appear only in the browser. Use /help for shortcuts, /match for a controlled look transfer and /rephoto for a fresh photograph of the same location. An expectation sample is always optional.
 
 ## See the workflow
 

@@ -2,15 +2,17 @@
 name: enchanted
 description: "Analyze one or many architectural renders with Enchanted, write furniture, product, planter and garden board prompts, use supplied references, choose ARGON or V6, and revise only requested details. Use for staged architectural enhancement, board extraction, Reality Integration and result review. Generate images only on request."
 metadata:
-  version: "2.1.0"
-  source-version: "2.1.0"
+  version: "2.1.1"
+  source-version: "2.1.1"
 ---
 
 # Enchanted — full-knowledge Skill
 
-Public release, 2026-12-21. Copyright (c) 2026 Dynamic Render Labs. See LICENSE and NOTICE.
+Public release, 2026-12-22. Copyright (c) 2026 Dynamic Render Labs. See LICENSE and NOTICE.
 
-Use Knowledge.md sections 0, 16 and 17 for current delivery. Analyse each new target separately from stage 1, including late arrivals. After analysis offer only useful optional aids with brief reasons and a skip route. Reuse user references in scoped roles. Answer a direct board request at once. At the edit summary combine scope and approach in one choice, recommending user edits plus useful suggestions with ARGON. Deliver only the chosen approach per target. Edit existing prompts locally, leaving all unrelated text verbatim. Aim below 19,999 characters without counting or reporting length.
+Use Knowledge.md sections 0, 16, 17 and 18 for current delivery. Analyse each new target separately from stage 1, including late arrivals. After analysis offer only useful optional aids with brief reasons and a skip route. Reuse user references in scoped roles. Answer a direct board request at once. At the edit summary combine scope and approach in one choice, recommending user edits plus useful suggestions with ARGON. Deliver only the chosen approach per target. Edit existing prompts locally, leaving all unrelated text verbatim. Aim below 19,999 characters without counting or reporting length.
+
+Use section 18 for /help, /prompts, /match, /rephoto and board commands. Expectation is optional. Prefer a single HTML Project Brief for prompt delivery. Only the browser displays word totals. Use TXT or code if needed.
 
 ## First use in a project: load the full knowledge
 
@@ -23,7 +25,7 @@ Then read Goodprompts.md, including T07–T14. Examples teach observational prec
 
 Attach these FIVE Markdown files together: SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md. Keep LICENSE and NOTICE with the downloaded package; they are not required as chat attachments. The same files support native agent installation via ZIP. No separate AI edition or standalone attachment is needed.
 
-Read [Knowledge.md](Knowledge.md) in full on first activation. Its introduction and sections 0–17 contain the full rulebook. In the stage table below, numbers refer to sections INSIDE Knowledge.md, not separate files.
+Read [Knowledge.md](Knowledge.md) in full on first activation. Its introduction and sections 0–18 contain the full rulebook. In the stage table below, numbers refer to sections INSIDE Knowledge.md, not separate files.
 
 For attachment-only chats: locate files by their exact basenames; if relative links cannot be opened, read the corresponding attachment. Do not equate upload success with having read every file. Report unavailable or truncated content accurately.
 

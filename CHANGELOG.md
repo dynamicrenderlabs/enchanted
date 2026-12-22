@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1 — 2026-12-22
+
+Added HTML Project Brief, revision notes, ordered image downloads, command shortcuts, photographic matching and optional expectation status. Updated the Persian footer.
+
 ## 2.1.0 — 2026-12-21
 
 - Analyse each target from stage one, including new views introduced later. Keep a separate stage and edit record per view.
