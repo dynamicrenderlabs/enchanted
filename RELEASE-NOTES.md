@@ -1,5 +1,8 @@
-# Enchanted 2.1.1
+# Enchanted 2.1.2
 
-Use /prompts to collect project progress, references and full prompts in a portable HTML file. Includes two-line previews, copy, TXT, browser word totals and numbered image ZIPs. Use /help to discover optional tools, including /match and /rephoto. Quality references remain optional.
+- Start in Analysis with selectable points on the source image. Track each view across prompts, boards, chat results and reviews.
+- Switch between Persian and English. Copy full prompts or export numbered JPEG inputs.
+- Reuse the bundled Studio template and update project records with the offline helper. Send results in chat. The HTML has no automatic access to conversations.
+- Use direct chat delivery when interactive support is unavailable or uncertain.
 
-Choose Enchanted.md for standalone use or Enchanted-2.1.1.zip for the five-file Skill.
+Download Enchanted-2.1.2.zip for a Skill host or attach Enchanted.md and say **Follow The File**. Both editions contain the same Studio resources. File reuse requires a capable host.

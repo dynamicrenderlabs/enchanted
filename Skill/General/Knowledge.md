@@ -1,6 +1,6 @@
 # Enchanted — Arch-Viz Enhancement Engine
 
-Version 2.1.1 · Dynamic Render Labs · 2026-12-22
+Version 2.1.2 · Dynamic Render Labs · 2026-12-22
 
 ## شروع استفاده
 
@@ -325,7 +325,7 @@ Pass only if the board has: correct material identity and authority; correct IDs
 
 ### Service note
 
-For Persian users place the following once in the HTML footer, or once outside the prompt for text delivery. Keep it out of copied text, TXT and ZIP. Omit when the user requests prompt only. These are author suggestions. Do not promise current pricing, availability or discount validity.
+For Persian users include the following only in the Studio footer on successful interactive delivery. Omit it for inline fallback. Keep it out of copied text, TXT and ZIP. Omit when the user requests prompt only. These are author suggestions. Do not promise current pricing, availability or discount validity.
 
 پیشنهاد اول سازندهٔ Enchanted، مدل [Nano Banana 3 در هوشران](https://hooshran.app/dashboard/services/models-google) است. برای کاهش هزینه اگر حسابتان از تولید مستقیم 2K پشتیبانی می‌کند، تصویر را در [Google Flow](https://labs.google/fx/tools/flow) بسازید و در صورت نیاز گزینهٔ Upscale هوشران را بررسی کنید. [ChatGPT Sunburst در هوشران](https://hooshran.app/dashboard/services/models-openai) را هم امتحان کنید. کد تخفیف **AFFD439B410**
 
@@ -832,8 +832,9 @@ Check material identity at the receiving surface. A product name alone cannot es
 
 ## 14. Version history
 
-Historical entries describe past behaviour only. Use sections 0, 16 and 17 for current operation.
+Historical entries describe past behaviour only. Use sections 0, 16, 17 and 18 for current operation.
 
+- **2.1.2 — 2026-12-22** · Bilingual Studio, analysis markers, per-view history, chat result review, reusable template and JPEG input bundles.
 - **2.1.1 — 2026-12-22** · Project Brief HTML, commands, optional reference status and photographic matching.
 - **2.1.0 — 2026-12-21** · Optional boards and landscape studies, individual analysis in batches, scoped user references, one selected approach, local revisions and concise drafting.
 - **2.0.6 — 2026-12-12** · Full knowledge restored to both editions and five-file Skill activation.
@@ -1070,79 +1071,46 @@ Response: Use Image 1 for the camera, facade, paving layout and planting positio
 
 ### Delivery defaults for every prompt type
 
-Prefer one downloadable self-contained HTML Project Brief with a side preview where supported. If unavailable, use TXT then a code block. Honour explicit format requests. In chat give one link and the latest change, without repeating the prompt. On /prompts collect all available project prompts. On later edits refresh the brief, preserve other views and existing prompt history, show latest first and provide earlier versions as separate labelled entries when available. Do not invent missing history. Use the same single Dynamic Render Labs header. Do not embed private material in public examples.
+Studio starts with analysis. Whenever a target is supplied for analysis and interactive delivery is supported, create or update its Analysis page immediately, even before a prompt exists. Preserve all existing analysis steps and decision points. In chat summarise the key finding, link the updated page and ask only for the next relevant decision. When Studio is unavailable give the full staged analysis in chat. At analysis time never create a placeholder prompt. Prompt-specific fallback rules apply only when delivering prompts.
 
-Use the template below verbatim with DATA_JSON replaced by safely serialized JSON. Escape less-than characters as \u003c inside JSON. Localise labels as appropriate. For Persian set lang to fa. Otherwise remove the Persian footer. Use only actual accessible, approved inputs. Embed original image bytes as base64 data URLs using the correct MIME type when practical. Otherwise leave src empty for local file selection. Never substitute thumbnails, download remote images or include unused files. Explain missing inputs. ZIP includes original images for the selected prompt in numbered order. No uploads, tracking or remote scripts. If a viewer blocks scripts offer the downloaded file in a browser. Verify data, reference order and full copy text without measuring prompt length.
+Collect external results in the project conversation. Review the actual attachment and identify its target and prompt revision from explicit or unambiguous context. Ask a single concise question only when ambiguous. Never assume a generated result belongs to the newest prompt. On each change rebuild the same page or update the same artifact with all retained records, including earlier results, reviews, prompts, boards, analyses and user decisions. Preserve each target's independent state, IDs and original source. Show the updated view and relevant page first. A local HTML page cannot read the conversation automatically. Only claim integration that is available. The chat action sends a user-reviewed text request through a supported host bridge or copies it for the user. Never transmit an attachment from the page.
 
-Data contract: project (name), lang, brief (objective), shots (one record per target), views (one entry per available prompt). Each shot has id, name, images (distinct actually available images including the source), steps (pairs of stage label and done, pending or skip), status (briefly assess moodboard and reference coverage, latest edit and next step). Distinguish prompt delivered from image approved. Expectation can be skipped. Each entry has shot (matching id), tab (view and task), name (view, approach, revision), edit (always include revision and a concrete last change, or initial draft), note (scope), prompt (complete verbatim executable text only), refs (ordered objects with role, file basename and src). No phantom assets. The preview is two lines by default. Copy and TXT always use the full raw prompt. Only the page shows word count.
+Always export ordered input image ZIPs as JPEG only. Keep actual JPEG bytes intact. Decode other supported images, preserve dimensions, flatten transparency onto white and encode at 95 percent quality. Number .jpg entries in input order. If any conversion fails, identify the unavailable input instead of supplying a misleading ZIP. Preserve source files, in-page images and history originals. This rule applies to input images, not the skill package.
 
-~~~html
-<!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enchanted · Prompt Studio</title>
-<style>
-*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:3vw;background:#f4f3ef;color:#232b29;font:15px/1.6 system-ui}header,nav,.row,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #ccc;padding-bottom:18px}b{letter-spacing:.03em}small,label{font:600 11px monospace;letter-spacing:.09em;color:#526960}i{font-style:normal;color:#df7044}h1{font:normal clamp(32px,5vw,56px) Georgia;margin:22px 0 6px;letter-spacing:-.04em}button,a{font:inherit;cursor:pointer;border:1px solid #d5dad6;padding:9px 16px;border-radius:9px;background:white;color:inherit;text-decoration:none}button:hover,a:hover{border-color:#be673b}.active,.main{background:#193e35;color:white;border-color:#193e35}button:disabled{opacity:.5;cursor:default}nav{margin:18px 0}article{background:white;border:1px solid #ddd;border-radius:18px;padding:clamp(14px,3vw,30px)}.row{justify-content:space-between}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:16px;margin:14px 0 24px}figure{position:relative;margin:0}img{background:#efeee9;width:100%;height:clamp(150px,22vw,226px);object-fit:contain;display:block;border-radius:10px;cursor:zoom-in}figure b{position:absolute;top:10px;left:10px;background:#172b24;color:white;padding:2px 10px;border-radius:6px}figcaption{overflow-wrap:anywhere;margin-top:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 monospace;max-height:420px;overflow:auto;background:#f7f7f4;padding:18px;border-radius:12px}summary{cursor:pointer}details{margin-top:15px}footer{margin:18px 0;font:14px/2 Tahoma}footer a,footer button{padding:4px 11px}dialog{border:none;background:#fff;border-radius:14px;width:min(94vw,1250px)}dialog img{height:80vh;cursor:zoom-out}#note{margin-bottom:20px}#msg{color:#99502a}#tools{margin-top:12px}input{max-width:100%}
-#brief{background:#e2e8de;border-radius:16px;padding:18px;margin-top:18px}.track{display:flex;gap:4px;margin:9px 0;flex-wrap:wrap}.track span{flex:1;padding:6px;border-top:4px solid #bec5bb;font-size:12px;min-width:76px}.track .done{border-color:#266954}.track .pending{border-color:#dd8747}.track .skip{border-color:#b1b8b2;color:#59635c}#preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:14px/1.6 monospace;color:#59635c;margin-top:14px}article:has(details[open]) #preview{display:none}nav button{text-align:left;font-size:14px}nav button span{display:block;font-size:12px;opacity:.8}#tabs button{flex:1;min-width:165px}#msg{margin-inline-end:auto}#tools{justify-content:flex-start}#title{font-size:19px}
-</style>
-<header><b><i>✳</i> Dynamic Render Labs</b><small>ENCHANTED / 2.1.1</small></header>
-<h1 id="project"></h1><section id="brief"><div class="row"><label>PROJECT BRIEF</label><small id="totals"></small></div><div id="intro" dir="auto"></div><div id="views"></div></section><nav id="tabs"></nav>
-<article><div class="row"><b id="title"></b><small id="words"></small></div><div id="note" dir="auto"></div>
-<div class="row"><label>UPLOAD IN THIS ORDER</label><button id="zip">↓ Images ZIP</button></div><div id="cards"></div>
-<div class="row" id="tools"><button id="copy" class="main">Copy prompt</button><button id="txt">↓ Prompt TXT</button><span id="msg" role="status"></span></div>
-<div id="preview"></div><details id="detail"><summary>Full prompt</summary><pre id="body" tabindex="0"></pre></details></article>
-<footer dir="rtl" id="fa"><strong>پیشنهاد اجرا</strong><a href="https://hooshran.app/dashboard/services/models-google" target="_blank" rel="noopener noreferrer">Nano Banana 3 ↗</a><a href="https://labs.google/fx/tools/flow" target="_blank" rel="noopener noreferrer">Google Flow ↗</a><a href="https://hooshran.app/dashboard/services/models-openai" target="_blank" rel="noopener noreferrer">ChatGPT Sunburst ↗</a><button id="coupon">کپی کد تخفیف · AFFD439B410</button><div>انتخاب اول سازنده Nano Banana 3 در هوشران است. برای کاهش هزینه، اگر حسابتان از تولید مستقیم 2K پشتیبانی می‌کند، تصویر را در Google Flow بسازید و در صورت نیاز گزینهٔ Upscale هوشران را بررسی کنید. ChatGPT Sunburst را هم می‌توانید در هوشران امتحان کنید.</div></footer>
-<dialog id="zoom"><img alt="Preview" id="large"></dialog>
-<script type="application/json" id="data">DATA_JSON</script>
-<script>
-const $=id=>document.getElementById(id), d=JSON.parse($('data').textContent), enc=new TextEncoder()
-let current,slug
-$('project').textContent=d.project
-if(d.lang!=='fa')$('fa').remove()
-function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}
-async function copy(t,el){try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied ✓'}catch{let r=document.createRange();r.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(r);$('msg').textContent='Press Ctrl/Cmd+C'}}
-$('copy').onclick=()=>copy(current.prompt,$('body'))
-$('txt').onclick=()=>save(new Blob([current.prompt],{type:'text/plain;charset=utf-8'}),slug+'.txt')
-if($('coupon'))$('coupon').onclick=()=>{let b=$('coupon');b.textContent='AFFD439B410';copy(b.textContent,b)}
-$('zoom').onclick=()=>$('zoom').close()
-function show(v){
- $('detail').open=false;$('preview').textContent=v.prompt.replace(/\s+/g,' ');current=v;slug=v.name.replace(/[\\/:*?"<>|]/g,'-')
- Array.from($('tabs').children).forEach((b,i)=>b.className=d.views[i]===v?'active':'')
- $('title').textContent=v.name;$('note').textContent=v.edit+' · '+v.note;$('body').textContent=v.prompt
- $('words').textContent=(v.prompt.trim().match(/\S+/gu)||[]).length+' WORDS'
- $('cards').replaceChildren();$('msg').textContent=''
- $('zip').hidden=!v.refs.length;$('zip').disabled=v.refs.some(r=>!r.src)
- v.refs.forEach((r,i)=>{
- let f=document.createElement('figure'),m=new Image(),b=document.createElement('b'),c=document.createElement('figcaption')
- b.textContent=String(i+1).padStart(2,'0');m.alt=r.role;c.textContent=r.role+' · '+r.file
- if(r.src){m.src=r.src;m.onclick=()=>{$('large').src=m.src;$('zoom').showModal()}}
- f.append(m,b,c)
- if(!r.src||r.local){let inp=document.createElement('input');inp.type='file';inp.accept='image/png,image/jpeg,image/webp';inp.onchange=()=>{let file=inp.files[0];if(!file||!/^image\/(png|jpeg|webp)$/.test(file.type))return;let reader=new FileReader();reader.onload=()=>{r.src=reader.result;r.local=true;r.file=file.name;if(v===current)show(v)};reader.readAsDataURL(file)};f.append(inp)}
- $('cards').append(f)})
-}
-$('intro').textContent=d.brief
-$('totals').textContent=d.shots.length+' VIEWS  /  '+d.views.length+' PROMPTS'
-d.shots.forEach(s=>{
- let box=document.createElement('section'),title=document.createElement('b'),track=document.createElement('div'),line=document.createElement('div')
- title.textContent=s.name+'   ·   '+s.images+' images   ·   '+d.views.filter(v=>v.shot===s.id).length+' prompts'
- track.className='track'
- s.steps.forEach(([label,status])=>{let t=document.createElement('span');t.textContent=({done:'✓ ',pending:'◷ ',skip:'— '}[status]||'○ ')+label+' · '+status;t.className=status;track.append(t)})
- line.dir='auto';line.textContent=s.status;box.append(title,track,line);$('views').append(box)})
-d.views.forEach(v=>{let b=document.createElement('button');b.textContent=v.tab;let sub=document.createElement("span");sub.dir="auto";sub.textContent=v.edit;b.append(sub);b.onclick=()=>show(v);$('tabs').append(b)})
-if(d.views.length)show(d.views[0]);else document.querySelector('article').hidden=true
-// Uncompressed ZIP, UTF-8 filenames and original image bytes
-const table=Uint32Array.from({length:256},(_,c)=>{for(let i=0;i<8;i++)c=c&1?0xedb88320^(c>>>1):c>>>1;return c})
-function pack(refs){
- const parts=[],central=[];let offset=0,size=0
- const w=n=>[n&255,n>>>8&255],u=n=>[...w(n),...w(n>>>16)]
- refs.forEach((r,i)=>{
- let data=Uint8Array.from(atob(r.src.split(',')[1]),x=>x.charCodeAt(0)),crc=-1
- for(const x of data)crc=table[(crc^x)&255]^(crc>>>8)
- let name=enc.encode(String(i+1).padStart(2,'0')+'-'+r.file.replace(/[\\/:*?"<>|]/g,'-'))
- let h=[...w(20),...w(2048),0,0,0,0,33,0,...u(~crc),...u(data.length),...u(data.length),...w(name.length),0,0]
- let a=new Uint8Array([80,75,3,4,...h,...name]),b=new Uint8Array([80,75,1,2,20,0,...h,...u(0),...w(0),...u(0),...u(offset),...name])
- parts.push(a,data);central.push(b);size+=b.length;offset+=a.length+data.length})
- return new Blob([...parts,...central,new Uint8Array([80,75,5,6,...u(0),...w(refs.length),...w(refs.length),...u(size),...u(offset),0,0])],{type:'application/zip'})
-}
-$('zip').onclick=()=>save(pack(current.refs),slug+'-images.zip')
-</script></html>
+Decide delivery silently from current session capabilities before using any HTML or file tool. When a prompt is requested, prepare its complete executable text first. Apply the same rule to every host. Never treat a product name or a generic request error as proof of support or lack of support. Use Studio when an interactive preview or a downloadable interactive file can be delivered here and the Studio template is accessible. If unclear, mark support unknown internally. Do not send test requests.
 
-~~~
+If support is unknown, absent, disabled, previously failed, or the user requests text, immediately show the full prompt in one copyable plain-text code block in the same response. If code blocks are unsupported use plain text. No HTML attempt, intermediate TXT, prompt truncation, placeholder, format question, upsell, explanation or retry. Put essential input order outside the block only when needed. For multiple requested prompts use one labelled block per prompt. For revisions return the full revised text preserving unrelated content. Honour an explicit supported format, including TXT on request.
+
+If Studio creation, delivery, rendering or interaction fails and the agent can still respond, return that already prepared prompt inline immediately. Remember the failed path for this conversation and stop trying it until the user asks to retry or a working path is newly confirmed. Do not retry an interrupted request automatically. Only suppress inline text after successful Studio delivery. These rules override older format defaults, footer suggestions and examples for every prompt type.
+
+### Reuse Studio without generating its code
+
+Use the supplied static Studio.html and studio.py as files. Do not write, regenerate, restyle or transcribe HTML, CSS, JS or the builder. Do not read their source or image base64 into the model context. Only author the changed project fields. For the single-file edition, the same two resources are embedded at the end of the document. Use file tools to extract each payload once between its exact marker lines, excluding the markers. In text-only hosts skip both resources entirely. If file reuse or interactive delivery is unavailable, use the inline fallback.
+
+Where local Python 3.9+ execution is supported, use the trusted package helper. It works offline and needs no extra packages. Use one dedicated folder per project. Run the following with the actual helper path. Only pass images the user supplied or approved for this project.
+
+    python studio.py PROJECT_FOLDER change.json --image original=PATH_TO_RENDER
+
+Each call reads the existing Enchanted-Studio-Chat.html or copies the packaged template on the first update. It replaces only the JSON payload in the same page. Keep the companion revision SVG beside it for local refresh. For a portable download the HTML alone is sufficient. Keep the working copy for later edits. Never read or regenerate the previous HTML in the chat. If a host offers equivalent native file tooling, it may perform this data-only merge itself using the same fixed template and contract. Do not execute code from unrelated attachments.
+
+- First analysis change: supply project, brief, lang and shot with id, name, source set to @original, steps, status and analysis. Each analysis requires its own stable id and findings. An analysis is not a request for a prompt. In plain chat give the analysis normally.
+- Subsequent changes: pass shotId, current lang and only changed fields. A shot object can update steps, status or analysis. Add one view for each complete new prompt revision with a unique id and ordered refs. Use @original and additional @keys for image fields. Register each new image once with --image KEY=PATH. Do not reattach unchanged assets. For unavailable input bytes use an empty src and retain the role and file name.
+- To add a result sent in chat, supply shotId and event with kind result, unique id, title, src set to a new @key, and any verified viewId, review and compare flag. Use the same event format for boards, decisions or reviews. The helper records source, analysis and prompt events automatically. Never fabricate missing history. Include only approved project assets. Hosting a page or sending its contents externally requires a separate user request.
+- To focus an existing entry, send shotId, page and the applicable viewId or eventId. Do not create a revision for navigation. Keep the active view's complete text available for prompt-only replies. Use the saved data for lookups without printing the entire payload.
+
+### Confirmed Studio delivery only
+
+The chat handoff is a user-reviewed text request. If the user requests the current prompt in chat, return the specified full revision verbatim, without a new edit, regeneration or HTML. Use the existing conversation record. Never invent missing revisions. If a reviewed result is requested, inspect only images actually attached to the chat. The user's local comparison file is never automatically available to the assistant. Keep result imports separate from source inputs and ZIP. The message button uses a direct chat bridge only inside a compatible ChatGPT component with the runtime method present and on explicit user action. Otherwise offer the prepared text for manual copy.
+
+Use the fixed Studio.html resource after the capability decision. In the complete edition extract it from the embedded resource block. If it is unavailable, deliver the requested stage inline. Never paste the template into chat. Write one self-contained project file, replacing the single DATA_JSON marker with serialized JSON. Escape every less-than character in the JSON as \u003c. No external scripts or uploads. Validate the selected view and full copy content. Deliver the working link or artifact and the latest change. Keep the same page or artifact for subsequent revisions where supported. Refresh only that preview if supported. Otherwise provide the latest link. Never claim an unverified refresh. On /prompts include all available prompts. Preserve all prior views and available revisions, newest first. Never invent history.
+
+Choose lang from the user's conversational language or explicit preference, ignoring quoted prompts, model names and files. Use fa for Persian, en for English. Preserve the last language for ambiguous continuations. Keep prompt strings verbatim. Display fields may be plain strings or objects with fa and en translations. Supply both translations where possible.
+
+Data contract
+- project and brief are display fields. lang is fa or en. active is the zero-based index of the updated prompt. revision is an opaque update ID. Use a new ID after each material change.
+- page is analysis, prompts or history. shotId is the updated target ID. eventId optionally selects a specific event. views can be empty during analysis. Give every view a unique, stable id.
+- shots includes one record per target with id, name, source (original image data URL), images (distinct actual inputs), steps (pairs of stage label and done, pending or skip, analysis first), status (coverage and next action), analysis and history. Expectation stays optional. Never use tutorial content as a substitute.
+- analysis contains intro, findings (title, text and optional point [x,y] in percent of the source measured from top left) and next. Retain the full staged analysis. Only mark points that can be confidently located. Keep suggestions distinct from approved decisions.
+- history is a newest-first list per shot. Each record has stable id, kind (source, analysis, board, prompt, decision, result or review), title, detail, optional review text and src for an actual image. Include the relevant analysis snapshot for each analysis event. Use viewId for linked prompts and known results. Set compare true only on an actual result matching the source framing. Keep approval separate from review. Keep unlinked results labelled honestly.
+- views includes every available prompt with shot (matching shot id), tab (short unique view, task and revision label), name, edit (revision and actual latest change), note, prompt (full executable text only), refs (ordered list containing role, label, file basename, src). Use only approved available original image bytes with a valid image MIME type in base64 data URLs. Leave unavailable src empty and show the input order. Never use thumbnails or invent references. No references means an empty array. A result stays out of ZIP unless assigned as an input.
+- For local live updates use Enchanted-Studio-Chat.html and atomically replace Enchanted-Studio-Chat.revision.svg beside it after the HTML is complete, only where local files are supported. Use a fresh 6-digit hexadecimal prefix for revision. Set the empty SVG's width to 1 + floor(prefix_as_integer / 4096) and height to 1 + (prefix_as_integer modulo 4096). Skip this marker for standalone downloads or sandbox previews. Word counts are computed only by the browser.

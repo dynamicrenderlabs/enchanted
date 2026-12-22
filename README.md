@@ -3,15 +3,19 @@
 # Enchanted
 
 **Architectural render enhancement, directed by your design.**  
-By **Dynamic Render Labs** · Public use-only release **2.1.1**
+By **Dynamic Render Labs** · Public use-only release **2.1.2**
 
 Enchanted is a reusable AI workflow for turning architectural renders into convincing photographic images. It analyzes the source, offers relevant optional boards, assigns precise roles to references, and writes complete enhancement prompts. It is an instruction system—not an image model, a rendering engine or an automatic upscaler.
 
-**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.1.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.1/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
+**[Download Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/latest/download/Enchanted-2.1.2.zip)** · **[Download complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.2/Enchanted.md)** · **[Install](docs/INSTALLATION.md)** · **[Interior tutorial](docs/INTERIOR-TUTORIAL.md)** · **[Comparisons](docs/GALLERY.md)** · **[Models and platforms](docs/MODELS-AND-PLATFORMS.md)**
 
-## Project Brief
+## Enchanted Studio
 
-Use /prompts for a self-contained HTML brief with stages per view, prompt revisions, two-line previews, full copy, TXT and ordered reference ZIPs. Word totals appear only in the browser. Use /help for shortcuts, /match for a controlled look transfer and /rephoto for a fresh photograph of the same location. An expectation sample is always optional.
+Studio opens with a marked-up analysis of the original render. Switch between Analysis, Prompts and History in Persian or English. Send results in the project chat so the agent can review them, update the same view and preserve earlier revisions. A standalone HTML page cannot see your chat or attachments by itself.
+
+The Skill includes a fixed template and an optional offline Python helper. The agent supplies only the project changes. Each prompt keeps its own input order, copy button, TXT and numbered JPEG downloads. Where interactive delivery is unavailable or uncertain, Enchanted replies directly in chat. Ask for the full prompt in chat at any time.
+
+Use /prompts for the project brief, /help for shortcuts, /match for a controlled look transfer and /rephoto for a fresh photograph of the same location. An expectation sample is always optional.
 
 ## See the workflow
 
@@ -52,7 +56,7 @@ At the edit summary, choose the edits and one approach together. Enchanted recom
 
 ## Start in minutes
 
-1. Choose the Skill ZIP for direct import or extraction of its five modules. For per-chat use, download the separate **Enchanted.md**, attach it with your render and say **Follow The File**. The complete file is not included in the Skill ZIP.
+1. Choose the Skill ZIP for direct import with Studio or extraction of its five Markdown modules. For per-chat use, download the separate **Enchanted.md**, attach it with your render and say **Follow The File**. The complete file is not included in the Skill ZIP.
 2. Follow the [installation guide](docs/INSTALLATION.md), then provide your source render.
 3. Ask Enchanted to analyze the render and guide the current stage. Material samples are optional.
 4. Choose any useful boards or skip them. Settle the edit scope and approach. Request image generation explicitly when ready.
@@ -62,7 +66,7 @@ All installation and tutorial documentation is English. The Skill can converse i
 
 ## Per-chat usage — Follow The File
 
-Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler and the complete prompt library. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
+Attach [Enchanted.md](Enchanted.md) with your render and say **Follow The File**. This complete edition embeds the workflow, compiler, prompt library and reusable Studio resources. It requires no companion MD files and does not install persistent software. Use it instead of—not alongside—the modular Skill.
 
 ## Contents
 

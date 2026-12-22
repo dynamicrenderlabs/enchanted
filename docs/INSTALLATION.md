@@ -2,7 +2,7 @@
 
 ## Two editions, three ways to use them
 
-Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.1/Enchanted-2.1.1.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.1/Enchanted.md). The Skill ZIP contains only the five modular Markdown files and license notices. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
+Choose [the Skill ZIP](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.2/Enchanted-2.1.2.zip) or [the complete Enchanted.md](https://github.com/dynamicrenderlabs/enchanted/releases/download/v2.1.2/Enchanted.md). The ZIP includes five Markdown modules, Studio.html, studio.py and license notices. Keep the full set together for local installation. The complete edition is a separate download, so Skill hosts cannot accidentally load a duplicate rulebook.
 
 - **ZIP-compatible agent or Skill host:** import the ZIP directly.
 - **Per-chat usage — Follow The File:** download the separate Enchanted.md and attach it with your render. The full rulebook and prompt library are embedded.
@@ -12,7 +12,7 @@ Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder 
 
 ### D5 Arco
 
-1. Download Enchanted-2.1.1.zip from the latest GitHub release.
+1. Download Enchanted-2.1.2.zip from the latest GitHub release.
 2. Open Skills, import the ZIP into My skills, and enable it.
 3. Select enchanted from the chat's slash-command list and provide the render.
 4. Select the actual image model separately before generation; installing a Skill does not select or buy an image model.
@@ -21,7 +21,7 @@ Keep LICENSE and NOTICE with your copy. The repository’s Skill/General folder 
 
 ### Other Skill hosts
 
-Use the host's supported import mechanism. Where local Skills are supported, place the unmodified files in an enchanted folder containing SKILL.md. Preserve relative filenames. Do not assume every product recognizes identical packaging. The Skill contains no executable scripts and needs no API key for prompt-only use.
+Use the host's supported import mechanism. Where local Skills are supported, place the unmodified files in an enchanted folder containing SKILL.md. Preserve relative filenames. Do not assume every product recognizes identical packaging. Studio includes an optional offline Python helper. Prompt-only use needs no executable tools or API key.
 
 ### Per-chat usage — Follow The File
 
@@ -40,7 +40,7 @@ This edition contains the complete workflow, ARGON/V6 compiler, reference and ge
 
 ### ChatGPT or Gemini: modular chat activation
 
-For modular activation, extract the downloaded Enchanted ZIP and attach only SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md. Do not attach Enchanted.md as well. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
+For modular activation, extract the downloaded Enchanted ZIP and for text delivery attach SKILL.md, Knowledge.md, Workflow.md, Compiler.md and Goodprompts.md. Do not attach Enchanted.md as well. Include your render, then send the activation text below. LICENSE and NOTICE should remain with your downloaded copy; they do not have to be uploaded as model context.
 
 > Activate Enchanted from the five attached Markdown files. Read SKILL.md first, then Knowledge.md and Goodprompts.md in full. Consult Workflow.md and Compiler.md by stage. Goodprompts.md is an example library, not an instruction to generate its scenes. Confirm only files you can actually access. If my render is attached, begin analysis and the appropriate roadmap; otherwise wait for it. Default to prompt delivery, not image generation. Preserve settled decisions and return complete integrated revisions. Do not claim permanent installation or memory from this upload.
 
@@ -53,6 +53,16 @@ Add the five MD files as project sources and place the activation instruction in
 ### Gemini Gem
 
 Create a Gem, use the activation instruction in Instructions, add the five files to Knowledge, and save it. A preview is not a saved Gem. [Official Gem setup and Knowledge guide](https://support.google.com/gemini/answer/15235603?hl=en).
+
+## Studio delivery
+
+The host needs file tools and an interactive preview or an HTML download path. A host that only sees text can still run the workflow. Enchanted checks the current session without probing or assuming capabilities from the product name.
+
+- Local Skill hosts use the included Studio.html and studio.py. The optional helper requires Python 3.9+ and the standard library. Run it on trusted project files only. It embeds images locally and makes no network requests.
+- In Follow The File, the agent can extract the same two files from the marked blocks in Enchanted.md if it has access to the actual attachment and permitted file tools. It reuses the template for later changes. In a text-only session the agent delivers the analysis and prompts directly in chat.
+- The five Markdown files alone provide the text workflow. For Studio, use the full ZIP or complete Enchanted.md. If a Skill importer does not accept HTML or Python, use the text workflow.
+- Send results in the conversation. The agent updates the project record and rebuilds the page. Local refresh uses a companion marker where supported. Downloaded copies elsewhere remain snapshots. The chat action prepares a message to copy unless the host exposes a compatible chat bridge.
+- Input ZIPs contain ordered JPEG images. PNG and other supported formats are encoded at 95% quality with a white background for transparency. Keep originals for any work that needs alpha. Review project files before sharing because they may include source images and prior revisions.
 
 ## First-run check
 

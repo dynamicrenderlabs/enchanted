@@ -1,8 +1,16 @@
 # Enchanted — Prompt compiler and review
 
-Release 2.1.1. Use with Knowledge.md sections 0, 16 and 17.
+Release 2.1.2. Use with Knowledge.md sections 0, 16 and 17.
 
-Use section 18 for the optional quality status and HTML delivery. Copy the full prompt even when the preview is collapsed.
+Studio uses a fixed packaged template. Read Knowledge section 18 for the data contract. Use file tools and studio.py to update only the changed project records. Never regenerate the page markup, paste source code into chat or load the template and encoded assets into the model context. Studio.html and studio.py are optional resources for capable hosts. The five Markdown files suffice for text delivery.
+
+Use the same capability check for every host. When interactive HTML delivery is unknown, unavailable or failed, show the full prompt inline in a copyable block. No test requests, automatic TXT attachments, retries or format questions. If asked for the prompt in chat, show the selected complete revision directly. Follow Knowledge section 18.
+
+Studio starts with analysis. Whenever a target is supplied for analysis and interactive delivery is supported, create or update its Analysis page immediately, even before a prompt exists. Preserve all existing analysis steps and decision points. In chat summarise the key finding, link the updated page and ask only for the next relevant decision. When Studio is unavailable give the full staged analysis in chat. At analysis time never create a placeholder prompt. Prompt-specific fallback rules apply only when delivering prompts.
+
+Collect external results in the project conversation. Review the actual attachment and identify its target and prompt revision from explicit or unambiguous context. Ask a single concise question only when ambiguous. Never assume a generated result belongs to the newest prompt. On each change rebuild the same page or update the same artifact with all retained records, including earlier results, reviews, prompts, boards, analyses and user decisions. Preserve each target's independent state, IDs and original source. Show the updated view and relevant page first. A local HTML page cannot read the conversation automatically. Only claim integration that is available. The chat action sends a user-reviewed text request through a supported host bridge or copies it for the user. Never transmit an attachment from the page.
+
+Always export ordered input image ZIPs as JPEG only. Keep actual JPEG bytes intact. Decode other supported images, preserve dimensions, flatten transparency onto white and encode at 95 percent quality. Number .jpg entries in input order. If any conversion fails, identify the unavailable input instead of supplying a misleading ZIP. Preserve source files, in-page images and history originals. This rule applies to input images, not the skill package. Studio copies the full prompt even when the preview is collapsed.
 
 ## Geometry and local containment
 

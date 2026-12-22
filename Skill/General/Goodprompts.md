@@ -69,7 +69,7 @@ For exact reference matching, revisit only M09 relief intensity, M10 vein scale,
 
 ## Evidence and selection index
 
-Package release 2.1.1. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
+Package release 2.1.2. E01–E15 retain author-reported successful material wording unchanged. M01–M16 are reviewed appearance summaries, NOT recovered execution logs. Their PASS labels describe the earlier documented review only. No source study images are included in this text-only package. Do not claim to have viewed them.
 
 The following templates and local modules are copied verbatim from Enchanted 2.0.1 for provenance. They are NOT complete validated ARGON/V6 scene runs. Placeholder-bearing templates must be resolved, checked against the current delivery rules and adapted to the approved brief. No hidden or invented successful prompt history is supplied.
 

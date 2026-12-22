@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.2 — 2026-12-22
+
+- Start in Analysis with selectable points on the source image. Track each view across prompts, boards, chat results and reviews.
+- Switch between Persian and English. Copy full prompts or export numbered JPEG inputs.
+- Reuse the bundled Studio template and update project records with the offline helper. Send results in chat. The HTML has no automatic access to conversations.
+- Use direct chat delivery when interactive support is unavailable or uncertain.
+
 ## 2.1.1 — 2026-12-22
 
 Added HTML Project Brief, revision notes, ordered image downloads, command shortcuts, photographic matching and optional expectation status. Updated the Persian footer.
