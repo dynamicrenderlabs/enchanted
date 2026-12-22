@@ -5,6 +5,3 @@
 *.zip binary
 Skill/General/LICENSE text eol=lf
 Skill/General/NOTICE text eol=lf
-
-Skill/General/Studio.html text eol=lf
-Skill/General/studio.py text eol=lf

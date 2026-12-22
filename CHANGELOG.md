@@ -1,22 +1,5 @@
 # Changelog
 
-## 2.1.3 — 2026-12-22
-
-- Choose a view from its thumbnail and inspect each event beside a persistent timeline. Vertical progress indicators link to recorded stages.
-- Use `@enchanted /lite` for concise replies and `/normal` to return to standard replies. Both modes retain full analysis, complete prompts and project history.
-- Continue a project built with the original 2.1.2 template on its next update. Custom templates remain protected.
-
-## 2.1.2 — 2026-12-22
-
-- Start in Analysis with selectable points on the source image. Track each view across prompts, boards, chat results and reviews.
-- Switch between Persian and English. Copy full prompts or export numbered JPEG inputs.
-- Reuse the bundled Studio template and update project records with the offline helper. Send results in chat. The HTML has no automatic access to conversations.
-- Use direct chat delivery when interactive support is unavailable or uncertain.
-
-## 2.1.1 — 2026-12-22
-
-Added HTML Project Brief, revision notes, ordered image downloads, command shortcuts, photographic matching and optional expectation status. Updated the Persian footer.
-
 ## 2.1.0 — 2026-12-21
 
 - Analyse each target from stage one, including new views introduced later. Keep a separate stage and edit record per view.

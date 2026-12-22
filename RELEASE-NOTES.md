@@ -1,7 +1,10 @@
-# Enchanted 2.1.3
+# Enchanted 2.1.0
 
-- Choose a view from its thumbnail and inspect each event beside a persistent timeline. Vertical progress indicators link to recorded stages.
-- Use `@enchanted /lite` for concise replies and `/normal` to return to standard replies. Both modes retain full analysis, complete prompts and project history.
-- Continue a project built with the original 2.1.2 template on its next update. Custom templates remain protected.
+Start with one render or a batch. Each view gets a full analysis. Use your own reference photo, request a furniture, product or garden board, or skip boards entirely. Choose one final approach at the edit summary. Revisions preserve the surrounding prompt. Prompt length is no longer measured or reported.
 
-Download Enchanted-2.1.3.zip for a Skill host or attach Enchanted.md and say **Follow The File**. Both editions contain the same Studio resources.
+- **Enchanted-2.1.0.zip** imports as a Skill or unpacks into five Markdown files plus license notices.
+- **Enchanted.md** is the complete standalone edition, including the example library. Attach it with your render and say **Follow The File**.
+
+Choose one edition. [Installation](https://github.com/dynamicrenderlabs/enchanted/blob/v2.1.0/docs/INSTALLATION.md) · [Workflow examples](https://github.com/dynamicrenderlabs/enchanted/blob/v2.1.0/docs/WORKFLOW-EXAMPLES.md)
+
+Copyright © 2026 Dynamic Render Labs. Use-only license.
